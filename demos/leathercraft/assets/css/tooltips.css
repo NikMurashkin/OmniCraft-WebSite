@@ -1,0 +1,66 @@
+/* Shared tooltip styling for site, storefront and service pages. */
+:root {
+  --omni-tooltip-surface: #222226;
+  --omni-tooltip-text: #f4f4f5;
+  --omni-tooltip-border: rgba(255, 255, 255, 0.1);
+  --omni-tooltip-shadow: 0 8px 20px rgba(0, 0, 0, 0.32);
+}
+
+html[data-theme="light"] {
+  --omni-tooltip-surface: #fff;
+  --omni-tooltip-text: #0f172a;
+  --omni-tooltip-border: rgba(15, 23, 42, 0.1);
+  --omni-tooltip-shadow: 0 6px 16px rgba(15, 23, 42, 0.12);
+}
+
+@media (prefers-color-scheme: light) {
+  html[data-theme="auto"] {
+    --omni-tooltip-surface: #fff;
+    --omni-tooltip-text: #0f172a;
+    --omni-tooltip-border: rgba(15, 23, 42, 0.1);
+    --omni-tooltip-shadow: 0 6px 16px rgba(15, 23, 42, 0.12);
+  }
+}
+
+.omni-tooltip {
+  position: fixed;
+  z-index: 100000;
+  pointer-events: none;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(380px, calc(100vw - 16px));
+  padding: 5px 11px;
+  font-size: 11.5px;
+  font-weight: 550;
+  line-height: 1.35;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  background: var(--omni-tooltip-surface);
+  color: var(--omni-tooltip-text);
+  border: 1px solid var(--omni-tooltip-border);
+  border-radius: 8px;
+  box-shadow: var(--omni-tooltip-shadow);
+  opacity: 0;
+  translate: 0 3px;
+  transition: opacity 0.18s ease, translate 0.18s ease;
+}
+
+.omni-tooltip[data-placement="left"] {
+  translate: 4px 0;
+}
+
+.omni-tooltip[data-placement="bottom"] {
+  translate: 0 -3px;
+}
+
+.omni-tooltip.is-visible {
+  opacity: 1;
+  translate: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .omni-tooltip {
+    transition: none;
+  }
+}
