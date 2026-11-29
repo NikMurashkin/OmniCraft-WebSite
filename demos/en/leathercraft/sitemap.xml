@@ -12,14 +12,6 @@
   </url>
   
   <url>
-    <loc>https://omnicraft.ru/demos/en/leathercraft/catalog/spheres/</loc>
-  </url>
-  
-  <url>
-    <loc>https://omnicraft.ru/demos/en/leathercraft/catalog/tea-meditation/</loc>
-  </url>
-  
-  <url>
     <loc>https://omnicraft.ru/demos/en/leathercraft/catalog/bags/</loc>
   </url>
   
@@ -35,48 +27,6 @@
     <loc>https://omnicraft.ru/demos/en/leathercraft/catalog/belts/</loc>
   </url>
   
-  
-  <url>
-    <loc>https://omnicraft.ru/demos/en/leathercraft/catalog/sand-heavy-clay-ball</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://omnicraft.ru/demos/en/leathercraft/catalog/elite-blue-clay-sphere</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://omnicraft.ru/demos/en/leathercraft/catalog/giant-red-clay-sphere</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://omnicraft.ru/demos/en/leathercraft/catalog/medium-porcelain-orb</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://omnicraft.ru/demos/en/leathercraft/catalog/mini-black-stoneware-ball</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://omnicraft.ru/demos/en/leathercraft/catalog/handmade-stoneware-matcha-bowl</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://omnicraft.ru/demos/en/leathercraft/catalog/smoked-terracotta-incense-burner</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
   
   <url>
     <loc>https://omnicraft.ru/demos/en/leathercraft/catalog/bag-shopper-cognac</loc>
