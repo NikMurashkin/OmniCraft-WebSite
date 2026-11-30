@@ -1,61 +1,123 @@
 {
   "products": [
     {
-      "id": 3,
-      "name": "Портфель деловой из кожи КРС",
-      "slug": "bag-briefcase",
+      "id": 4,
+      "name": "Сумка «Кросс-боди» (Чёрный)",
+      "slug": "bag-crossbody-black",
       "category_id": 2,
       "category_slug": "bags",
-      "price": 29900.0,
-      "price_formatted": "29 900 ₽",
-      "thumb": "assets/images/thumbs/thumb_bag_shopper.webp",
+      "price": 26500.0,
+      "price_formatted": "26 500 ₽",
+      "thumb": "assets/images/thumbs/thumb_bag_crossbody_black.webp",
       "badge": "",
       "in_stock": true,
       "is_purchasable": true,
       "availability_label": "В наличии",
       "allow_backorder": true,
-      "available_quantity": 3,
-      "model_id": 1,
-      "model_name": "Линейка сумок «Тоут»",
-      "model_slug": "shopper-series",
-      "is_featured": false,
-      "is_new": false,
-      "taxonomy": {},
-      "search_text": "портфель деловой из кожи крс сумки структурированный портфель из плотного чепрака с ручным седельным швом. линейка сумок «тоут»"
-    },
-    {
-      "id": 2,
-      "name": "Сумка-шоппер из чепрака (Коньяк)",
-      "slug": "bag-shopper-cognac",
-      "category_id": 2,
-      "category_slug": "bags",
-      "price": 24900.0,
-      "price_formatted": "24 900 ₽",
-      "thumb": "assets/images/thumbs/thumb_bag_shopper.webp",
-      "badge": "Выбор мастера",
-      "in_stock": true,
-      "is_purchasable": true,
-      "availability_label": "В наличии",
-      "allow_backorder": true,
-      "available_quantity": 3,
+      "available_quantity": 2,
       "model_id": 1,
       "model_name": "Линейка сумок «Тоут»",
       "model_slug": "shopper-series",
       "is_featured": true,
       "is_new": false,
-      "taxonomy": {},
-      "search_text": "сумка-шоппер из чепрака (коньяк) сумки минималистичный шоппер на каждый день с усиленными ручками на латунных заклёпках. выбор мастера линейка сумок «тоут»"
+      "taxonomy": {
+        "leather_type": [
+          "Чепрак 1.5 мм"
+        ],
+        "leather_color": [
+          "Чёрный"
+        ],
+        "stitch_type": [
+          "Седельный шов"
+        ],
+        "hardware_material": [
+          "Литая латунь"
+        ]
+      },
+      "search_text": "сумка «кросс-боди» (чёрный) сумки компактная городская сумка через плечо из матовой чёрной кожи с регулируемым ремнём. линейка сумок «тоут» чепрак 1.5 мм чёрный седельный шов литая латунь"
     },
     {
-      "id": 1,
-      "name": "Кожаный клатч-лонг на молнии",
+      "id": 5,
+      "name": "Сумка «Портфель Деловой» (Шоколад)",
+      "slug": "bag-briefcase",
+      "category_id": 2,
+      "category_slug": "bags",
+      "price": 29900.0,
+      "price_formatted": "29 900 ₽",
+      "thumb": "assets/images/thumbs/thumb_bag_briefcase_chocolate.webp",
+      "badge": "",
+      "in_stock": true,
+      "is_purchasable": true,
+      "availability_label": "В наличии",
+      "allow_backorder": true,
+      "available_quantity": 2,
+      "model_id": 1,
+      "model_name": "Линейка сумок «Тоут»",
+      "model_slug": "shopper-series",
+      "is_featured": false,
+      "is_new": false,
+      "taxonomy": {
+        "leather_type": [
+          "Чепрак 1.5 мм"
+        ],
+        "leather_color": [
+          "Шоколад"
+        ],
+        "stitch_type": [
+          "Седельный шов"
+        ],
+        "hardware_material": [
+          "Литая латунь"
+        ]
+      },
+      "search_text": "сумка «портфель деловой» (шоколад) сумки структурированный деловой портфель из плотного чепрака цвета шоколад с латунным замком. линейка сумок «тоут» чепрак 1.5 мм шоколад седельный шов литая латунь"
+    },
+    {
+      "id": 3,
+      "name": "Сумка «Шоппер Тоут» (Олива)",
+      "slug": "bag-shopper-olive",
+      "category_id": 2,
+      "category_slug": "bags",
+      "price": 24900.0,
+      "price_formatted": "24 900 ₽",
+      "thumb": "assets/images/thumbs/thumb_bag_shopper_olive.webp",
+      "badge": "Выбор мастера",
+      "in_stock": true,
+      "is_purchasable": true,
+      "availability_label": "В наличии",
+      "allow_backorder": true,
+      "available_quantity": 2,
+      "model_id": 1,
+      "model_name": "Линейка сумок «Тоут»",
+      "model_slug": "shopper-series",
+      "is_featured": true,
+      "is_new": false,
+      "taxonomy": {
+        "leather_type": [
+          "Чепрак 1.5 мм"
+        ],
+        "leather_color": [
+          "Олива"
+        ],
+        "stitch_type": [
+          "Седельный шов"
+        ],
+        "hardware_material": [
+          "Литая латунь"
+        ]
+      },
+      "search_text": "сумка «шоппер тоут» (олива) сумки минималистичный шоппер из плотного чепрака (олива) с усиленными ручками на латунных заклёпках. выбор мастера линейка сумок «тоут» чепрак 1.5 мм олива седельный шов литая латунь"
+    },
+    {
+      "id": 2,
+      "name": "Клатч на молнии (Коньяк)",
       "slug": "clutch-zip",
       "category_id": 3,
       "category_slug": "clutches",
       "price": 10900.0,
       "price_formatted": "10 900 ₽",
-      "thumb": "assets/images/thumbs/thumb_clutch_zip.webp",
-      "badge": "Хит партии #101",
+      "thumb": "assets/images/thumbs/thumb_clutch_zip_cognac.webp",
+      "badge": "Эталон партии #101",
       "in_stock": true,
       "is_purchasable": true,
       "availability_label": "В наличии",
@@ -66,11 +128,24 @@
       "model_slug": "",
       "is_featured": true,
       "is_new": true,
-      "taxonomy": {},
-      "search_text": "кожаный клатч-лонг на молнии клатчи полноразмерный клатч на круговой молнии ykk t5 из кожи растительного дубления (коньяк). хит партии #101"
+      "taxonomy": {
+        "leather_type": [
+          "Чепрак 1.5 мм"
+        ],
+        "leather_color": [
+          "Коньяк"
+        ],
+        "stitch_type": [
+          "Седельный шов"
+        ],
+        "hardware_material": [
+          "Молния YKK"
+        ]
+      },
+      "search_text": "клатч на молнии (коньяк) клатчи полноразмерный клатч на круговой молнии ykk t5 из кожи растительного дубления (коньяк). эталон партии #101 чепрак 1.5 мм коньяк седельный шов молния ykk"
     },
     {
-      "id": 4,
+      "id": 6,
       "name": "Кошелёк бифолд ручного шва",
       "slug": "wallet-bifold",
       "category_id": 4,
@@ -89,54 +164,198 @@
       "model_slug": "",
       "is_featured": true,
       "is_new": true,
-      "taxonomy": {},
-      "search_text": "кошелёк бифолд ручного шва кошельки компактный бифолд на 6 карт и отделение для купюр, сшитый вощёной нитью 0.55 мм. новинка"
+      "taxonomy": {
+        "leather_type": [
+          "Чепрак 1.5 мм"
+        ],
+        "leather_color": [
+          "Коньяк"
+        ],
+        "stitch_type": [
+          "Седельный шов"
+        ]
+      },
+      "search_text": "кошелёк бифолд ручного шва кошельки компактный бифолд на 6 карт и отделение для купюр, сшитый вощёной нитью 0.55 мм. новинка чепрак 1.5 мм коньяк седельный шов"
     },
     {
-      "id": 5,
-      "name": "Ремень классический 38 мм (Коньяк)",
-      "slug": "belt-cognac-38",
+      "id": 7,
+      "name": "Ремень №1 «Классика» (Коньяк)",
+      "slug": "belt-classic",
       "category_id": 5,
       "category_slug": "belts",
       "price": 4800.0,
       "price_formatted": "4 800 ₽",
-      "thumb": "assets/images/thumbs/thumb_belt_cognac.webp",
+      "thumb": "assets/images/thumbs/thumb_belt_classic.webp",
       "badge": "",
       "in_stock": true,
       "is_purchasable": true,
       "availability_label": "В наличии",
       "allow_backorder": true,
-      "available_quantity": 8,
+      "available_quantity": 3,
       "model_id": 2,
       "model_name": "Линейка ремней «Классика»",
       "model_slug": "belt-classic",
       "is_featured": true,
       "is_new": false,
-      "taxonomy": {},
-      "search_text": "ремень классический 38 мм (коньяк) ремни ремень из цельной ременной полосы 4 мм с литой латунной пряжкой. линейка ремней «классика»"
+      "taxonomy": {
+        "leather_type": [
+          "Шорно-седельная"
+        ],
+        "leather_color": [
+          "Коньяк"
+        ],
+        "hardware_material": [
+          "Литая латунь"
+        ],
+        "belt_width": [
+          "38 мм"
+        ]
+      },
+      "search_text": "ремень №1 «классика» (коньяк) ремни классический ремень из цельной ременной полосы 38 мм с литой латунной пряжкой. линейка ремней «классика» шорно-седельная коньяк литая латунь 38 мм"
     },
     {
-      "id": 6,
-      "name": "Ремень классический 40 мм (Шоколад)",
-      "slug": "belt-chocolate-40",
+      "id": 8,
+      "name": "Ремень №2 «Винтажный»",
+      "slug": "belt-vintage",
       "category_id": 5,
       "category_slug": "belts",
-      "price": 5200.0,
-      "price_formatted": "5 200 ₽",
-      "thumb": "assets/images/thumbs/thumb_belt_cognac.webp",
+      "price": 5600.0,
+      "price_formatted": "5 600 ₽",
+      "thumb": "assets/images/thumbs/thumb_belt_vintage.webp",
       "badge": "",
       "in_stock": true,
       "is_purchasable": true,
       "availability_label": "В наличии",
       "allow_backorder": true,
-      "available_quantity": 7,
+      "available_quantity": 3,
       "model_id": 2,
       "model_name": "Линейка ремней «Классика»",
       "model_slug": "belt-classic",
       "is_featured": false,
       "is_new": false,
-      "taxonomy": {},
-      "search_text": "ремень классический 40 мм (шоколад) ремни широкий джинсовый ремень ручной окраски с полированным урезом. линейка ремней «классика»"
+      "taxonomy": {
+        "leather_type": [
+          "Пулл-ап"
+        ],
+        "leather_color": [
+          "Коньяк"
+        ],
+        "hardware_material": [
+          "Античная латунь"
+        ],
+        "belt_width": [
+          "38 мм"
+        ]
+      },
+      "search_text": "ремень №2 «винтажный» ремни винтажный ремень с эффектом пулл-ап и состаренной античной латунной пряжкой. линейка ремней «классика» пулл-ап коньяк античная латунь 38 мм"
+    },
+    {
+      "id": 9,
+      "name": "Ремень №3 «Джинсовый» (Шоколад)",
+      "slug": "belt-denim",
+      "category_id": 5,
+      "category_slug": "belts",
+      "price": 6000.0,
+      "price_formatted": "6 000 ₽",
+      "thumb": "assets/images/thumbs/thumb_belt_denim_chocolate.webp",
+      "badge": "",
+      "in_stock": true,
+      "is_purchasable": true,
+      "availability_label": "В наличии",
+      "allow_backorder": true,
+      "available_quantity": 3,
+      "model_id": 2,
+      "model_name": "Линейка ремней «Классика»",
+      "model_slug": "belt-classic",
+      "is_featured": false,
+      "is_new": false,
+      "taxonomy": {
+        "leather_type": [
+          "Шорно-седельная"
+        ],
+        "leather_color": [
+          "Шоколад"
+        ],
+        "hardware_material": [
+          "Литая латунь"
+        ],
+        "belt_width": [
+          "40 мм"
+        ]
+      },
+      "search_text": "ремень №3 «джинсовый» (шоколад) ремни широкий джинсовый ремень 40 мм из тяжёлой шорно-седельной кожи с массивной пряжкой. линейка ремней «классика» шорно-седельная шоколад литая латунь 40 мм"
+    },
+    {
+      "id": 10,
+      "name": "Ремень №4 «Прошитый» (Чёрный)",
+      "slug": "belt-stitched",
+      "category_id": 5,
+      "category_slug": "belts",
+      "price": 7800.0,
+      "price_formatted": "7 800 ₽",
+      "thumb": "assets/images/thumbs/thumb_belt_stitched_black.webp",
+      "badge": "Ручной шов",
+      "in_stock": true,
+      "is_purchasable": true,
+      "availability_label": "В наличии",
+      "allow_backorder": true,
+      "available_quantity": 3,
+      "model_id": 2,
+      "model_name": "Линейка ремней «Классика»",
+      "model_slug": "belt-classic",
+      "is_featured": false,
+      "is_new": false,
+      "taxonomy": {
+        "leather_type": [
+          "Шорно-седельная"
+        ],
+        "leather_color": [
+          "Чёрный"
+        ],
+        "hardware_material": [
+          "Литая латунь"
+        ],
+        "belt_width": [
+          "38 мм"
+        ]
+      },
+      "search_text": "ремень №4 «прошитый» (чёрный) ремни чёрный ремень, вручную прошитый контрастной вощёной нитью по всему периметру. ручной шов линейка ремней «классика» шорно-седельная чёрный литая латунь 38 мм"
+    },
+    {
+      "id": 11,
+      "name": "Ремень №5 «Премиум» (Бордо)",
+      "slug": "belt-premium",
+      "category_id": 5,
+      "category_slug": "belts",
+      "price": 9100.0,
+      "price_formatted": "9 100 ₽",
+      "thumb": "assets/images/thumbs/thumb_belt_premium_bordeaux.webp",
+      "badge": "",
+      "in_stock": true,
+      "is_purchasable": true,
+      "availability_label": "В наличии",
+      "allow_backorder": true,
+      "available_quantity": 3,
+      "model_id": 2,
+      "model_name": "Линейка ремней «Классика»",
+      "model_slug": "belt-classic",
+      "is_featured": false,
+      "is_new": true,
+      "taxonomy": {
+        "leather_type": [
+          "Чепрак 1.5 мм"
+        ],
+        "leather_color": [
+          "Бордо"
+        ],
+        "hardware_material": [
+          "Литая латунь"
+        ],
+        "belt_width": [
+          "38 мм"
+        ]
+      },
+      "search_text": "ремень №5 «премиум» (бордо) ремни премиальный ремень цвета бордо с двойной прошивкой и зеркальной полировкой уреза. линейка ремней «классика» чепрак 1.5 мм бордо литая латунь 38 мм"
     }
   ],
   "categories": [
@@ -151,7 +370,7 @@
       "id": 2,
       "name": "Сумки",
       "slug": "bags",
-      "count": 2,
+      "count": 3,
       "parent_id": null
     },
     {
@@ -172,14 +391,64 @@
       "id": 5,
       "name": "Ремни",
       "slug": "belts",
-      "count": 2,
+      "count": 5,
       "parent_id": null
     }
   ],
-  "facets": {},
+  "facets": {
+    "leather_type": {
+      "name": "Тип кожи",
+      "type": "select",
+      "unit": "",
+      "values": [
+        "Пулл-ап",
+        "Чепрак 1.5 мм",
+        "Шорно-седельная"
+      ]
+    },
+    "leather_color": {
+      "name": "Цвет кожи",
+      "type": "select",
+      "unit": "",
+      "values": [
+        "Бордо",
+        "Коньяк",
+        "Олива",
+        "Чёрный",
+        "Шоколад"
+      ]
+    },
+    "stitch_type": {
+      "name": "Тип шва",
+      "type": "select",
+      "unit": "",
+      "values": [
+        "Седельный шов"
+      ]
+    },
+    "hardware_material": {
+      "name": "Фурнитура",
+      "type": "select",
+      "unit": "",
+      "values": [
+        "Античная латунь",
+        "Литая латунь",
+        "Молния YKK"
+      ]
+    },
+    "belt_width": {
+      "name": "Ширина ремня",
+      "type": "select",
+      "unit": "мм",
+      "values": [
+        "38 мм",
+        "40 мм"
+      ]
+    }
+  },
   "price_range": {
     "min": 4800.0,
     "max": 29900.0
   },
-  "total_count": 6
+  "total_count": 10
 }
