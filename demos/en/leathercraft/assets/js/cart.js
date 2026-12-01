@@ -18,7 +18,7 @@
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(cart));
     } catch (e) {
-      console.error("Не удалось сохранить корзину в LocalStorage", e);
+      console.error("Failed to save cart to LocalStorage", e);
     }
     updateCartUI();
     initCheckoutPage();
@@ -32,7 +32,7 @@
       const catalog = new Map(products.map((product) => [String(product.id), product]));
       const cart = getCart();
       if (!cart.length) {
-        alert("Корзина пуста.");
+        alert("Cart is empty.");
         return false;
       }
 
@@ -53,14 +53,14 @@
       });
       saveCart(refreshed);
       if (unavailable.size) {
-        alert("Изменилось наличие. Уберите недоступные позиции или уменьшите количество: " +
+        alert("Stock availability changed. Remove unavailable items or reduce quantity: " +
           [...unavailable].join(", "));
         return false;
       }
       return true;
     } catch (error) {
       console.error("Could not check the storefront catalog:", error);
-      alert("Не удалось проверить наличие. Повторите попытку.");
+      alert("Could not verify stock. Please try again.");
       return false;
     }
   }
@@ -73,7 +73,7 @@
     if (modal) {
       modal.style.display = "flex";
     } else {
-      alert(`Заказ ${orderNum} успешно оформлен! Мастер свяжется с вами.`);
+      alert(`Order ${orderNum} placed successfully! The studio will contact you.`);
       window.location.href = "./";
     }
   }
@@ -299,7 +299,7 @@
     if (!itemsContainer) return;
 
     if (cart.length === 0) {
-      itemsContainer.innerHTML = '<div style="text-align: center; color: var(--color-text-muted); padding: 3rem 0;">Корзина пока пуста</div>';
+      itemsContainer.innerHTML = '<div style="text-align: center; color: var(--color-text-muted); padding: 3rem 0;">Your cart is currently empty</div>';
       if (totalEl) totalEl.textContent = `0 ${currencySymbol}`;
       if (tgBtn) tgBtn.style.display = "none";
       if (waBtn) waBtn.style.display = "none";
@@ -332,7 +332,7 @@
               <button type="button" class="btn-qty btn-minus" data-key="${key}">−</button>
               <span style="font-weight: 600; min-width: 1.5rem; text-align: center;">${item.quantity}</span>
               <button type="button" class="btn-qty btn-plus" data-key="${key}">+</button>
-              <button type="button" class="btn-qty btn-remove" data-key="${key}" style="margin-left: auto; color: #ef4444;" title="Удалить">✕</button>
+              <button type="button" class="btn-qty btn-remove" data-key="${key}" style="margin-left: auto; color: #ef4444;" title="Remove">✕</button>
             </div>
           </div>
         </div>
@@ -351,7 +351,7 @@
 
     if (checkoutItemsEl) {
       if (cart.length === 0) {
-        checkoutItemsEl.innerHTML = '<div style="color: var(--color-text-muted); padding: 1rem 0;">Корзина пока пуста</div>';
+        checkoutItemsEl.innerHTML = '<div style="color: var(--color-text-muted); padding: 1rem 0;">Your cart is currently empty</div>';
       } else {
         let chHtml = "";
         cart.forEach((item) => {
@@ -389,15 +389,15 @@
       webBtn.style.display = (showWeb || !showMessenger || (!tgUsername && !waPhone)) ? "block" : "none";
     }
 
-    let orderMsg = "Здравствуйте! Хочу оформить заказ из витрины:\n\n";
+    let orderMsg = "Hello! I would like to place an order from the store:\n\n";
     cart.forEach((item, idx) => {
       let optStr = "";
       if (item.options && Object.keys(item.options).length > 0) {
         optStr = ` (${Object.entries(item.options).map(([k, v]) => `${k}: ${v}`).join(", ")})`;
       }
-      orderMsg += `${idx + 1}. ${item.name}${optStr} — ${item.quantity} шт. × ${formatPrice(item.price, currencySymbol)}\n`;
+      orderMsg += `${idx + 1}. ${item.name}${optStr} — ${item.quantity} pcs × ${formatPrice(item.price, currencySymbol)}\n`;
     });
-    orderMsg += `\n───────────────────────────────\nИтого к оплате: ${formatPrice(totalSum, currencySymbol)}`;
+    orderMsg += `\n───────────────────────────────\nTotal due: ${formatPrice(totalSum, currencySymbol)}`;
 
     if (!showMessenger) {
       if (tgBtn) tgBtn.style.display = "none";
@@ -496,9 +496,9 @@
         return {
           price: 0,
           freeFrom: 0,
-          estDays: "Мгновенно",
+          estDays: "Instant",
           billableKg: 0,
-          parcelText: "Цифровой товар",
+          parcelText: "Digital item",
           isDigitalOnly: true,
         };
       }
@@ -540,7 +540,7 @@
       if (parcel && billableKg > 0) {
         const boxName =
           parcel.standard_parcel && parcel.standard_parcel.box_name ? `${parcel.standard_parcel.box_name}, ` : "";
-        parcelText = `${boxName}${billableKg.toFixed(2)} кг`;
+        parcelText = `${boxName}${billableKg.toFixed(2)} kg`;
       }
 
       return {
@@ -560,12 +560,12 @@
         const res = computeDeliveryForRadio(radio, regionName, goodsTotal, cart);
         const priceEl = card.querySelector(".delivery-card-price");
         if (priceEl) {
-          priceEl.textContent = res.price <= 0 ? "Бесплатно" : formatPrice(res.price);
+          priceEl.textContent = res.price <= 0 ? "Free" : formatPrice(res.price);
         }
         const daysEl = card.querySelector(".delivery-card-days");
         if (daysEl) {
           if (res.estDays) {
-            daysEl.textContent = `Срок: ${res.estDays}`;
+            daysEl.textContent = `Est.: ${res.estDays}`;
             daysEl.style.display = "";
           } else {
             daysEl.style.display = "none";
@@ -584,7 +584,7 @@
       refreshDeliveryCardsUI(selectedRegion, goodsTotal, cart);
 
       let deliveryPrice = 0;
-      let deliveryTitle = "Самовывоз / По согласованию";
+      let deliveryTitle = "Pickup / By arrangement";
       let deliveryCode = "standard";
       let deliveryId = "0";
       let deliveryCalc = { price: 0, freeFrom: 0, estDays: "", billableKg: 0, parcelText: "", isDigitalOnly: false };
@@ -606,7 +606,7 @@
 
       let paymentId = "0";
       let paymentCode = "standard";
-      let paymentTitle = "Оплата по согласованию";
+      let paymentTitle = "Payment by arrangement";
       let feePercent = 0;
 
       if (checkedPayment) {
@@ -620,7 +620,7 @@
       const grandTotal = Math.max(0, goodsTotal + deliveryPrice + feeAmount);
 
       if (goodsSumEl) goodsSumEl.textContent = formatPrice(goodsTotal);
-      if (deliverySumEl) deliverySumEl.textContent = deliveryPrice === 0 ? "Бесплатно" : formatPrice(deliveryPrice);
+      if (deliverySumEl) deliverySumEl.textContent = deliveryPrice === 0 ? "Free" : formatPrice(deliveryPrice);
 
       if (parcelRowEl && parcelInfoEl) {
         if (deliveryCalc.parcelText) {
@@ -635,7 +635,7 @@
         if (deliveryCalc.freeFrom > 0 && goodsTotal < deliveryCalc.freeFrom && deliveryPrice > 0) {
           const left = Math.ceil(deliveryCalc.freeFrom - goodsTotal);
           freeHintRowEl.style.display = "flex";
-          freeHintTextEl.textContent = `До бесплатной доставки: ${formatPrice(left)}`;
+          freeHintTextEl.textContent = `Until free shipping: ${formatPrice(left)}`;
         } else {
           freeHintRowEl.style.display = "none";
         }
@@ -645,7 +645,7 @@
         if (feePercent !== 0) {
           feeRowEl.style.display = "flex";
           if (feeLabelEl) {
-            feeLabelEl.textContent = feePercent > 0 ? `Комиссия (+${feePercent}%):` : `Скидка (${feePercent}%):`;
+            feeLabelEl.textContent = feePercent > 0 ? `Fee (+${feePercent}%):` : `Discount (${feePercent}%):`;
           }
           if (feeSumEl) {
             feeSumEl.textContent = formatPrice(feeAmount);
@@ -786,7 +786,7 @@
     if (messengerBtn) {
       messengerBtn.addEventListener("click", async () => {
         if (consentCb && !consentCb.checked) {
-          alert("Пожалуйста, подтвердите согласие на обработку персональных данных и условия оферты.");
+          alert("Please confirm your consent to personal data processing and the terms of service.");
           consentCb.focus();
           return;
         }
@@ -869,7 +869,7 @@
           if (pEmail) msg += `• Email: ${pEmail}\n`;
         }
 
-        msg += `\n🚚 *Доставка:* ${deliveryTitle} (${deliveryPrice === 0 ? "Бесплатно" : formatPrice(deliveryPrice)})\n`;
+        msg += `\n🚚 *Доставка:* ${deliveryTitle} (${deliveryPrice === 0 ? "Free" : formatPrice(deliveryPrice)})\n`;
         const selReg = hiddenDeliveryRegion ? hiddenDeliveryRegion.value.trim() : "";
         if (selReg) {
           msg += `🗺️ *Регион:* ${selReg}\n`;
@@ -891,14 +891,14 @@
               .map(([k, v]) => `${k}: ${v}`)
               .join(", ")})`;
           }
-          msg += `${idx + 1}. ${it.name}${optStr} — ${it.quantity} шт. × ${formatPrice(it.price)}\n`;
+          msg += `${idx + 1}. ${it.name}${optStr} — ${it.quantity} pcs × ${formatPrice(it.price)}\n`;
         });
 
         if (comment) {
           msg += `\n💬 *Комментарий:* ${comment}\n`;
         }
 
-        msg += `\n💰 *Итого к оплате:* ${formatPrice(parseFloat(grandTotal))}`;
+        msg += `\n💰 *Total due:* ${formatPrice(parseFloat(grandTotal))}`;
 
         const configEl = document.getElementById("store-meta-config");
         const tgUsername = configEl ? configEl.dataset.telegram : "";
@@ -918,7 +918,7 @@
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       if (consentCb && !consentCb.checked) {
-        alert("Пожалуйста, подтвердите согласие на обработку персональных данных и условия оферты.");
+        alert("Please confirm your consent to personal data processing and the terms of service.");
         consentCb.focus();
         return;
       }
@@ -1053,10 +1053,10 @@
           messageText = `🛍️ <b>Новый заказ: ${orderNum}</b>\n👤 <b>Клиент:</b> ${escapeTelegramHtml(clientName)}\n📞 <b>Телефон:</b> ${escapeTelegramHtml(clientPhone)}\n`;
           if (clientEmail) messageText += `✉️ <b>Email:</b> ${escapeTelegramHtml(clientEmail)}\n`;
           if (deliveryAddress) messageText += `📍 <b>Адрес:</b> ${escapeTelegramHtml(deliveryAddress)}\n`;
-          messageText += `🚚 <b>Доставка:</b> ${safeDeliveryTitle} (${deliveryPrice === 0 ? "Бесплатно" : formatPrice(deliveryPrice)})\n💳 <b>Оплата:</b> ${escapeTelegramHtml(paymentTitle)}\n`;
-          messageText += `\n📦 <b>Состав заказа:</b>\n` + cart.map((it, idx) => `${idx + 1}. ${escapeTelegramHtml(it.name)} — ${escapeTelegramHtml(it.quantity)} шт. × ${formatPrice(it.price)} [ID:${escapeTelegramHtml(it.id)}]`).join("\n");
+          messageText += `🚚 <b>Доставка:</b> ${safeDeliveryTitle} (${deliveryPrice === 0 ? "Free" : formatPrice(deliveryPrice)})\n💳 <b>Оплата:</b> ${escapeTelegramHtml(paymentTitle)}\n`;
+          messageText += `\n📦 <b>Состав заказа:</b>\n` + cart.map((it, idx) => `${idx + 1}. ${escapeTelegramHtml(it.name)} — ${escapeTelegramHtml(it.quantity)} pcs × ${formatPrice(it.price)} [ID:${escapeTelegramHtml(it.id)}]`).join("\n");
           if (comment) messageText += `\n\n💬 <b>Комментарий:</b> ${escapeTelegramHtml(comment)}`;
-          messageText += `\n\n💰 <b>Итого к оплате:</b> ${formatPrice(parseFloat(grandTotal))}`;
+          messageText += `\n\n💰 <b>Total due:</b> ${formatPrice(parseFloat(grandTotal))}`;
         }
 
         const response = await fetch(`https://api.telegram.org/bot${tgToken}/sendMessage`, {

@@ -4747,7 +4747,7 @@ body.is-scrolled-mode .hero-overlay__title {
 .catalog-card-row .img-wrapper {
   position: relative;
   width: 100%;
-  aspect-ratio: 4/5;
+  aspect-ratio: 3 / 4;
   overflow: hidden;
   border-radius: 12px;
   background-color: var(--color-product-media-bg, #141414);
@@ -4778,10 +4778,8 @@ body.is-scrolled-mode .hero-overlay__title {
 }
 
 .catalog-card-row .class-badge {
-  display: block;
-  position: absolute;
-  top: 16px;
-  left: 16px;
+  display: inline-block;
+  position: static;
   z-index: 5;
   padding: 6px 12px;
   font-size: 10px;
@@ -5885,8 +5883,8 @@ html[data-theme="dark"] .site-footer .footer-brand-logo[data-logo-mode="dark"] {
   position: absolute !important;
   top: 48% !important;
   left: 50% !important;
-  width: min(34vw, 480px) !important;
-  height: min(74vh, 700px) !important;
+  height: min(72vh, 640px) !important;
+  width: auto !important;
   aspect-ratio: 3 / 4 !important;
   transform: translate3d(-50%, -50%, -240px) scale(0.65) !important;
   opacity: 0 !important;
@@ -5977,6 +5975,38 @@ html[data-theme="dark"] .site-footer .footer-brand-logo[data-logo-mode="dark"] {
 .triptych-hero__gallery-track.is-animating .triptych-hero__image-wrapper.is-prev,
 .triptych-hero__gallery-track.is-animating .triptych-hero__image-wrapper.is-next {
   cursor: pointer !important;
+}
+
+@media (max-width: 768px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  .path-product .triptych-hero {
+    height: calc(100dvh - 140px) !important;
+    min-height: 480px !important;
+    overflow: hidden !important;
+  }
+
+  .triptych-hero {
+    overflow: hidden !important;
+  }
+
+  .triptych-hero__overlay {
+    padding: 0 20px 20px 20px !important;
+  }
+
+  .triptych-hero__image-wrapper {
+    width: min(76vw, 360px) !important;
+    height: auto !important;
+    aspect-ratio: 3 / 4 !important;
+  }
+
+  .triptych-hero__image-wrapper.is-prev,
+  .triptych-hero__image-wrapper.is-next {
+    display: none !important;
+  }
 }
 
 /* Стрелки карусели: еле заметные в покое (opacity 0.15) */
