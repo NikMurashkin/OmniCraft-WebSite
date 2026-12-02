@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Checkout — Leathercraft Studio</title>
-  <meta name="description" content="Checkout at Leathercraft Studio. Choose delivery method and confirm your order.">
+  <meta name="description" content="Оформление заказа в мастерской Leathercraft Studio. Выбор способа доставки и прямой контакт.">
   
   
   <!-- Zero-Flicker Theme Script (FOUC Guard) -->
@@ -47,7 +47,7 @@
   
 
   <!-- Styles -->
-  <link rel="stylesheet" href="../assets/css/style.css?v=0f65a3db">
+  <link rel="stylesheet" href="../assets/css/style.css?v=2f84c9eb">
   <link rel="stylesheet" href="../assets/css/tooltips.css">
   
   
@@ -85,12 +85,12 @@
             
           </span>
         </a>
-        <button type="button" class="nav-menu-btn" id="btn-open-fullscreen-menu" aria-label="Open menu" title="Navigation menu">
+        <button type="button" class="nav-menu-btn" id="btn-open-fullscreen-menu" aria-label="Открыть меню" title="Меню навигации">
           <span class="menu-icon-bars">
             <span class="menu-bar"></span>
             <span class="menu-bar"></span>
           </span>
-          <span class="menu-text">MENU</span>
+          <span class="menu-text">МЕНЮ</span>
         </button>
       </div>
 
@@ -100,7 +100,7 @@
 
       <div class="header-actions">
         
-        <button type="button" class="btn-theme-toggle" id="theme-toggle-btn" aria-label="Toggle theme" title="Light / Dark theme">
+        <button type="button" class="btn-theme-toggle" id="theme-toggle-btn" aria-label="Переключить тему оформления" title="Светлая / Тёмная тема">
           <svg class="icon-theme icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="5"></circle>
             <line x1="12" y1="1" x2="12" y2="3"></line>
@@ -118,7 +118,7 @@
         </button>
         
 
-        <button type="button" class="btn-cart" aria-label="Open cart" title="Cart">
+        <button type="button" class="btn-cart" aria-label="Открыть корзину" title="Корзина">
           <svg class="icon-cart-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="9" cy="21" r="1"></circle>
             <circle cx="20" cy="21" r="1"></circle>
@@ -135,15 +135,15 @@
     
 <section class="section-checkout">
   <div class="container checkout-container">
-    <nav class="breadcrumbs" aria-label="Breadcrumbs">
-      <a href="../">Home</a>
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../">Главная</a>
       <span class="bc-sep">/</span>
       <span class="bc-current">Checkout</span>
     </nav>
 
     <header class="checkout-header">
       <h1 class="checkout-title">Checkout</h1>
-      <p class="checkout-subtitle">Choose a delivery method and confirm your order</p>
+      <p class="checkout-subtitle">Выберите удобный способ доставки и подтвердите заказ</p>
     </header>
 
     <div class="checkout-grid">
@@ -171,17 +171,17 @@
           <input type="hidden" id="selected-payment-fee" name="payment_fee" value="0">
 
           <fieldset class="checkout-fieldset">
-            <legend class="checkout-legend">1. Contact Details</legend>
+            <legend class="checkout-legend">1. Контактные данные</legend>
             <div class="form-group">
-              <label for="client-name">Your name *</label>
-              <input type="text" id="client-name" name="client_name" required placeholder="John Doe" class="form-input">
+              <label for="client-name">Ваше имя *</label>
+              <input type="text" id="client-name" name="client_name" required placeholder="Иван Иванов" class="form-input">
             </div>
             <div class="form-group">
-              <label for="client-phone">Contact phone (Telegram / WhatsApp) *</label>
+              <label for="client-phone">Телефон для связи (Telegram / WhatsApp) *</label>
               <input type="tel" id="client-phone" name="client_phone" required placeholder="+7 900 123-45-67" class="form-input">
             </div>
             <div class="form-group">
-              <label for="client-email">Email (for confirmation & receipt)</label>
+              <label for="client-email">Email (для подтверждения и чека)</label>
               <input type="email" id="client-email" name="client_email" placeholder="client@example.com" class="form-input">
             </div>
           </fieldset>
@@ -190,82 +190,82 @@
           <div class="checkout-gift-toggle-block" style="margin-bottom: 1.5rem; padding: 0.85rem 1rem; background: var(--bg-card, #f8f9fa); border-radius: 8px; border: 1px dashed var(--border-color, #d0d7de);">
             <label class="custom-checkbox-label" style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; font-weight: 600;">
               <input type="checkbox" id="is-gift-checkbox" name="is_gift" value="1">
-              <span>🎁 Order as a gift (different recipient)</span>
+              <span>🎁 Заказ в подарок (получателем буду не я)</span>
             </label>
             <div id="gift-fields-group" style="display: none; margin-top: 0.85rem; padding-top: 0.75rem; border-top: 1px solid var(--border-color, #e0e0e0);">
               <div class="form-group">
-                <label for="recipient-name">Recipient full name *</label>
-                <input type="text" id="recipient-name" name="recipient_name" placeholder="Gift recipient (for courier/pickup ID check)" class="form-input">
+                <label for="recipient-name">ФИО получателя *</label>
+                <input type="text" id="recipient-name" name="recipient_name" placeholder="Получатель подарка (для выдачи по паспорту/СДЭК)" class="form-input">
               </div>
               <div class="form-group">
-                <label for="recipient-phone">Recipient phone *</label>
-                <input type="tel" id="recipient-phone" name="recipient_phone" placeholder="+7 900 000-00-00 (for delivery SMS code)" class="form-input">
+                <label for="recipient-phone">Телефон получателя *</label>
+                <input type="tel" id="recipient-phone" name="recipient_phone" placeholder="+7 900 000-00-00 (для SMS-кода получения/курьера)" class="form-input">
               </div>
               <div class="form-row" style="display: flex; gap: 1rem;">
                 <div class="form-group" style="flex: 1;">
-                  <label for="gift-delivery-date">Preferred delivery date</label>
+                  <label for="gift-delivery-date">Желаемая дата доставки</label>
                   <input type="date" id="gift-delivery-date" name="gift_delivery_date" class="form-input">
                 </div>
                 <div class="form-group" style="flex: 1; display: flex; align-items: flex-end; padding-bottom: 0.5rem;">
                   <label class="custom-checkbox-label" style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; font-size: 0.9rem;">
                     <input type="checkbox" id="is-surprise-checkbox" name="is_surprise" value="1">
-                    <span>🤫 Surprise gift (no early SMS to recipient)</span>
+                    <span>🤫 Сюрприз (без ранних SMS получателю)</span>
                   </label>
                 </div>
               </div>
               <div class="form-group">
-                <label for="gift-card-text">Gift card message (handwritten by the artisan)</label>
-                <textarea id="gift-card-text" name="gift_card_text" rows="2" placeholder="Warmest wishes..." class="form-input"></textarea>
+                <label for="gift-card-text">Текст открытки / пожелания (мастер подпишет от руки)</label>
+                <textarea id="gift-card-text" name="gift_card_text" rows="2" placeholder="С наилучшими пожеланиями от всего сердца..." class="form-input"></textarea>
               </div>
             </div>
           </div>
 
           <fieldset class="checkout-fieldset">
-            <legend class="checkout-legend">2. Delivery Method</legend>
+            <legend class="checkout-legend">2. Способ доставки</legend>
             <div class="form-group" id="delivery-region-group" style="margin-bottom: 1rem;">
-              <label for="delivery-region-select">Delivery Region</label>
+              <label for="delivery-region-select">Регион доставки</label>
               <select id="delivery-region-select" name="delivery_region" class="form-input">
-                <option value="">Select region (for accurate calculation)</option>
-                <option value="Moscow">Moscow</option>
-                <option value="Moscow Oblast">Moscow Oblast</option>
-                <option value="Saint Petersburg">Saint Petersburg</option>
-                <option value="Leningrad Oblast">Leningrad Oblast</option>
-                <option value="Belgorod Oblast">Belgorod Oblast</option>
-                <option value="Bryansk Oblast">Bryansk Oblast</option>
-                <option value="Vladimir Oblast">Vladimir Oblast</option>
-                <option value="Voronezh Oblast">Voronezh Oblast</option>
-                <option value="Ivanovo Oblast">Ivanovo Oblast</option>
-                <option value="Kaluga Oblast">Kaluga Oblast</option>
-                <option value="Kostroma Oblast">Kostroma Oblast</option>
-                <option value="Kursk Oblast">Kursk Oblast</option>
-                <option value="Lipetsk Oblast">Lipetsk Oblast</option>
-                <option value="Oryol Oblast">Oryol Oblast</option>
-                <option value="Ryazan Oblast">Ryazan Oblast</option>
-                <option value="Smolensk Oblast">Smolensk Oblast</option>
-                <option value="Tambov Oblast">Tambov Oblast</option>
-                <option value="Tver Oblast">Tver Oblast</option>
-                <option value="Tula Oblast">Tula Oblast</option>
-                <option value="Yaroslavl Oblast">Yaroslavl Oblast</option>
-                <option value="Krasnodar Krai">Krasnodar Krai</option>
-                <option value="Rostov Oblast">Rostov Oblast</option>
-                <option value="Republic of Tatarstan">Republic of Tatarstan</option>
-                <option value="Samara Oblast">Samara Oblast</option>
-                <option value="Nizhny Novgorod Oblast">Nizhny Novgorod Oblast</option>
-                <option value="Sverdlovsk Oblast">Sverdlovsk Oblast</option>
-                <option value="Chelyabinsk Oblast">Chelyabinsk Oblast</option>
-                <option value="Tyumen Oblast">Tyumen Oblast</option>
-                <option value="Perm Krai">Perm Krai</option>
-                <option value="Novosibirsk Oblast">Novosibirsk Oblast</option>
-                <option value="Omsk Oblast">Omsk Oblast</option>
-                <option value="Krasnoyarsk Krai">Krasnoyarsk Krai</option>
-                <option value="Tomsk Oblast">Tomsk Oblast</option>
-                <option value="Altai Krai">Altai Krai</option>
-                <option value="Irkutsk Oblast">Irkutsk Oblast</option>
-                <option value="Primorsky Krai">Primorsky Krai</option>
-                <option value="Khabarovsk Krai">Khabarovsk Krai</option>
-                <option value="Belarus">Belarus</option>
-                <option value="Kazakhstan">Kazakhstan</option>
-                <option value="Other Region / Country">Other Region / Country</option>
+                <option value="">Выберите регион (для точного расчёта)</option>
+                <option value="Москва">Москва</option>
+                <option value="Московская область">Московская область</option>
+                <option value="Санкт-Петербург">Санкт-Петербург</option>
+                <option value="Ленинградская область">Ленинградская область</option>
+                <option value="Белгородская область">Белгородская область</option>
+                <option value="Брянская область">Брянская область</option>
+                <option value="Владимирская область">Владимирская область</option>
+                <option value="Воронежская область">Воронежская область</option>
+                <option value="Ивановская область">Ивановская область</option>
+                <option value="Калужская область">Калужская область</option>
+                <option value="Костромская область">Костромская область</option>
+                <option value="Курская область">Курская область</option>
+                <option value="Липецкая область">Липецкая область</option>
+                <option value="Орловская область">Орловская область</option>
+                <option value="Рязанская область">Рязанская область</option>
+                <option value="Смоленская область">Смоленская область</option>
+                <option value="Тамбовская область">Тамбовская область</option>
+                <option value="Тверская область">Тверская область</option>
+                <option value="Тульская область">Тульская область</option>
+                <option value="Ярославская область">Ярославская область</option>
+                <option value="Краснодарский край">Краснодарский край</option>
+                <option value="Ростовская область">Ростовская область</option>
+                <option value="Республика Татарстан">Республика Татарстан</option>
+                <option value="Самарская область">Самарская область</option>
+                <option value="Нижегородская область">Нижегородская область</option>
+                <option value="Свердловская область">Свердловская область</option>
+                <option value="Челябинская область">Челябинская область</option>
+                <option value="Тюменская область">Тюменская область</option>
+                <option value="Пермский край">Пермский край</option>
+                <option value="Новосибирская область">Новосибирская область</option>
+                <option value="Омская область">Омская область</option>
+                <option value="Красноярский край">Красноярский край</option>
+                <option value="Томская область">Томская область</option>
+                <option value="Алтайский край">Алтайский край</option>
+                <option value="Иркутская область">Иркутская область</option>
+                <option value="Приморский край">Приморский край</option>
+                <option value="Хабаровский край">Хабаровский край</option>
+                <option value="Беларусь">Беларусь</option>
+                <option value="Казахстан">Казахстан</option>
+                <option value="Другой регион / Страна">Другой регион / Страна</option>
               </select>
             </div>
             <div class="delivery-options-list">
@@ -289,7 +289,7 @@
                       <strong class="delivery-card-title">Courier Express (Pickup Point)</strong>
                       <span class="delivery-card-price">450 ₽</span>
                     </div>
-                    <span class="delivery-card-days" >Est.: 2–4 days</span>
+                    <span class="delivery-card-days" >Срок: 2–4 days</span>
                     
                   </div>
                 </label>
@@ -312,7 +312,7 @@
                       <strong class="delivery-card-title">Postal Priority Shipping</strong>
                       <span class="delivery-card-price">390 ₽</span>
                     </div>
-                    <span class="delivery-card-days" >Est.: 4–7 days</span>
+                    <span class="delivery-card-days" >Срок: 4–7 days</span>
                     
                   </div>
                 </label>
@@ -333,9 +333,9 @@
                   <div class="delivery-card-body">
                     <div class="delivery-card-title-row">
                       <strong class="delivery-card-title">Studio Pickup</strong>
-                      <span class="delivery-card-price">Free</span>
+                      <span class="delivery-card-price">Бесплатно</span>
                     </div>
-                    <span class="delivery-card-days" >Est.: Today</span>
+                    <span class="delivery-card-days" >Срок: Today</span>
                     
                   </div>
                 </label>
@@ -346,18 +346,18 @@
 
             <!-- Динамические адресные поля -->
             <div id="delivery-address-group" class="form-group" style="margin-top: 1rem;">
-              <label for="delivery-address" id="delivery-address-label">City and delivery address *</label>
-              <textarea id="delivery-address" name="delivery_address" rows="2" placeholder="10 Arbat St, Apt 5, Moscow (or pickup point)" class="form-input"></textarea>
+              <label for="delivery-address" id="delivery-address-label">Город и адрес доставки *</label>
+              <textarea id="delivery-address" name="delivery_address" rows="2" placeholder="г. Москва, ул. Арбат, д. 10, кв. 5 (или адрес ПВЗ)" class="form-input"></textarea>
             </div>
 
             <div class="form-group">
-              <label for="order-comment">Order note (preferences, size, color)</label>
-              <textarea id="order-comment" name="comment" rows="2" placeholder="Engraving, custom size..." class="form-input"></textarea>
+              <label for="order-comment">Комментарий к заказу (пожелания, размер, цвет)</label>
+              <textarea id="order-comment" name="comment" rows="2" placeholder="Гравировка, индивидуальный размер..." class="form-input"></textarea>
             </div>
           </fieldset>
 
           <fieldset class="checkout-fieldset" id="checkout-payment-fieldset">
-            <legend class="checkout-legend">3. Payment Method</legend>
+            <legend class="checkout-legend">3. Способ оплаты</legend>
             <div class="payment-options-list">
               
                 
@@ -388,7 +388,7 @@
           <div class="form-group consent-group" style="margin-top: 1.25rem; margin-bottom: 1.25rem;">
             <label class="custom-checkbox-label" style="display: flex; align-items: flex-start; gap: 0.5rem; cursor: pointer; font-size: 0.88rem; line-height: 1.4;">
               <input type="checkbox" id="consent-152fz" name="consent_152fz" required value="1" style="margin-top: 0.2rem;">
-              <span>I consent to personal data processing in accordance with the <a href="../pages/privacy" target="_blank" style="text-decoration: underline;">Privacy Policy</a> and accept the terms of the <a href="../pages/terms" target="_blank" style="text-decoration: underline;">Public Offer</a> *</span>
+              <span>Я даю согласие на обработку персональных данных в соответствии с <a href="../pages/privacy" target="_blank" style="text-decoration: underline;">Политикой конфиденциальности</a> и принимаю условия <a href="../pages/terms" target="_blank" style="text-decoration: underline;">Публичной оферты</a> *</span>
             </label>
           </div>
 
@@ -396,7 +396,7 @@
             
             <!-- Пресет прямого мессенджера -->
             <button type="button" id="btn-messenger-order" class="btn-primary-action btn-large">
-              💬 Checkout via Telegram
+              💬 Оформить заказ через Telegram
             </button>
             
           </div>
@@ -404,7 +404,7 @@
           
 
           <p class="checkout-legal-hint">
-            By clicking the button, you agree to the <a href="../pages/privacy" target="_blank">Privacy Policy</a> and service rules.
+            Нажимая кнопку, вы соглашаетесь с <a href="../pages/privacy" target="_blank">Политикой конфиденциальности</a> и правилами обслуживания.
           </p>
         </form>
       </div>
@@ -412,32 +412,32 @@
       <!-- Правая колонка: сводка корзины -->
       <div class="checkout-summary-col">
         <div class="order-summary-card">
-          <h3 class="summary-title">Your Order</h3>
+          <h3 class="summary-title">Ваш заказ</h3>
           <div id="checkout-items-list" class="summary-items-list">
             <!-- Заполняется из localStorage -->
           </div>
           <div class="summary-totals">
             <div class="summary-row">
-              <span>Items:</span>
+              <span>Товары:</span>
               <span id="summary-goods-sum">0 ₽</span>
             </div>
             <div class="summary-row">
-              <span>Shipping:</span>
+              <span>Доставка:</span>
               <span id="summary-delivery-sum">0 ₽</span>
             </div>
             <div class="summary-row" id="summary-parcel-row" style="display:none; font-size: 0.85em; opacity: 0.85;">
-              <span>Parcel:</span>
+              <span>Посылка:</span>
               <span id="summary-parcel-info">—</span>
             </div>
             <div class="summary-row" id="summary-free-hint-row" style="display:none; font-size: 0.85em; color: var(--accent-color, #2e7d32);">
               <span id="summary-free-hint-text"></span>
             </div>
             <div class="summary-row" id="summary-payment-fee-row" style="display:none;">
-              <span id="summary-payment-fee-label">Fee / Discount:</span>
+              <span id="summary-payment-fee-label">Комиссия / Скидка:</span>
               <span id="summary-payment-fee-sum">0 ₽</span>
             </div>
             <div class="summary-row summary-total-row">
-              <strong>Total:</strong>
+              <strong>Итого:</strong>
               <strong id="summary-final-total">0 ₽</strong>
             </div>
           </div>
@@ -451,12 +451,12 @@
 <div id="order-success-modal" class="order-modal-backdrop" style="display:none;">
   <div class="order-modal-card">
     <div class="order-modal-icon">✅</div>
-    <h3 class="order-modal-title">Order placed successfully!</h3>
+    <h3 class="order-modal-title">Заказ успешно оформлен!</h3>
     <p class="order-modal-desc">
-      Your order number: <strong id="success-order-num"></strong>.<br>
-      The studio will contact you to confirm delivery.
+      Номер вашего заказа: <strong id="success-order-num"></strong>.<br>
+      Мастер свяжется с вами для подтверждения доставки.
     </p>
-    <a href="../" class="btn-primary-action btn-large">Back to store</a>
+    <a href="../" class="btn-primary-action btn-large">Вернуться в магазин</a>
   </div>
 </div>
 
@@ -464,24 +464,24 @@
 
   <!-- Cart Modal & Drawer -->
   <div class="cart-modal-backdrop"></div>
-  <aside class="cart-drawer" aria-label="Shopping cart">
+  <aside class="cart-drawer" aria-label="Корзина покупок">
     <div class="cart-header">
-      <h3 class="cart-title">Order cart</h3>
-      <button type="button" class="btn-close-cart" aria-label="Close cart">✕</button>
+      <h3 class="cart-title">Корзина заказа</h3>
+      <button type="button" class="btn-close-cart" aria-label="Закрыть корзину">✕</button>
     </div>
     <div class="cart-items">
       <!-- Наполняется скриптом cart.js -->
     </div>
     <div class="cart-footer">
       <div class="cart-total-row">
-        <span>Total:</span>
+        <span>Итого:</span>
         <span class="cart-total-amount">0 ₽</span>
       </div>
 
       <div class="cart-cta-group">
         
         <a href="../checkout/" class="btn-checkout">
-          Checkout
+          Оформить заказ
         </a>
         
         
@@ -490,7 +490,7 @@
 
 
       <div class="cart-152-fz-notice">
-        Direct messenger checkout does not require entering personal data on the site.
+        Прямой заказ в мессенджер не требует ввода персональных данных на сайте.
       </div>
     </div>
   </aside>
@@ -538,15 +538,15 @@
           
           <ul class="footer-link-list footer-brand-links">
             <li><a href="../blog/">Blog</a></li>
-            <li><a href="../pages/about">About Us</a></li>
+            <li><a href="../pages/about">О нас</a></li>
             <li><a href="../pages/contact">Contact</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Shop</h4>
+          <h4>Магазин</h4>
           <ul class="footer-link-list">
-            <li><a href="../catalog/">All products</a></li>
+            <li><a href="../catalog/">Все товары</a></li>
             
             <li><a href="../catalog/bags/">Bags</a></li>
             
@@ -592,7 +592,7 @@
               
             
             
-            <li><a href="../">Shipping & Payment</a></li>
+            <li><a href="../">Оплата и доставка</a></li>
             
           </ul>
         </div>
@@ -611,8 +611,11 @@
               
               
             
+              
+              
             
-            <div class="footer-contact-channels-line">| Telegram</div>
+            
+            <div class="footer-contact-channels-line">| Telegram, WhatsApp</div>
             
             
             <div class="footer-contact-city">Austin, TX</div>
@@ -621,18 +624,19 @@
             <a href="mailto:master@example.com" class="footer-contact-email">master@example.com</a>
             
             
-            <div class="footer-social-label">Follow us:</div>
-            <div class="footer-social-dock" aria-label="Messengers and social media">
+            <div class="footer-social-label">Мы в социальных сетях:</div>
+            <div class="footer-social-dock" aria-label="Мессенджеры и социальные сети">
               
               <a href="https://t.me/example_leathercraft" target="_blank" rel="noopener" class="contact-icon-btn" title="Telegram: @example_leathercraft" aria-label="Telegram: @example_leathercraft">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
               </a>
               
-              <a href="https://wa.me/70000000000" target="_blank" rel="noopener" class="contact-icon-btn" title="WhatsApp: +7 000 000 00 00" aria-label="WhatsApp: +7 000 000 00 00">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.328-5.141-4.531-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .578.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.281.5-.141.172-.297.375-.422.5-.141.141-.281.297-.125.578.156.281.703 1.156 1.516 1.875 1.047.938 1.922 1.234 2.203 1.375.281.141.453.109.625-.078.172-.188.734-.859.938-1.156.203-.297.406-.25.672-.156.266.094 1.703.797 1.984.953.281.156.469.219.547.344.078.125.078.734-.172 1.438z"/></svg>
+              <a href="https://wa.me/10000000000" target="_blank" rel="noopener" class="contact-icon-btn" title="WhatsApp: +1 0000000000" aria-label="WhatsApp: +1 0000000000">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
               </a>
+              
               <a href="mailto:master@example.com" class="contact-icon-btn" title="Email: master@example.com" aria-label="Email: master@example.com">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>
               </a>
               
             </div>
@@ -640,17 +644,13 @@
           </div>
         </div>
       </div>
-      <div class="footer-demo-notice" role="note">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
-        <span>This is not a real store, this is a demonstration website</span>
-      </div>
       <div class="footer-bottom">
         <div class="footer-bottom-meta">
-          <span>© 2026 Leathercraft Studio. All rights reserved.</span>
+          <span>© 2026 Leathercraft Studio. Все права защищены.</span>
           
             
             
-            <nav class="footer-bottom-legal" aria-label="Legal information">
+            <nav class="footer-bottom-legal" aria-label="Правовая информация">
               
               <a href="../pages/privacy" class="footer-legal-link">Privacy</a>
               
@@ -661,7 +661,7 @@
           
         </div>
         
-        <span>Powered by <a href="https://omnicraft-erp.com" target="_blank" rel="noopener" class="footer-credit-link">OmniCraft ERP</a></span>
+        <span>Сделано с помощью <a href="https://omnicraft-erp.com" target="_blank" rel="noopener" class="footer-credit-link">ОмниКрафт ЕРП</a></span>
         
       </div>
     </div>
@@ -673,21 +673,21 @@
        data-whatsapp="" 
        data-currency="₽" 
        data-cta-show-web="1"
-       data-cta-text-web="Checkout"
+       data-cta-text-web="Оформить заказ"
        data-cta-show-messenger="1"
-       data-cta-text-messenger="Order via Messenger"
+       data-cta-text-messenger="Оформить в мессенджере"
        data-cta-show-ask="1"
-       data-cta-text-ask="Ask about this item"
+       data-cta-text-ask="Задать вопрос по товару"
        data-primary-messenger="telegram"
        data-e2ee-enabled="1"
        data-e2ee-public-key="-----BEGIN PUBLIC KEY-----
-MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0ItH1cy37+NIaZp+5WlW
-4O3mtmteNzJy6pa0a1lmrffjkZ+TaJKq8jOtk1LwfsUVAJA6qce7jSQWyDjvcNwj
-n4U2lzrZHHDjsv+76i7+ZEO3rCBvsob4Rw+e5TxDCYF+TvFV0Pxs1CM35lYkue8M
-2EG65tb5sEHgFSuArHzx6bo2nj9HsCItRvXgrY/vzQm3K9+49ieaOXNfkbLMvJDH
-cYv1WmCCYmj/fzGW+HlOAXpPk7+mknwaFK17BCt7cFV/eT9j0Yi2lBzTCt2Dpzob
-ZOX+l4Q+EaOQne1fQdx2AMTSVfEhtVgG1+QuvFaYeRfOLC7xxbgRWp+Ze00GHkWq
-8wIDAQAB
+MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1npNJ2pdLNPJxE+JGlfG
+c3Ez5F9D8LnPVELp1YMk7BKjMRVhdpPTULj3bY0FfPmgIIJf0+u0yVkn9tcb/zxi
+F/ZU4GIje71TUPq4gU8niZoZyQuLXyLpJPNXILzQ4ZQ/8A1QoHQfPmpcuxg8KKxc
+LQGcTrJQlOKjWjbBAS4QsDQY7Q56AgVfRUlv4dsHegU/M8JT6oeQu5UrxLs/afsx
+0jQ88/lL84f8Q8z//8E8ERv+NRP8pHYVTfJ02R7QsuIcpxrIXyF76YA1940w0GdE
+wuF2nhMhfelb/6mf/1Km98IoH754/O/FTzC/0+0Lk6lFgSByWFa42nmXWakH6RlD
+5wIDAQAB
 -----END PUBLIC KEY-----
 "
        data-order-channel="direct"
@@ -700,9 +700,9 @@ ZOX+l4Q+EaOQne1fQdx2AMTSVfEhtVgG1+QuvFaYeRfOLC7xxbgRWp+Ze00GHkWq
     type="button"
     id="store-smart-scroll-btn"
     class="store-scroll-btn is-down"
-    aria-label="Scroll down"
+    aria-label="Вниз страницы"
     aria-hidden="true"
-    title="Scroll down"
+    title="Вниз страницы"
     tabindex="-1"
   >
     <svg
@@ -801,7 +801,7 @@ ZOX+l4Q+EaOQne1fQdx2AMTSVfEhtVgG1+QuvFaYeRfOLC7xxbgRWp+Ze00GHkWq
         scrollBtn.classList.toggle('is-down', isDown);
         scrollBtn.classList.toggle('is-up', !isDown);
 
-        var label = isDown ? 'Scroll down' : 'Back to top';
+        var label = isDown ? 'Вниз страницы' : 'Наверх страницы';
         scrollBtn.setAttribute('aria-label', label);
         scrollBtn.setAttribute('title', label);
       }
@@ -860,7 +860,7 @@ ZOX+l4Q+EaOQne1fQdx2AMTSVfEhtVgG1+QuvFaYeRfOLC7xxbgRWp+Ze00GHkWq
             
           </span>
         </a>
-        <button type="button" class="fullscreen-menu-close" id="btn-close-fullscreen-menu" aria-label="Close menu">
+        <button type="button" class="fullscreen-menu-close" id="btn-close-fullscreen-menu" aria-label="Закрыть меню">
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <line x1="18" y1="6" x2="6" y2="18"></line>
             <line x1="6" y1="6" x2="18" y2="18"></line>
@@ -970,7 +970,7 @@ ZOX+l4Q+EaOQne1fQdx2AMTSVfEhtVgG1+QuvFaYeRfOLC7xxbgRWp+Ze00GHkWq
 
       <div class="fullscreen-menu-footer">
         <div class="menu-contacts-col">
-          <span class="menu-footer-label">Contact the maker</span>
+          <span class="menu-footer-label">Связь с автором</span>
           
           <a href="tel:+10000000000" class="menu-phone-hero menu-contact-phone">+1 0000000000</a>
           
@@ -981,17 +981,18 @@ ZOX+l4Q+EaOQne1fQdx2AMTSVfEhtVgG1+QuvFaYeRfOLC7xxbgRWp+Ze00GHkWq
           <span class="menu-contact-city">Austin, TX</span>
           
           
-          <div class="menu-social-dock" aria-label="Messengers and social media">
+          <div class="menu-social-dock" aria-label="Мессенджеры и социальные сети">
             
             <a href="https://t.me/example_leathercraft" target="_blank" rel="noopener" class="menu-contact-icon-btn" title="Telegram: @example_leathercraft" aria-label="Telegram: @example_leathercraft">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
             </a>
             
-            <a href="https://wa.me/70000000000" target="_blank" rel="noopener" class="menu-contact-icon-btn" title="WhatsApp: +7 000 000 00 00" aria-label="WhatsApp: +7 000 000 00 00">
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.328-5.141-4.531-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .578.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.281.5-.141.172-.297.375-.422.5-.141.141-.281.297-.125.578.156.281.703 1.156 1.516 1.875 1.047.938 1.922 1.234 2.203 1.375.281.141.453.109.625-.078.172-.188.734-.859.938-1.156.203-.297.406-.25.672-.156.266.094 1.703.797 1.984.953.281.156.469.219.547.344.078.125.078.734-.172 1.438z"/></svg>
+            <a href="https://wa.me/10000000000" target="_blank" rel="noopener" class="menu-contact-icon-btn" title="WhatsApp: +1 0000000000" aria-label="WhatsApp: +1 0000000000">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
             </a>
+            
             <a href="mailto:master@example.com" class="menu-contact-icon-btn" title="Email: master@example.com" aria-label="Email: master@example.com">
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>
             </a>
             
           </div>
