@@ -1,6 +1,6 @@
 # OmniCraft ERP
 
-> Offline-first Windows desktop ERP for artisans, workshops, service businesses, and micro-enterprises (production, services, inventory, cash flow, personal capital, online storefront), plus standalone ecosystem apps such as OmniCraft Ambassador.
+> Offline-first Windows desktop ERP for artisans, workshops, service businesses, and micro-enterprises (production, services, inventory, cash flow, personal capital, online storefront), plus standalone ecosystem apps such as OmniCraft Partner Hub.
 
 ## Core, Pricing & Licensing
 - [Get License](https://omnicraft-erp.com/docs/buy-license): Official pricing plans, lifetime licenses, and device management center for OmniCraft ERP.
@@ -11,16 +11,16 @@
 - [ru/index.md](https://omnicraft-erp.com/ru/)
 
 ## Standalone Ecosystem Apps
-- [Standalone FAQ — Ambassador](https://omnicraft-erp.com/apps/ambassador/guide/faq): Frequently asked questions about portable Ambassador.exe — free ecosystem license token, sharing keys with full OmniCraft ERP, and redeeming internal bonus points.
-- [Setup & First Launch — Ambassador](https://omnicraft-erp.com/apps/ambassador/guide/install): Step-by-step instructions for running standalone Ambassador.exe, issuing a free ecosystem license key, or linking an existing OmniCraft ERP token.
-- [App Updates — Ambassador](https://omnicraft-erp.com/apps/ambassador/guide/update): How automatic update verification works in standalone Ambassador.exe, including cryptographic manifest checks and safe manual updates without losing data.
-- [Ambassador — Standalone Promotion & Partner App](https://omnicraft-erp.com/apps/ambassador/): Download the free portable Ambassador.exe app from OmniCraft ERP to build tracking links, manage workshop campaigns, and redeem bonus points for licenses and add-ons.
 - [OmniCraft ERP Ecosystem Apps](https://omnicraft-erp.com/apps/): Portable standalone desktop utilities of the OmniCraft ERP ecosystem for workshop promotion, referral tracking, and quick workflows without installing the full ERP suite.
-- [Частые вопросы по отдельной программе «Амбассадор»](https://omnicraft-erp.com/ru/apps/ambassador/guide/faq): Ответы на частые вопросы об отдельной программе Ambassador.exe — бесплатный лицензионный токен, единая учётная запись с ОмниКрафт ЕРП, начисление и обмен бонусных баллов.
-- [Установка и первый запуск «Амбассадор»](https://omnicraft-erp.com/ru/apps/ambassador/guide/install): Пошаговая инструкция по запуску отдельной программы Ambassador.exe, выпуску бесплатного ключа экосистемы или привязке действующей лицензии ОмниКрафт ЕРП.
-- [Обновление программы «Амбассадор»](https://omnicraft-erp.com/ru/apps/ambassador/guide/update): Как работает автоматическая проверка обновлений отдельной программы Ambassador.exe, криптографическая проверка подписи и ручное обновление с сохранением базы данных.
-- [Амбассадор — отдельная программа продвижения и партнёрского кабинета](https://omnicraft-erp.com/ru/apps/ambassador/): Скачайте бесплатную портативную программу Амбассадор (Ambassador.exe) от ОмниКрафт ЕРП для генерации ссылок с метками, ведения рекламных кампаний и накопления бонусов на лицензии.
+- [Standalone FAQ — Partner Hub](https://omnicraft-erp.com/apps/partner/guide/faq): Frequently asked questions about portable PartnerHub.exe — free ecosystem license token, sharing keys with full OmniCraft ERP, and redeeming internal bonus points.
+- [Setup & First Launch — Partner Hub](https://omnicraft-erp.com/apps/partner/guide/install): Step-by-step instructions for running standalone PartnerHub.exe, issuing a free ecosystem license key, or linking an existing OmniCraft ERP token.
+- [App Updates — Partner Hub](https://omnicraft-erp.com/apps/partner/guide/update): How automatic update verification works in standalone PartnerHub.exe, including cryptographic manifest checks and safe manual updates without losing data.
+- [Partner Hub — Standalone Promotion & Partner App](https://omnicraft-erp.com/apps/partner/): Download the free portable PartnerHub.exe app from OmniCraft ERP to build tracking links, manage workshop campaigns, and redeem bonus points for licenses and add-ons.
 - [Отдельные программы экосистемы ОмниКрафт ЕРП](https://omnicraft-erp.com/ru/apps/): Портативные программы и вспомогательные утилиты экосистемы ОмниКрафт ЕРП для продвижения мастерской, партнёрского кабинета и работы без установки основного комплекса.
+- [Частые вопросы по отдельной программе «Партнёрский кабинет»](https://omnicraft-erp.com/ru/apps/partner/guide/faq): Ответы на частые вопросы об отдельной программе PartnerHub.exe — бесплатный лицензионный токен, единая учётная запись с ОмниКрафт ЕРП, начисление и обмен бонусных баллов.
+- [Установка и первый запуск «Партнёрский кабинет»](https://omnicraft-erp.com/ru/apps/partner/guide/install): Пошаговая инструкция по запуску отдельной программы PartnerHub.exe, выпуску бесплатного ключа экосистемы или привязке действующей лицензии ОмниКрафт ЕРП.
+- [Обновление программы «Партнёрский кабинет»](https://omnicraft-erp.com/ru/apps/partner/guide/update): Как работает автоматическая проверка обновлений отдельной программы PartnerHub.exe, криптографическая проверка подписи и ручное обновление с сохранением базы данных.
+- [Партнёрский кабинет — отдельная программа продвижения и партнёрского кабинета](https://omnicraft-erp.com/ru/apps/partner/): Скачайте бесплатную портативную программу Партнёрский кабинет (PartnerHub.exe) от ОмниКрафт ЕРП для генерации ссылок с метками, ведения рекламных кампаний и накопления бонусов на лицензии.
 
 ## Documentation
 - [.landings/.last_backup/en.md](https://omnicraft-erp.com/.landings/.last_backup/en)
@@ -31,11 +31,12 @@
 - [.landings/v2-craft-focus/ru.md](https://omnicraft-erp.com/.landings/v2-craft-focus/ru)
 - [About the Developers](https://omnicraft-erp.com/docs/about): The background of OmniCraft ERP, craft workshop origins, and practical engineering principles.
 - [Backups & Data Security](https://omnicraft-erp.com/docs/backups): Automatic generation snapshots, manual export to ZIP and CSV, selective restoration, and database resilience in OmniCraft ERP.
-- [Batch Production Accounting in a Leathercraft Workshop](https://omnicraft-erp.com/docs/cases/production): Step-by-step batch production accounting for 10 handmade leather clutches in OmniCraft ERP: hide procurement, recipe costing, inventory write-off, and P&L.
+- [Batch Production Accounting in a Leathercraft Workshop](https://omnicraft-erp.com/docs/cases/production): End-to-end accounting for 33 leather goods (10 models) in OmniCraft ERP: from hide procurement and tooling to storefront launch and net profit.
 - [Contacts & Details](https://omnicraft-erp.com/docs/contacts): Official contact channels for OmniCraft ERP developer, customer support, and legal details.
 - [Quick Start & Installation](https://omnicraft-erp.com/docs/getting-started): Install OmniCraft ERP, choose a workspace profile, configure financial defaults, record opening stock, and run your first production batch or order.
 - [Global Settings](https://omnicraft-erp.com/docs/global-settings): Interface language, accounting currency, theme presets, direct AI access with personal keys, and database rescue tools in OmniCraft ERP.
 - [Project Philosophy](https://omnicraft-erp.com/docs/introduction): Core values and engineering principles of OmniCraft ERP: continuous accounting without bookkeeping, three core reports, local computer autonomy, and answers to common questions.
+- [Partner Loyalty Program Rules](https://omnicraft-erp.com/docs/loyalty-terms): Public terms of the OmniCraft ERP bonus loyalty program: earning and redeeming points, fair-use restrictions, and advertising disclosure.
 - [Analytics & Reports](https://omnicraft-erp.com/docs/resources/analytics): End-to-end financial analytics, revenue and expense trends, break-even point analysis, and master labor ROI in OmniCraft ERP.
 - [Equipment & Assets](https://omnicraft-erp.com/docs/resources/assets): Universal management of equipment, machinery, tools, and depreciation calculation in OmniCraft ERP.
 - [Capital (Management Balance Sheet)](https://omnicraft-erp.com/docs/resources/capital): Real-time management balance sheet, net assets, resource allocation structure, and equity control in OmniCraft ERP.
@@ -46,7 +47,6 @@
 - [Storefront Order Desk](https://omnicraft-erp.com/docs/resources/web-store/orders): Receiving and processing orders from your online storefront and messengers in OmniCraft ERP — status summary, synchronization, smart clipboard paste, and FIFO stock deduction.
 - [Storefront Goods](https://omnicraft-erp.com/docs/resources/web-store/showcase): Preparing product and service cards for your online storefront in OmniCraft ERP — descriptions, galleries, variants, and required attribute validation.
 - [Site Setup & Hosting](https://omnicraft-erp.com/docs/resources/web-store/site-setup): Configuring storefront design, catalog structure, and step-by-step encrypted FTPS/SFTP hosting setup in OmniCraft ERP using HandyHost as an example.
-- [Ambassador Module](https://omnicraft-erp.com/docs/spaces/ambassador): Practical guide to the Ambassador cross-cutting module: business promotion, smart link generation, digital receipt QR codes, campaign CRM, and partner affiliate ecosystem.
 - [Workspaces Overview](https://omnicraft-erp.com/docs/spaces/general): Isolated workspaces architecture in OmniCraft ERP, industry profiles for production and services, onboarding guidelines, and archive management.
 - [Modules Marketplace](https://omnicraft-erp.com/docs/spaces/marketplace): Practical guide to the OmniCraft ERP extensions catalog, activating free and premium modules, lazy loading architecture, and database isolation.
 - [Accounts & Wallets](https://omnicraft-erp.com/docs/spaces/moy-kapital/accounts): Practical guide to managing cash reserves, bank cards, deposits, multi-currency accounts, and digital assets in OmniCraft ERP.
@@ -57,6 +57,7 @@
 - [Personal Capital Overview & Philosophy](https://omnicraft-erp.com/docs/spaces/moy-kapital/overview): OmniCraft ERP unified personal finance architecture for master craftsmen — separating personal savings from workshop cash flow and tracking expenses via capital balance delta.
 - [PRO: Multi-Workspaces & Personal Finance](https://omnicraft-erp.com/docs/spaces/moy-kapital/pro-mode): Managing multiple business entities in a single application, global unified backups, and revolutionary automatic personal expenditure tracking.
 - [Property & Resources](https://omnicraft-erp.com/docs/spaces/moy-kapital/property): Practical guide to tracking personal real estate, vehicles, workshop machinery, and warehouse raw material stockpiles in OmniCraft ERP.
+- [Partner Hub Module](https://omnicraft-erp.com/docs/spaces/partner): Practical guide to the Partner Hub cross-cutting module: business promotion, smart link generation, digital receipt QR codes, campaign CRM, and partner affiliate ecosystem.
 - [Calculator & Recipes](https://omnicraft-erp.com/docs/spaces/production/calculator): Comprehensive guide to designing bill of materials specification sheets, calculating cost price, managing overhead expenses, and dispatching batches to the workbench in OmniCraft ERP.
 - [Production Cycle](https://omnicraft-erp.com/docs/spaces/production/cycle): End-to-end walkthrough of the workshop production conveyor in OmniCraft ERP — from raw material intake and calculator recipes to the workbench, finished goods inventory, and retail sales.
 - [Sales & Cashier (Receipts)](https://omnicraft-erp.com/docs/spaces/production/sales): Order processing via the POS terminal, sales channel markups, logistics accounting, customer receipts, and craftsman labor time ROI in OmniCraft ERP.
@@ -69,11 +70,12 @@
 - [License & Privacy Policy](https://omnicraft-erp.com/docs/terms): End-User License Agreement (EULA), Privacy Policy, and Payment Terms for OmniCraft ERP.
 - [О разработчиках](https://omnicraft-erp.com/ru/docs/about): История создания ОмниКрафт ЕРП, ремесленная мастерская и практические принципы разработки.
 - [Резервное копирование и безопасность данных](https://omnicraft-erp.com/ru/docs/backups): Автоматические снимки поколений, ручной экспорт в ZIP и CSV, селективное восстановление и устойчивость базы данных в ОмниКрафт ЕРП.
-- [Учёт производства в кожевенной мастерской](https://omnicraft-erp.com/ru/docs/cases/production): Сквозной учёт коллекции из 33 кожаных изделий (сумки, клатчи, кошельки, ремни) в ОмниКрафт ЕРП: от закупки шкур и оснастки до генерации сайта-витрины, расчёта чистой прибыли и итогового баланса во вкладке «Капитал».
+- [Учёт производства в кожевенной мастерской](https://omnicraft-erp.com/ru/docs/cases/production): Сквозной учёт 33 кожаных изделий (10 моделей) в ОмниКрафт ЕРП: от закупки шкур и оснастки до раскроя, техкарт, витрины и чистой прибыли.
 - [Контакты и реквизиты](https://omnicraft-erp.com/ru/docs/contacts): Официальные каналы связи с разработчиком ОмниКрафт ЕРП, поддержка пользователей и юридические реквизиты.
 - [Быстрый старт и установка](https://omnicraft-erp.com/ru/docs/getting-started): Установка ОмниКрафт ЕРП, выбор профиля учёта, настройка нормативов, ввод стартовых остатков и запуск первой производственной партии или заказа.
 - [Глобальные настройки](https://omnicraft-erp.com/ru/docs/global-settings): Язык интерфейса, валюта учета, цветовые темы, подключение нейросетей со своим ключом и аварийный сброс данных в ОмниКрафт ЕРП.
 - [О философии проекта](https://omnicraft-erp.com/ru/docs/introduction): Фундаментальные ценности и инженерные принципы ОмниКрафт ЕРП: событийный учёт без бюрократии, три отчёта, автономность на своём компьютере и ответы на частые вопросы.
+- [Правила партнёрской программы лояльности](https://omnicraft-erp.com/ru/docs/loyalty-terms): Публичные условия бонусной программы лояльности экосистемы ОмниКрафт ЕРП: начисление и списание баллов, ограничения и маркировка рекламы.
 - [Аналитика и отчетность](https://omnicraft-erp.com/ru/docs/resources/analytics): Сквозная финансовая аналитика, динамика выручки и расходов, расчет точки безубыточности и окупаемость времени мастера в ОмниКрафт ЕРП.
 - [Оборудование и активы](https://omnicraft-erp.com/ru/docs/resources/assets): Универсальный учет оборудования, станков, приборов, инструментов и расчет их амортизации в ОмниКрафт ЕРП.
 - [Капитал (Управленческий баланс)](https://omnicraft-erp.com/ru/docs/resources/capital): Управленческий баланс бизнеса в реальном времени, чистые активы, структура распределения ресурсов и контроль капитала в ОмниКрафт ЕРП.
@@ -84,7 +86,6 @@
 - [Стол заказов витрины](https://omnicraft-erp.com/ru/docs/resources/web-store/orders): Приём и обработка заявок с онлайн-витрины и из мессенджеров в ОмниКрафт ЕРП — сводка статусов, синхронизация, умная вставка из буфера и учёт отгрузок.
 - [Товары на витрине](https://omnicraft-erp.com/ru/docs/resources/web-store/showcase): Подготовка карточек изделий и услуг к публикации на сайте в ОмниКрафт ЕРП — заполнение описаний, фотографий, модификаций и обязательных характеристик.
 - [Управление сайтом и выгрузка на хостинг](https://omnicraft-erp.com/ru/docs/resources/web-store/site-setup): Настройка дизайна, разделов каталога и пошаговое подключение собственного хостинга по FTPS/SFTP в ОмниКрафт ЕРП на примере HandyHost.
-- [Модуль «Амбассадор»](https://omnicraft-erp.com/ru/docs/spaces/ambassador): Практическое руководство по сквозному модулю «Амбассадор»: продвижение собственного дела, генерация целевых ссылок, QR-коды на чеках, учет кампаний и партнерская программа.
 - [Общая информация о пространствах](https://omnicraft-erp.com/ru/docs/spaces/general): Архитектура изолированных рабочих пространств в ОмниКрафт ЕРП, отраслевые профили производства и сервиса, правила вводного инструктажа и управление архивом.
 - [Маркетплейс модулей](https://omnicraft-erp.com/ru/docs/spaces/marketplace): Практическое руководство по каталогу расширений ОмниКрафт ЕРП, подключению бесплатных и платных модулей, архитектуре ленивой загрузки и изоляции баз данных.
 - [Счета и кошельки](https://omnicraft-erp.com/ru/docs/spaces/moy-kapital/accounts): Практическое руководство по учету наличных денег, банковских карт, вкладов, валютных счетов и цифровых средств в ОмниКрафт ЕРП.
@@ -95,6 +96,7 @@
 - [Обзор и философия личного капитала](https://omnicraft-erp.com/ru/docs/spaces/moy-kapital/overview): Концепция единого финансового контура мастера в ОмниКрафт ЕРП — разделение личных средств и кассы цеха, расчет расходов по балансовой дельте капитала.
 - [ПРО: Мультипространства и Личные финансы](https://omnicraft-erp.com/ru/docs/spaces/moy-kapital/pro-mode): Управление несколькими бизнесами в одной программе, единый бэкап и автоматическая консолидация личных трат.
 - [Имущество и ресурсы](https://omnicraft-erp.com/ru/docs/spaces/moy-kapital/property): Практическое руководство по учету личной недвижимости, транспорта, оборудования мастерских и запасов сырья в ОмниКрафт ЕРП.
+- [Модуль «Партнёрский кабинет»](https://omnicraft-erp.com/ru/docs/spaces/partner): Практическое руководство по сквозному модулю «Партнёрский кабинет»: продвижение собственного дела, генерация целевых ссылок, QR-коды на чеках, учет кампаний и партнерская программа.
 - [Калькулятор и рецепты изделий](https://omnicraft-erp.com/ru/docs/spaces/production/calculator): Полное руководство по проектированию технологических карт, расчету себестоимости, накладных расходов и запуску партий в производство в ОмниКрафт ЕРП.
 - [Производственный цикл](https://omnicraft-erp.com/ru/docs/spaces/production/cycle): Сквозное пошаговое руководство по производственному конвейеру мастерской в ОмниКрафт ЕРП — от закупки сырья и калькулятора до верстака, склада готовых изделий и розничных продаж.
 - [Розничные продажи (Чеки и касса)](https://omnicraft-erp.com/ru/docs/spaces/production/sales): Оформление продаж через кассовый терминал, учет каналов сбыта, расчет логистики, формирование товарных чеков и рейтинг окупаемости времени мастера в ОмниКрафт ЕРП.
