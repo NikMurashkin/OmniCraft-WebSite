@@ -47,7 +47,7 @@
   
 
   <!-- Styles -->
-  <link rel="stylesheet" href="../assets/css/style.css?v=2f84c9eb">
+  <link rel="stylesheet" href="../assets/css/style.css?v=df33402f">
   <link rel="stylesheet" href="../assets/css/tooltips.css">
   
   
@@ -74,7 +74,7 @@
   "@context": "https://schema.org/",
   "@type": "Product",
   "name": "Belt #4 Hand-Stitched (Black)",
-  "sku": "10",
+  "sku": "9",
   
   "url": "https://omnicraft.ru/demos/en/leathercraft/catalog/belt-stitched",
   
@@ -251,6 +251,7 @@
       <!-- ЛЕВАЯ КОЛОНКА: Закрепленная панель покупки (Sticky) -->
       <aside class="product-left-col detail-sticky-panel">
         <div class="product-purchase-card">
+          <h1 class="product-mobile-title">Belt #4 Hand-Stitched (Black)</h1>
           <div class="product-main-actions__price">
             <span class="price-value">7 800 ₽</span>
             
@@ -279,7 +280,7 @@
             <!-- Кнопка «Добавить в корзину» на всю ширину (без иконки, уверенная типографика) -->
             <div class="form-actions">
               <button type="button" class="btn-add-to-cart-cta" id="btn-add-to-cart-detail"
-                      data-id="10"
+                      data-id="9"
                       data-name="Belt #4 Hand-Stitched (Black)"
                       data-slug="belt-stitched"
                       data-price="7800.0"
@@ -850,13 +851,13 @@
        data-primary-messenger="telegram"
        data-e2ee-enabled="1"
        data-e2ee-public-key="-----BEGIN PUBLIC KEY-----
-MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1npNJ2pdLNPJxE+JGlfG
-c3Ez5F9D8LnPVELp1YMk7BKjMRVhdpPTULj3bY0FfPmgIIJf0+u0yVkn9tcb/zxi
-F/ZU4GIje71TUPq4gU8niZoZyQuLXyLpJPNXILzQ4ZQ/8A1QoHQfPmpcuxg8KKxc
-LQGcTrJQlOKjWjbBAS4QsDQY7Q56AgVfRUlv4dsHegU/M8JT6oeQu5UrxLs/afsx
-0jQ88/lL84f8Q8z//8E8ERv+NRP8pHYVTfJ02R7QsuIcpxrIXyF76YA1940w0GdE
-wuF2nhMhfelb/6mf/1Km98IoH754/O/FTzC/0+0Lk6lFgSByWFa42nmXWakH6RlD
-5wIDAQAB
+MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5bZcqBOaeoUgqk8ybNc3
+IcKCUWYOhYyZq+AP7fA1BujU3VcRGqJkh3eHkIu64kknkO/8fOX9oi9UBsQBmquM
+LTa06QO3MZO9KT9RWPA46pXqY2FZQwmSNptTptdacvZr9gJuOjS48Y8cS+9UKGf5
+3eEP1/zunN/lwDJXczFXWsC8Rjzw4t06U70MhafbQMn4Kl49ObrFCMh3dgFJhcbb
+1fEFx70vjUpwefKhWqu4kyfm18OwLmXUYgztNmOLXeZ9vYC0c5ncRCLsaklLYdR6
+iCHnfAGBJ74D0mTvn3dlBq/y7CcYhF0d5lbh76Mc0sc3D8VV3oDkwvI1dPf9TGHw
+nwIDAQAB
 -----END PUBLIC KEY-----
 "
        data-order-channel="direct"
@@ -905,8 +906,12 @@ wuF2nhMhfelb/6mf/1Km98IoH754/O/FTzC/0+0Lk6lFgSByWFa42nmXWakH6RlD
         var isScrolled = false;
         if (hero) {
           // На странице товара шапка белеет, как только внизу появляется белая полоса 2-го экрана
+          var mobileBar = document.querySelector('.mobile-buy-bar');
+          var mobileBarHeight = (mobileBar && window.getComputedStyle(mobileBar).display !== 'none')
+            ? mobileBar.getBoundingClientRect().height
+            : 0;
           var heroBottom = hero.getBoundingClientRect().bottom;
-          isScrolled = (window.scrollY > 25) || (heroBottom <= window.innerHeight - 15);
+          isScrolled = (window.scrollY > 25) || (heroBottom <= (window.innerHeight - mobileBarHeight - 15));
         } else {
           isScrolled = window.scrollY > 30;
         }
@@ -1089,7 +1094,13 @@ wuF2nhMhfelb/6mf/1Km98IoH754/O/FTzC/0+0Lk6lFgSByWFa42nmXWakH6RlD
       dots[currentIndex].classList.add('is-active');
     }
 
-    if (totalSlides > 1) {
+    if (totalSlides === 2) {
+      if (currentIndex === 0 && slides[1]) {
+        slides[1].classList.add('is-next');
+      } else if (currentIndex === 1 && slides[0]) {
+        slides[0].classList.add('is-prev');
+      }
+    } else if (totalSlides > 2) {
       if (slides[prevIndex]) {
         slides[prevIndex].classList.add('is-prev');
       }

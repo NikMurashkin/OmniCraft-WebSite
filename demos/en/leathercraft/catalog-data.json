@@ -1,7 +1,7 @@
 {
   "products": [
     {
-      "id": 4,
+      "id": 3,
       "name": "Crossbody Messenger Bag (Black)",
       "slug": "bag-crossbody-black",
       "category_id": 2,
@@ -37,7 +37,7 @@
       "search_text": "crossbody messenger bag (black) bags compact matte-black leather crossbody bag with adjustable strap and brass buckle. tote & shopper series veg-tan 1.5 mm black saddle stitch solid brass"
     },
     {
-      "id": 3,
+      "id": 2,
       "name": "Leather Tote Shopper (Olive)",
       "slug": "bag-shopper-olive",
       "category_id": 2,
@@ -73,7 +73,7 @@
       "search_text": "leather tote shopper (olive) bags minimalist everyday olive leather tote bag with riveted stitched handles. maker's choice tote & shopper series veg-tan 1.5 mm olive saddle stitch solid brass"
     },
     {
-      "id": 5,
+      "id": 4,
       "name": "Structured Leather Briefcase (Chocolate)",
       "slug": "bag-briefcase",
       "category_id": 2,
@@ -109,7 +109,7 @@
       "search_text": "structured leather briefcase (chocolate) bags structured dark chocolate full-grain leather briefcase with hand-stitched gussets. tote & shopper series veg-tan 1.5 mm chocolate saddle stitch solid brass"
     },
     {
-      "id": 2,
+      "id": 1,
       "name": "Leather Zip-Around Long Clutch (Cognac)",
       "slug": "clutch-zip",
       "category_id": 3,
@@ -145,7 +145,7 @@
       "search_text": "leather zip-around long clutch (cognac) clutches full-size zip-around clutch crafted from cognac vegetable-tanned leather with ykk t5 hardware. batch #101 veg-tan 1.5 mm cognac saddle stitch ykk zipper"
     },
     {
-      "id": 6,
+      "id": 5,
       "name": "Saddle-Stitched Bifold Wallet",
       "slug": "wallet-bifold",
       "category_id": 4,
@@ -178,7 +178,7 @@
       "search_text": "saddle-stitched bifold wallet wallets compact 6-slot bifold wallet stitched with 0.55 mm waxed thread. new veg-tan 1.5 mm cognac saddle stitch"
     },
     {
-      "id": 7,
+      "id": 6,
       "name": "Belt #1 Classic 38 mm (Cognac)",
       "slug": "belt-classic",
       "category_id": 5,
@@ -214,7 +214,7 @@
       "search_text": "belt #1 classic 38 mm (cognac) belts single-piece 38 mm vegetable-tanned leather belt with solid brass buckle. classic belt series harness leather cognac solid brass 38 mm"
     },
     {
-      "id": 8,
+      "id": 7,
       "name": "Belt #2 Vintage",
       "slug": "belt-vintage",
       "category_id": 5,
@@ -250,7 +250,7 @@
       "search_text": "belt #2 vintage belts distressed pull-up leather belt with aged antique brass hardware. classic belt series pull-up leather cognac antique brass 38 mm"
     },
     {
-      "id": 9,
+      "id": 8,
       "name": "Belt #3 Heavy Denim 40 mm (Chocolate)",
       "slug": "belt-denim",
       "category_id": 5,
@@ -286,7 +286,7 @@
       "search_text": "belt #3 heavy denim 40 mm (chocolate) belts wide 40 mm heavy harness leather jeans belt with hand-burnished edges. classic belt series harness leather chocolate solid brass 40 mm"
     },
     {
-      "id": 10,
+      "id": 9,
       "name": "Belt #4 Hand-Stitched (Black)",
       "slug": "belt-stitched",
       "category_id": 5,
@@ -322,7 +322,7 @@
       "search_text": "belt #4 hand-stitched (black) belts matte black leather belt fully saddle-stitched with contrast cream waxed thread. hand-stitched classic belt series harness leather black solid brass 38 mm"
     },
     {
-      "id": 11,
+      "id": 10,
       "name": "Belt #5 Premium (Bordeaux)",
       "slug": "belt-premium",
       "category_id": 5,
