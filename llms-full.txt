@@ -1,6 +1,6 @@
 # OmniCraft ERP — Full Documentation & Ecosystem Knowledge Base
 
-Generated: 2026-12-03
+Generated: 2026-12-05
 Canonical site: https://omnicraft-erp.com/
 
 ---
@@ -5110,7 +5110,9 @@ URL: https://omnicraft-erp.com/apps/
 
 # OmniCraft ERP Ecosystem Apps
 
-Selected ecosystem tools are distributed as standalone portable desktop executables that run without installing the main accounting suite. Each utility shares the unified ecosystem license token and transfers its local records seamlessly if you later adopt full **OmniCraft ERP**.
+**OmniCraft ERP** is the core platform that brings together your business workspaces and specialized tools. Every companion tool works in two modes: as a built-in module inside the main suite or as a standalone desktop app.
+
+This page lists all **standalone apps** — ideal when you only need a focused tool without installing the full platform. Each app still belongs to the same ecosystem: it shares a unified license key and common extension storage, so you can **expand to full OmniCraft ERP** at any time without re-entering data. To learn how to use these tools as built-in modules, see the [Modules Documentation](/docs/spaces/marketplace).
 
 <AppsCatalog />
 
@@ -5121,19 +5123,19 @@ Selected ecosystem tools are distributed as standalone portable desktop executab
     <span class="craft-list-bullet">
       
     </span>
-    <span><strong>Zero-Install Portable Format.</strong> Every tool is packaged as a single executable file — place it in any folder and launch directly.</span>
+    <span><strong>Focused Tool Without Full Setup.</strong> Every app is packaged as a single portable executable — place it in any folder and launch directly, with only the tool you need.</span>
   </li>
   <li>
     <span class="craft-list-bullet">
       
     </span>
-    <span><strong>Unified Ecosystem License.</strong> A free or commercial token works across both standalone apps and the complete OmniCraft ERP suite.</span>
+    <span><strong>Unified Key &amp; Shared Foundation.</strong> A free or commercial license key works across both standalone apps and the core OmniCraft ERP platform.</span>
   </li>
   <li>
     <span class="craft-list-bullet">
       
     </span>
-    <span><strong>Seamless Upgrade Path.</strong> Local module data lives in shared ecosystem storage, ready for immediate use inside OmniCraft ERP whenever you install it.</span>
+    <span><strong>Expand to Full OmniCraft ERP Anytime.</strong> All standalone app records live in shared local storage, so when you launch the full platform on the same computer, your data, links, and settings carry over automatically.</span>
   </li>
 </ul>
 
@@ -5148,9 +5150,9 @@ URL: https://omnicraft-erp.com/apps/partner/guide/faq
 <div class="craft-faq-accordion">
 
 <details open>
-<summary>Do I need a paid license to run <code>PartnerHub.exe</code>?</summary>
+<summary>Do I need a paid license to run standalone Partner Hub?</summary>
 <div class="faq-body">
-<p>No. Standalone <strong>Partner Hub</strong> is completely free. On first launch, click <strong>"Get Free Key"</strong> to automatically issue a free ecosystem token and unlock your referral code, click tracking, and bonus balance.</p>
+<p>No. Standalone <strong>Partner Hub</strong> is completely free. On first launch, click <strong>"Start as a New Partner"</strong> to automatically issue and save a free key with no website registration. If OmniCraft ERP is already installed on the same computer, the app also offers a one-click <strong>"Use Key from OmniCraft ERP"</strong> button.</p>
 </div>
 </details>
 
@@ -5226,11 +5228,11 @@ The standalone **Partner Hub** application is distributed as a portable single-f
   </li>
 </ol>
 
-## Step 2. Link or Issue a Free Ecosystem Token
+## Step 2. First Launch & Connecting Your Key
 
-Partner attribution, personal referral code generation, and bonus point accumulation require an active `LIC-XXXX-XXXX-XXXX` ecosystem key.
+To assign your personal partner code and track bonus points, the app needs a free or existing ecosystem key (no website registration required).
 
-Pick one of the two paths from the top banner in **Cabinet** or under **Settings**:
+On the main **Cabinet** screen, pick the option that matches your setup (or open **Settings**):
 
 <table class="craft-matrix-table">
   <thead>
@@ -5241,12 +5243,16 @@ Pick one of the two paths from the top banner in **Cabinet** or under **Settings
   </thead>
   <tbody>
     <tr>
-      <td><strong>No OmniCraft ERP key yet</strong></td>
-      <td>Click <strong>"Get Free Key"</strong>. The app requests a fresh free ecosystem token from the licensing service and stores it locally.</td>
+      <td><strong>New to OmniCraft ERP</strong></td>
+      <td>Click <strong>"Start as a New Partner"</strong> on the main screen (or <strong>"Get Free Key"</strong> under Settings). The app issues a free key in one click and stores it locally.</td>
     </tr>
     <tr>
-      <td><strong>Already have a Free, Standard, or PRO key</strong></td>
-      <td>Open <strong>Settings</strong>, paste your key into <em>"License Token"</em>, and click <strong>"Save Key"</strong>.</td>
+      <td><strong>OmniCraft ERP is already installed on this PC</strong></td>
+      <td>Partner Hub detects your local OmniCraft ERP installation and shows <strong>"Use Key from OmniCraft ERP"</strong> — click it to pick up your key without copying and share the same bonus balance.</td>
+    </tr>
+    <tr>
+      <td><strong>You have a key from another PC</strong></td>
+      <td>Click <strong>"I Already Have an OmniCraft ERP Key"</strong>, paste your key into <em>"OmniCraft ERP Key"</em>, and click <strong>"Save Key"</strong>.</td>
     </tr>
   </tbody>
 </table>
@@ -5329,52 +5335,167 @@ The `PartnerHub.exe` binary holds no user state. All links, channels, campaigns,
 
 URL: https://omnicraft-erp.com/apps/partner/
 
-<PartnerHubShowcase />
+<AppLandingHero
+  appId="partner"
+  kicker="OmniCraft ERP · Standalone App"
+  title="Partner Hub"
+  lead="For makers, channel creators, and ecosystem partners: create clean tracking links, organize outreach channels and campaigns, and earn bonus points toward licenses and add-ons — in a single portable app without installing the full ERP."
+  downloadLabel="Download Partner Hub"
+  guideLabel="Setup Guide"
+  guideLink="/apps/partner/guide/install"
+  darkImg="/img/en/apps/ambassador_standalone_dark.webp"
+  lightImg="/img/en/apps/ambassador_standalone_light.webp"
+  frameTitle="Partner Hub"
+  caption="Standalone Partner Hub window: partner status, quick referral link builder, and outreach analytics."
+  altDark="Partner Hub standalone desktop app interface (dark theme)"
+  altLight="Partner Hub standalone desktop app interface (light theme)"
+  :chips="['Free', 'Windows', 'Portable']"
+/>
 
-## Why Run Standalone Partner Hub
+<section class="apps-band apps-band--alt">
+<div class="apps-band-inner">
+<div class="apps-section-head">
+  <span class="apps-section-kicker">
+    
+    Who It Helps
+  </span>
+  <h2>Clean referral workflows without heavy enterprise overhead</h2>
+  <p class="apps-section-lead">When you only need partner links and campaign tracking, you do not have to deploy the full production and accounting suite. Run a focused app that stays connected to the ecosystem.</p>
+</div>
+<div class="apps-editorial-grid">
+  <article class="apps-editorial-item">
+    <span class="apps-editorial-item-head">01 · Peer Recommendations</span>
+    <h3>Error-free links with your code attached</h3>
+    <p>Sharing a cost calculator or app link in maker chats often breaks attribution when tags are copied by hand. Partner Hub attaches your personal referral code and source tag to any target page automatically.</p>
+  </article>
+  <article class="apps-editorial-item">
+    <span class="apps-editorial-item-head">02 · Channel &amp; Blog Creators</span>
+    <h3>One channel library instead of scattered notes</h3>
+    <p>Forum rules, admin contacts, ad budgets, and posting dates stay organized in one place. Every channel card tracks cooldown intervals and past campaign activity.</p>
+  </article>
+  <article class="apps-editorial-item">
+    <span class="apps-editorial-item-head">03 · Separate Workspace</span>
+    <h3>Dedicated portable file for marketing work</h3>
+    <p>Keep partner outreach separate from workshop bookkeeping or run it on a dedicated marketing workstation — zero installer wizard and zero admin privileges required.</p>
+  </article>
+  <article class="apps-editorial-item">
+    <span class="apps-editorial-item-head">04 · Existing OmniCraft ERP Users</span>
+    <h3>Shared key and unified bonus balance</h3>
+    <p>If OmniCraft ERP is already installed on your PC, Partner Hub detects it and lets you pick up your key in one click. All earned points go straight to the same balance for Standard, PRO, and add-ons.</p>
+  </article>
+</div>
+</div>
+</section>
 
-<ul class="craft-feature-list">
+<section class="apps-band">
+<div class="apps-band-inner">
+<div class="apps-section-head">
+  <span class="apps-section-kicker">
+    
+    Inside the App
+  </span>
+  <h2>Four focused workspaces in a single window</h2>
+  <p class="apps-section-lead">Switch tabs below to preview the actual desktop interface and what each section handles.</p>
+</div>
+<AppTabsShowcase
+  :tabs="partnerTabs"
+  frame-title-prefix="Partner Hub"
+  aria-label="Partner Hub tabs"
+/>
+</div>
+</section>
+
+<section class="apps-band apps-band--tint">
+<div class="apps-band-inner">
+<div class="apps-section-head">
+  <span class="apps-section-kicker">
+    
+    Start in Minutes
+  </span>
+  <h2>Three steps to your first partner link</h2>
+  <p class="apps-section-lead">No web forms, email verification loops, or credit cards required.</p>
+</div>
+<ol class="craft-list-steps">
   <li>
-    <span class="craft-list-bullet">
-      
-    </span>
-    <span><strong>Deterministic Tracking Links:</strong> automatically attaches UTM channel tags and your referral code to any target destination — home, cost calculators, pricing, or the apps catalog.</span>
+    <div>
+      <strong>Download and place the app in a permanent folder:</strong><br>
+      No installer needed — launch the single portable file directly from your desktop or programs folder.
+    </div>
   </li>
   <li>
-    <span class="craft-list-bullet">
-      
-    </span>
-    <span><strong>Channels &amp; Campaign Funnel:</strong> track target communities, ad budgets, cooldown intervals, and conversion results in a lightweight local workspace.</span>
+    <div>
+      <strong>Pick your first-launch path in the Cabinet tab:</strong><br>
+      New here? Click <strong>"Start as a New Partner"</strong> to issue and save a free key in one click with no sign-up. Already using OmniCraft ERP on this PC? Click <strong>"Use Key from OmniCraft ERP"</strong> or paste your key manually under <strong>"Settings"</strong> so points credit to your shared balance.
+    </div>
   </li>
   <li>
-    <span class="craft-list-bullet">
+    <div>
+      <strong>Generate your first link and monitor results:</strong><br>
+      Pick a destination page, add an optional campaign tag, and copy the link — clicks and bonus points appear right in the top dashboard.
+    </div>
+  </li>
+</ol>
+</div>
+</section>
+
+<section class="apps-band">
+<div class="apps-band-inner">
+<div class="apps-section-head">
+  <span class="apps-section-kicker">
+    
+    Reliability &amp; Transparent Terms
+  </span>
+  <h2>Built for offline stability and local data ownership</h2>
+</div>
+<div class="apps-trust-grid">
+  <div class="apps-trust-col">
+    <span class="apps-trust-icon" aria-hidden="true">
       
     </span>
-    <span><strong>Internal Ecosystem Bonus Points:</strong> earn permanent points (20% to 50% rate, <code>1 point = 1 ₽</code>) toward Standard licenses, PRO upgrades, and Marketplace add-on modules.</span>
-  </li>
-  <li>
-    <span class="craft-list-bullet">
+    <h3>Single Portable File</h3>
+    <p>Leaves no system clutter behind. On launch, it checks cryptographically signed release metadata and notifies you when a newer build is ready.</p>
+  </div>
+  <div class="apps-trust-col">
+    <span class="apps-trust-icon" aria-hidden="true">
       
     </span>
-    <span><strong>One-Click Free Key Issuance:</strong> no paid subscription needed to begin — issue a free ecosystem token right inside the cabinet or settings screen.</span>
-  </li>
-</ul>
+    <h3>Local-First &amp; Protected</h3>
+    <p>Your channels, notes, campaigns, and link history stay in local storage on your PC. Your profile key is protected with native Windows encryption.</p>
+  </div>
+  <div class="apps-trust-col">
+    <span class="apps-trust-icon" aria-hidden="true">
+      
+    </span>
+    <h3>Clear Bonus Economics</h3>
+    <p>Earn 20% to 50% by partner tier in internal points (<code>1 point = 1 ₽</code>) redeemable for Standard licenses, PRO upgrades, and Marketplace add-ons. See <a href="/docs/loyalty-terms">loyalty terms</a>.</p>
+  </div>
+</div>
+</div>
+</section>
 
-## Two Ways to Work
-
+<section class="apps-band apps-band--alt">
+<div class="apps-band-inner">
+<div class="apps-section-head">
+  <span class="apps-section-kicker">
+    
+    Two Ways to Run
+  </span>
+  <h2>Standalone app or built-in module inside OmniCraft ERP</h2>
+  <p class="apps-section-lead">Both modes share the exact same tabs, unified key, and local database.</p>
+</div>
 <table class="craft-matrix-table">
   <thead>
     <tr>
-      <th style="width: 30%;">Aspect</th>
-      <th style="width: 35%;">Standalone <code>PartnerHub.exe</code></th>
-      <th style="width: 35%;">Inside OmniCraft ERP</th>
+      <th style="width: 28%;">Aspect</th>
+      <th style="width: 36%;">Standalone App</th>
+      <th style="width: 36%;">Built-In Module in OmniCraft ERP</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Installation</strong></td>
-      <td>No installer needed — single portable executable</td>
-      <td>Built into the ERP sidebar under "Modules"</td>
+      <td><strong>Launch &amp; Setup</strong></td>
+      <td>Single portable executable without an installer</td>
+      <td>Opened from the ERP sidebar under "Modules"</td>
     </tr>
     <tr>
       <td><strong>Price</strong></td>
@@ -5382,51 +5503,91 @@ URL: https://omnicraft-erp.com/apps/partner/
       <td>Free on all tiers, including the Free tier</td>
     </tr>
     <tr>
-      <td><strong>Access Token</strong></td>
-      <td>One-click free token issuance or enter an existing key</td>
-      <td>Issued automatically on first module activation</td>
+      <td><strong>Key Connection</strong></td>
+      <td>One-click new partner key, manual entry, or ERP auto-pickup</td>
+      <td>Activated automatically with your ERP profile</td>
     </tr>
     <tr>
       <td><strong>Bonus Redemption</strong></td>
       <td>Standard (sub or perpetual), PRO upgrade &amp; add-ons</td>
       <td>Standard renewals, perpetual PRO upgrade &amp; add-ons</td>
     </tr>
+    <tr>
+      <td><strong>Switching Modes</strong></td>
+      <td colspan="2"><strong>Expand to full OmniCraft ERP for free</strong> anytime from the header button — all links, channels, campaigns, and your key carry over automatically</td>
+    </tr>
   </tbody>
 </table>
-
-For full details on every tab inside the integrated ERP view, see the [built-in Partner Hub Module documentation](/docs/spaces/partner).
-
-## Standalone Guides
-
-<div class="craft-matrix-table-wrap">
-  <table class="craft-matrix-table">
-    <thead>
-      <tr>
-        <th style="width: 34%;">Guide</th>
-        <th style="width: 66%;">Topics Covered</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a href="/apps/partner/guide/install">Setup &amp; First Launch</a></td>
-        <td>Portable placement, issuing a free key in one click, or linking an existing OmniCraft ERP token.</td>
-      </tr>
-      <tr>
-        <td><a href="/apps/partner/guide/update">App Updates</a></td>
-        <td>Signed release feed verification, automatic update check, and local database preservation.</td>
-      </tr>
-      <tr>
-        <td><a href="/apps/partner/guide/faq">Standalone FAQ</a></td>
-        <td>Shared licensing across standalone and ERP, bonus points rules, and offline usage.</td>
-      </tr>
-    </tbody>
-  </table>
+<div class="apps-bridge-note">
+  <p><strong>Start focused, expand when you need the full suite.</strong> Whenever you install OmniCraft ERP on the same PC, your saved links, outreach channels, and bonus balance appear inside the built-in Partner Hub module automatically.</p>
+  <a href="/docs/spaces/partner" class="apps-bridge-link">
+    <span>Built-in Module Documentation</span>
+    
+  </a>
 </div>
-
-<div class="apps-footer-nav" style="margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--vp-c-divider); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem;">
-  <a href="/apps/">← All Ecosystem Apps</a>
-  <a href="/">Go to OmniCraft ERP →</a>
 </div>
+</section>
+
+<section class="apps-band">
+<div class="apps-band-inner">
+<div class="apps-section-head">
+  <span class="apps-section-kicker">
+    
+    Key Questions Before Download
+  </span>
+  <h2>Frequently Asked Questions</h2>
+</div>
+<div class="craft-faq-accordion">
+  <details class="faq-item" open>
+    <summary class="faq-summary">Do I need to register on the website or buy a license to start?</summary>
+    <div class="faq-body">
+      <p>No. The app is completely free. On first launch, click <strong>"Start as a New Partner"</strong> on the main screen — the app issues and saves a free key in one click with no sign-up forms.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">I already use OmniCraft ERP. Will points go to my existing key?</summary>
+    <div class="faq-body">
+      <p>Yes. On first launch, Partner Hub checks whether OmniCraft ERP is installed on your PC and shows a one-click <strong>"Use Key from OmniCraft ERP"</strong> button. You can also paste your key manually under <strong>"Settings"</strong>.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">Can I expand to full OmniCraft ERP for free later?</summary>
+    <div class="faq-body">
+      <p>Yes, anytime. The base tier of OmniCraft ERP is free, and the upgrade button in the app header installs or opens the full platform while carrying over your links, channels, campaigns, and key automatically.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">What can bonus points pay for, and are card payouts supported?</summary>
+    <div class="faq-body">
+      <p>Rewards currently accrue as internal ecosystem bonus points (<code>1 point = 1 ₽</code>) and are not withdrawn to bank cards. You can redeem points anytime for Standard subscriptions or perpetual licenses, PRO upgrades, and Marketplace add-ons.</p>
+    </div>
+  </details>
+</div>
+<div class="apps-faq-more">
+  <a href="/apps/partner/guide/faq" class="apps-bridge-link">
+    <span>Read the full FAQ</span>
+    
+  </a>
+</div>
+</div>
+</section>
+
+<AppCtaBand
+  appId="partner"
+  kicker="Ready to Start?"
+  title="Download Partner Hub for Free"
+  lead="Use it as a lightweight standalone app or as a built-in module inside OmniCraft ERP. Expand to the full ERP suite for free anytime without losing your links, channels, or bonus balance."
+  downloadLabel="Download Partner Hub"
+  erpLabel="Explore OmniCraft ERP"
+  erpLink="/"
+  :footerLinks="[
+    { label: 'Setup & First Launch', link: '/apps/partner/guide/install' },
+    { label: 'App Updates', link: '/apps/partner/guide/update' },
+    { label: 'Standalone FAQ', link: '/apps/partner/guide/faq' },
+    { label: 'Module Documentation', link: '/docs/spaces/partner' }
+  ]"
+  :backLink="{ label: '← All Ecosystem Apps', link: '/apps/' }"
+/>
 
 ---
 
@@ -14079,7 +14240,9 @@ Selecting **«Current Workspace Tables (.zip with CSV)»** generates an exhausti
 New backups transfer your work data. Restoring preserves the valid activation for your current Windows account. If you have yet to activate the license in a new profile or Windows cannot read the saved activation, enter the token from your purchase email in Settings. Your restored work data is available. Older backups may contain your token, so keep them private. [Move your activation](licenses.md#how-do-i-move-my-activation-to-another-computer)
 :::
 
-Recovery routines are accessed through the application menu via **«File» ➔ «Import Data...»** and **«File» ➔ «Restore from Auto-backup...»**.
+Open **File → Import Data…** to select a file, or **File → Restore from Auto-backup…** to choose a saved copy. Both commands are available on the welcome screen before you create your first workspace.
+
+Before restoring, the app saves a separate copy of your current data. Look for **Backup before restore** in the list of automatic backups. If the copy cannot be saved, the app explains the reason before it replaces any records. Resolve the issue and select **Retry**. The previously selected file stays in the dialog.
 
 ### 1. Restore from Auto-Backup (Time Machine)
 Selecting **«Restore from Auto-backup...»** opens a chronological catalog of automated snapshots. Each recovery point is presented with its creation date, exact timestamp, and archive size:
@@ -14089,7 +14252,7 @@ Selecting **«Restore from Auto-backup...»** opens a chronological catalog of a
 3. The software unpacks the database, verifies integrity constraints, and performs a clean application reboot.
 
 ### 2. Selective Restoration from Backup Archives
-Selecting **«Restore System from Backup (.zip)»** prompts the system to inspect the embedded `backup_manifest.json` file and display a selective restoration dialog:
+Select **Restore from a backup (.zip or .db)**. After you select a `.zip` archive, the app shows the sections available to restore:
 
 * Craftsmen can restore only material stocks and recipe catalogs while leaving current AI chat histories intact;
 * You can selectively restore personal capital databases without modifying commercial workshop registries;
@@ -14546,6 +14709,14 @@ This case study is designed to demonstrate the **accounting workflow** in <span 
 
 ---
 
+## What to Set Up Before You Start
+
+<ol class="craft-list-steps">
+  <li>Open the <strong>"Production"</strong> workspace.</li>
+  <li>In <strong>"Settings"</strong>, set the labor rate to <strong>$15/h</strong> and create overhead categories for tool and fixture wear.</li>
+  <li>In <strong>"Raw Materials"</strong>, click <strong>"Add material"</strong> (the plus button) and create records for the leather, lining, and hardware in the list below. The <strong>"Batch Purchase of Raw Materials"</strong> dialog lets you choose from existing materials.</li>
+</ol>
+
 ## Initial Parameters: Scope, Tooling, and Materials
 
 To keep everything structured rather than mixing it into one flat estimate, we divide the workshop inputs into three clear groups.
@@ -14613,7 +14784,7 @@ To keep everything structured rather than mixing it into one flat estimate, we d
   </tbody>
 </table>
 
-Depreciation of equipment, hand tools, and dedicated fixtures is factored into recipe cards — at the craftsman's discretion as either a percentage or a fixed amount. In this case study, we include wear for both asset groups so every item's cost reflects real workshop load. Accumulated depreciation in the <strong>"Workshop"</strong> tab shows how fixed assets lose value over time.
+Depreciation of equipment, hand tools, and dedicated fixtures is factored in via overhead expense categories configured in settings (as either a percentage or a fixed per-unit amount) with per-recipe multipliers in recipe cards. In this case study, we include wear for both asset groups so every item's cost reflects real workshop load. Depreciation in the <strong>"Workshop"</strong> tab is calculated linearly by calendar lifespan in years and shows how fixed assets lose value over time.
 
 ### 3. Direct Raw Materials, Hardware, and Workshop Consumables
 
@@ -14658,7 +14829,7 @@ Depreciation of equipment, hand tools, and dedicated fixtures is factored into r
 
 ## Stage 1: Equipment and Fixtures ("Workshop" Tab)
 
-Clean accounting starts at the workbench. Before buying hides or setting retail prices, we log the tools we work with. In the <strong>"Workshop"</strong> tab, all machinery, hand tools, and dedicated fixtures (templates, shaping blocks) are added under <strong>"Fixed Assets"</strong> with their cost and service life — the system automatically tracks how these assets depreciate over time. Meanwhile, in <strong>"Consumables"</strong> we log EcoSar 41-55 water-based glue ($25), 5 spools of waxed thread ($50), and Tokonole with beeswax ($20) — **$95** total, expensed at the workshop level rather than measured drop by drop in every recipe. Tool and fixture wear is then transferred into individual item COGS in the <strong>"Calculator"</strong> via overhead fields.
+Clean accounting starts at the workbench. Before buying hides or setting retail prices, we log the tools we work with. In the <strong>"Workshop"</strong> tab, all machinery, hand tools, and dedicated fixtures (templates, shaping blocks) are added under <strong>"Fixed Assets"</strong> with their cost and service life in years — the system automatically tracks how these assets depreciate over time. Meanwhile, in <strong>"Consumables"</strong> we log EcoSar 41-55 water-based glue ($25), 5 spools of waxed thread ($50), and Tokonole with beeswax ($20) — **$95** total, expensed at the workshop level rather than measured drop by drop in every recipe. Tool and fixture wear is then factored into individual item COGS in the <strong>"Calculator"</strong> via overhead expense categories (percentage or fixed per-unit amount configured in settings, scaled by per-recipe multipliers).
 
 <figure class="craft-diagram-figure">
   <div class="diagram-figure-header">
@@ -14807,7 +14978,7 @@ After clicking <strong>"Process"</strong>, the system adds every item to warehou
   <ul>
     <li><strong>$1,016</strong> — spent on direct raw materials and hardware (held as warehouse inventory value);</li>
     <li><strong>$1,515</strong> — invested in the <strong>"Workshop"</strong> tab: tools ($1,100), fixtures ($320) under <strong>"Fixed Assets"</strong>, and glue, thread, and finishes ($95) under <strong>"Consumables"</strong>;</li>
-    <li><strong>$2,531 ($1,016 + $1,420 + $95)</strong> — total seed investment in the workshop and first collection, recorded in Cash Flow as negative cash and displayed in the <strong>"Capital"</strong> tab under <strong>"Personal Investments (Negative Cash)"</strong> until fully recouped from sales.</li>
+    <li><strong>$2,531 ($1,016 + $1,420 + $95)</strong> — total seed investment in the workshop and first collection, recorded in <strong>"Cash Flow"</strong> as negative cash and displayed in the <strong>"Capital"</strong> tab under <strong>"Personal Investments (Negative Cash)"</strong> until fully recouped from sales.</li>
   </ul>
 </div>
 
@@ -14838,7 +15009,7 @@ Materials are in stock. Purchasing **350 sq. dm** of veg-tan bend across **five 
   </li>
 </ul>
 
-Tiny trimmings that cannot be reused are baked directly into the recipe card's material norm — simply add a small allowance per item so waste is covered in COGS. If actual scrap exceeds the norm, a stocktake adjustment writes off the difference so only usable leather remains on the books.
+Tiny trimmings that cannot be reused are baked directly into the recipe card's material norm — simply add a small allowance per item so waste is covered in COGS. If actual scrap exceeds the norm, a stocktake adjustment writes off the physical stock difference (without creating a <strong>"Cash Flow"</strong> transaction) so only usable leather remains on the books.
 
 <figure class="craft-diagram-figure">
   <div class="diagram-figure-header">
@@ -14850,9 +15021,18 @@ Tiny trimmings that cannot be reused are baked directly into the recipe card's m
 
 ---
 
+Do the cutting outside the app, then enter the resulting quantities in the **"Calculator"** recipes in the next stage. If actual usage differs from the estimate, reconcile the stock in **"Raw Materials"** with a stocktake.
+
 ## Stage 4: Collection Recipe Cards ("Calculator" Tab)
 
 We now have exact fixture wear rates and hide consumption norms. Instead of repeating ten identical breakdowns, we examine **one reference model in detail** (the long zip clutch) and summarize all 10 models in a single compact matrix.
+
+<ol class="craft-list-steps">
+  <li>Open <strong>"Calculator"</strong>, click <strong>"Create Recipe"</strong>, and name the recipe "Long Zip Clutch".</li>
+  <li>Add 12 sq. dm of outer leather, 14 sq. dm of lining, and two zips. Enter <strong>8.5 h</strong> of work per item. These materials and hardware total <strong>$26</strong> at the example prices.</li>
+  <li>Expand <strong>"Rate, markup and overhead settings"</strong>. Check the <strong>$15/h</strong> rate and set overhead multipliers to allocate <strong>$1.00</strong> in fixture wear and <strong>$4.25</strong> in tool wear per clutch.</li>
+  <li>Check that the unit cost is <strong>$158.75</strong>. Set your markup and enter <strong>$220</strong> in the <strong>"Website price"</strong> field.</li>
+</ol>
 
 <figure class="craft-diagram-figure">
   <div class="diagram-figure-header">
@@ -14871,7 +15051,7 @@ We now have exact fixture wear rates and hide consumption norms. Instead of repe
 
 Using the same approach in the <strong>"Calculator"</strong>, we create recipe cards for the remaining models: only direct materials (leather and hardware) go into each recipe, without weighing grams of glue or meters of thread — glue, thread, and finishes (`$95`) are already tracked in <strong>"Workshop → Consumables"</strong> and deducted from total collection profit.
 
-All five belt models share the same blank, keeper, and buckle cost (`$28.00`), while COGS and retail prices scale with hand-stitching labor — from `2` hours on the Classic belt to `7` hours on the Premium belt (plus proportional tool wear at `$0.50/h`). You set either the markup percentage or target retail price directly. Here is the complete unit economics of all 33 items:
+All five belt models share the same blank, keeper, and buckle cost (`$28.00`), while COGS and retail prices scale with hand-stitching labor — from `2` hours on the Classic belt to `7` hours on the Premium belt (plus proportional tool wear at `$0.50/h`). You set the markup multiplier in the recipe card, or fix a target retail price directly in the <strong>"Website price"</strong> field on the recipe's <strong>"Web Store"</strong> tab (or per sales channel). Here is the complete unit economics of all 33 items:
 
 <table class="craft-matrix-table">
   <thead>
@@ -14986,7 +15166,7 @@ All 10 recipe cards are ready and prices are locked in. We move from estimation 
   <li>
     <div>
       <strong>Launch Batch from Recipe Card:</strong><br>
-      Select a model calculated in the <strong>"Calculator"</strong> and set the batch size (for example, <code>5 clutches</code>, <code>7 wallets</code>, or <code>2 bags</code>). The system automatically pulls leather, lining, hardware, and labor norms.
+      Select a model in <strong>"Calculator"</strong>, set the batch size in the batch calculation panel (for example, <code>5 clutches</code>), and click <strong>"Start Production"</strong>. The app fills in the material and labor requirements from the recipe.
     </div>
   </li>
   <li>
@@ -15005,6 +15185,8 @@ All 10 recipe cards are ready and prices are locked in. We move from estimation 
 
 ::: tip Flexible Queue: Queuing Batches Ahead and Running Negative Stock
 To avoid reopening the <strong>"Calculator"</strong> before every small batch, you can queue your entire model list in <strong>"Production"</strong> upfront. Whenever you finish sewing a batch, complete it into finished stock while the rest stay queued. The system **never blocks launching** if stock is short and allows materials to go negative — it simply flags shortages right on the order cards so you see which batches are fully supplied and which need restocking.
+
+Use **"Move Up in Queue"** or **"Move Down in Queue"** to change the order. Click **"Cancel"** to release the materials reserved for a batch started by mistake.
 :::
 
 <figure class="doc-image craft-window-frame" data-title="OmniCraft ERP — Production Tab">
@@ -15013,6 +15195,11 @@ To avoid reopening the <strong>"Calculator"</strong> before every small batch, y
 </figure>
 
 At this stage, all **33 items** in the collection are stitched and finished. Clicking <strong>"Complete"</strong> automatically writes off the reserved raw materials from warehouse stock and transfers the finished batches into the <strong>"Finished Goods"</strong> tab with exact unit COGS — totaling **$5,099**.
+
+<figure class="doc-image craft-window-frame" data-title="OmniCraft ERP — Finished Goods Tab">
+  <img src="/img/en/cases/production/finished_goods.webp" alt="Finished Goods Tab: received finished product batches with stock counts, unit COGS, and retail prices" />
+  <figcaption>Finished Goods Tab: the complete collection in stock with exact unit COGS (moving average) and retail prices</figcaption>
+</figure>
 
 <div class="craft-checkpoint-card is-brand">
   <div class="checkpoint-card-header">
@@ -15039,7 +15226,7 @@ At this stage, all **33 items** in the collection are stitched and finished. Cli
       </ul>
     </li>
     <li>
-      <strong>Workshop Consumables:</strong> <strong>$95</strong> (glue, thread, finishes) was already expensed in Cash Flow upon entry in <strong>"Workshop"</strong>, so it does not sit in balance-sheet inventory.
+      <strong>Workshop Consumables:</strong> <strong>$95</strong> (glue, thread, finishes) was already expensed in <strong>"Cash Flow"</strong> upon entry in <strong>"Workshop"</strong>, so it does not sit in balance-sheet inventory.
     </li>
     <li>
       <strong>Recipes &amp; Finished Stock:</strong>
@@ -15059,8 +15246,8 @@ Once 33 items are sitting in <strong>"Finished Goods"</strong>, the next step is
 
 <div class="craft-callout craft-callout-tip">
   <div class="callout-header">Live Workshop Storefront Example</div>
-  <p>This demo storefront is built directly from the case study data. Filter the catalog, switch between model variants, and add an item to the cart. The blog post on leather care links straight to the wallet product card.</p>
-  <p><a class="craft-badge craft-badge-emerald" href="/demos/leathercraft/" target="_blank" rel="noopener nofollow">Open Demo Storefront &rarr;</a></p>
+  <p>This demo storefront is built directly from the case study data. Filter the catalog, switch between model variants, and add an item to the cart. The blog post on leather care links straight to the wallet product card. The workshop menu includes dedicated delivery, payment, and warranty pages.</p>
+  <p><a class="craft-badge craft-badge-emerald" href="/demos/en/leathercraft/" target="_blank" rel="noopener nofollow">Open Demo Storefront &rarr;</a></p>
   <p>OmniCraft ERP offers flexible layout settings: this demo is just one possible setup. You can customize categories, pages, homepage blocks, filters, and color themes for your own brand.</p>
 </div>
 
@@ -15095,24 +15282,24 @@ We launch the online store in four steps:
   <li>
     <div>
       <strong>Fill Product Cards ("Storefront Products"):</strong><br>
-      Upload product photos, verify pulled retail prices (from <strong>$95</strong> for a belt to <strong>$590</strong> for a briefcase), and assign all 10 items to 4 categories: <em>Bags, Clutches, Wallets, Belts</em>. Fill in attributes (leather type and color — cognac, chocolate, black, olive, burgundy; belt width) and toggle <strong>"Publish on site"</strong>.
+      Upload product photos, verify pulled retail prices (from <strong>$95</strong> for a belt to <strong>$590</strong> for a briefcase), and assign all 10 items to 4 categories: <em>Bags, Clutches, Wallets, Belts</em>. Fill in attributes (leather type and color — cognac, chocolate, black, olive, burgundy; belt width) and toggle <strong>"Publish on website"</strong>.
     </div>
   </li>
   <li>
     <div>
       <strong>Group Variants &amp; Configure Design ("Site Management"):</strong><br>
-      Under <strong>"Linked Items"</strong>, group the 3 bag models and 5 belt models by the <strong>"Product model"</strong> field (or any other attribute such as color or leather type) so shoppers can switch variants directly on the product page. In <strong>"1. FOUNDATION &amp; DESIGN"</strong> set your workshop name and contacts, and in <strong>"3. SALES &amp; DELIVERY"</strong> enable shipping methods and checkout via cart, messenger, or both simultaneously.
+      Under <strong>"Linked Items"</strong>, group the 3 bag models and 5 belt models using <strong>"By Product Model"</strong> (from the <strong>"Product model"</strong> field on item cards, or any other attribute such as color or leather type) so shoppers can switch variants directly on the product page. In <strong>"1. FOUNDATION &amp; DESIGN"</strong> set your workshop name and contacts, and in <strong>"3. SALES &amp; DELIVERY"</strong> enable shipping methods and checkout via cart, messenger, or both simultaneously.
     </div>
   </li>
   <li>
     <div>
       <strong>Verify in "Live Preview":</strong><br>
-      Click the eye icon — the software builds a local static site on your computer and opens it in your browser to test filters, product cards, and cart behavior before going live.
+      Click the <strong>"Live Preview"</strong> button (with the eye icon) — the software builds a local static site on your computer and opens it in your browser to test filters, product cards, and cart behavior before going live.
     </div>
   </li>
   <li>
     <div>
-      <strong>Publish in One Click:</strong><br>
+      <strong>Publish Your Site:</strong><br>
       Choose Cloudflare or your own hosting and click <strong>"Publish Website"</strong>, or export a <code>.zip</code> archive for manual upload. <a href="/docs/resources/web-store/site-setup">Storefront Deployment Guide</a>. Incoming orders land straight in the <strong>"Order Inbox"</strong> and automatically reserve stock.
     </div>
   </li>
@@ -15134,7 +15321,9 @@ For a full walkthrough of homepage sections, end-to-end order encryption, and de
 
 ## Stage 7: Sales, Net Profit, and Final Balance ("Capital" Tab)
 
-All **33 items** in the collection are sold through the generated storefront, social channels, and craft fairs. Orders are processed in the <strong>"Sales"</strong> module using FIFO batch costing (earlier purchases are written off first). Financial results appear across three views: <strong>"Sales"</strong> shows revenue and gross margin, <strong>"Cash Flow"</strong> tracks cash movement and seed payback, and <strong>"Capital"</strong> presents the management balance sheet (net business equity and asset distribution). Let's trace <span class="craft-mark-brand">where every dollar of $7,125 revenue goes</span>.
+Once the customer has paid for a storefront order, open it in the **"Order Inbox"** and click **"Complete Sale"**. The app deducts the finished items from the oldest batches first (FIFO) and records the proceeds in **"Cash Flow"**.
+
+All **33 items** in the collection are sold through the generated storefront, social channels, and craft fairs. Orders are processed in the <strong>"Sales"</strong> module using FIFO batch costing (earlier production batches are written off first). Financial results appear across three views: <strong>"Sales"</strong> shows revenue and gross margin, <strong>"Cash Flow"</strong> tracks cash movement and seed payback, and <strong>"Capital"</strong> presents the management balance sheet (net business equity and asset distribution). Let's trace <span class="craft-mark craft-mark-brand">where every dollar of $7,125 revenue goes</span>.
 
 <div class="formula-hero-card">
   <div class="formula-card-top">
@@ -15166,10 +15355,19 @@ All **33 items** in the collection are sold through the generated storefront, so
       <li><strong>Craftsman Labor Pay (264 hours): $3,960.</strong> Compensation for hands-on bench work — your personal wage if you sew solo, or payroll if you employ makers. Because it is baked into COGS upfront, net business profit is shown separately from labor pay.</li>
       <li><strong>Seed Investment Payback: $1,234.</strong> Out of the initial <strong>$2,531</strong> investment, this collection consumed leather, hardware, and consumables (<code>$1,084</code>) plus tool and fixture wear (<code>$150</code>) — all fully recouped from sales. The remaining <strong>$1,297</strong> did not vanish: it remains working in the business as balance-sheet assets — usable leather stock (<code>$27</code>), remaining fixture life (<code>$302</code>), and remaining tool life (<code>$968</code>).</li>
       <li><strong>Self-Employed Sales Tax (4%): $285.</strong> Remitted to the tax authority.</li>
-      <li><strong>Net Profit on Collection Sales: +$1,646.</strong> Pure profit generated by selling the 33 items (<code>$7,125 − $5,479</code>), excluding unsold stock. Since the initial purchase (<code>$2,531</code>) included spare capacity for future batches, part of the earned equity sits in assets: <strong>$349</strong> is free cash above all seed outlays (<code>$7,125 − $285 − $3,960 − $2,531</code>), and <strong>$1,297</strong> sits in remaining leather and equipment lifespan. Together in the <strong>"Capital"</strong> tab, they equal the exact same <strong>$1,646</strong> workshop equity.</li>
+      <li><strong>Net Profit on Collection Sales: +$1,646.</strong> After the cost of making 33 items, workshop consumables, and tax, the collection earns <code>$7,125 − $5,479</code>. The collection calculation leaves <strong>$349</strong> after purchases, tax, and setting aside labor compensation. Another <strong>$1,297</strong> represents the remaining leather and estimated equipment life.</li>
     </ul>
   </div>
 </div>
+
+### Closing Out the Collection in the App
+
+<ol class="craft-list-steps">
+  <li>Check that the <strong>$3,960</strong> for 264 hours of labor appears in the cost shown in <strong>"Calculator"</strong> and <strong>"Sales"</strong>. If you work alone and use the same card for personal and business purchases, leave the labor amount on that card. After purchases and the tax payment, <strong>"Cash Flow"</strong> will show <strong>$4,309</strong> for this example.</li>
+  <li>When you pay other makers for work covered by the recipes, post the payment in <strong>"Cash Flow"</strong> under <strong>"Craftsman Pay (in recipes)"</strong>. The payment reduces the cash balance. Labor affects profit once through the cost of sales.</li>
+  <li>Once you remit the tax for the period, select the payment date in the calendar in <strong>"Add Other Transaction"</strong>. In <strong>"Tax Payment"</strong>, enter <strong>$285</strong> and click <strong>"Pay Taxes"</strong>.</li>
+  <li>Check the equipment value in <strong>"Capital"</strong>. It reflects calendar depreciation based on the lifespan in <strong>"Workshop"</strong>. The <strong>$150</strong> wear allowance in the <strong>"Calculator"</strong> recipes is used to cost and price this collection.</li>
+</ol>
 
 <figure class="craft-diagram-figure">
   <div class="diagram-figure-header">
@@ -15203,7 +15401,7 @@ All **33 items** in the collection are sold through the generated storefront, so
     <tr>
       <td><strong>Workshop Consumables (glue, thread, finish)</strong></td>
       <td>−$95</td>
-      <td><strong>Seed Payback</strong> <em>(consumables from the "Workshop" tab)</em></td>
+      <td><strong>Seed Payback</strong> <em>(consumables from the <strong>"Workshop"</strong> tab)</em></td>
     </tr>
     <tr>
       <td><strong>Tools &amp; Equipment Depreciation Fund</strong></td>
@@ -15228,7 +15426,7 @@ All **33 items** in the collection are sold through the generated storefront, so
     <tr>
       <td><strong>NET PROFIT ON SALES</strong></td>
       <td><strong>+$1,646</strong></td>
-      <td><strong>Pure profit from 33 items above wages and costs</strong> <em>(in <strong>"Capital"</strong>: $349 cash + $1,297 in remaining leather and equipment lifespan)</em></td>
+      <td><strong>Profit from 33 items after labor and costs</strong>. The collection calculation leaves $349 after setting aside labor compensation, plus $1,297 in remaining leather and estimated equipment life.</td>
     </tr>
   </tbody>
 </table>
@@ -15318,9 +15516,25 @@ All **33 items** in the collection are sold through the generated storefront, so
 
 <div class="faq-grid">
   <details class="faq-item">
+    <summary class="faq-summary">Why can't I find the leather or hardware in batch purchasing?</summary>
+    <div class="faq-content"><p>Use <strong>"Add material"</strong> in <strong>"Raw Materials"</strong> to create its record. Reopen <strong>"Batch Purchase of Raw Materials"</strong> and select it.</p></div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">How do I cover a shortage or reverse a batch started by mistake?</summary>
+    <div class="faq-content"><p>Receive the missing material in <strong>"Raw Materials"</strong> and check the batch's material availability. For a batch launched in error, click <strong>"Cancel"</strong> in <strong>"Production"</strong> to release the reserved materials.</p></div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">How do I release stock when a customer cancels a storefront order?</summary>
+    <div class="faq-content"><p>Open the request in the <strong>"Order Inbox"</strong> and click <strong>"Cancel Order"</strong>. The reserved items become available again.</p></div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">When do I post labor and tax, and why do the capital totals differ?</summary>
+    <div class="faq-content"><p>Your own labor is included in the recipe. Record actual payments to other makers as <strong>"Craftsman Pay (in recipes)"</strong> and log tax when you remit it for the period. The workspace <strong>"Capital"</strong> tab covers its cash-flow balance and assets at their depreciated value. <strong>"My Capital"</strong> draws physical assets from the workshop and cash balances from your accounts. The collection calculation covers only this production run and uses the wear allowance per item.</p></div>
+  </details>
+  <details class="faq-item">
     <summary class="faq-summary">What if a leather panel is ruined during cutting?</summary>
     <div class="faq-content">
-      <p>You do not need to log every spoiled scrap manually — minor cutting defects and offcuts are normally covered by adding a small buffer to the recipe norm. Actual leather stock reconciles automatically during a routine <strong>stocktake</strong> in the <strong>"Raw Materials"</strong> tab: excess loss is written off as an expense, while unused buffer is credited back. <em>(Manual write-offs are only worth doing for major spoilage, such as ruining an entire hide.)</em></p>
+      <p>You do not need to log every spoiled scrap manually — minor cutting defects and offcuts are normally covered by adding a small buffer to the recipe norm. Actual leather stock reconciles automatically during a routine <strong>stocktake</strong> in the <strong>"Raw Materials"</strong> tab: excess loss is written off from physical stock (without creating a <strong>"Cash Flow"</strong> transaction), while unused buffer is credited back. <em>(Manual write-offs are only worth doing for major spoilage, such as ruining an entire hide.)</em></p>
     </div>
   </details>
   <details class="faq-item">
@@ -16786,7 +17000,7 @@ Displays the average gross revenue generated per completed deal — whether a re
 * **Practical insight:** If you introduced premium packaging, created gift bundles, or updated your service rates, a rising average ticket proves that your customers perceive higher value.
 
 ### 2. Break-Even Point
-A fundamental threshold for operational sustainability. The system analyzes your fixed and variable overhead expenses over the preceding six months (rent, software, utilities, marketing, and linear equipment depreciation) and divides this figure by the average gross profit per sale.
+An estimate of the number of sales needed. The app divides average monthly Cash Flow expenses over the preceding six months by the average gross profit per sale.
 
 * **Metric interpretation:** The number indicates the **minimum monthly volume of items or orders** required to cover all operating expenses without drawing on personal reserves.
 * **Economic benchmark:** Every unit produced and sold beyond this threshold generates pure net profit for the owner.
@@ -16810,7 +17024,7 @@ A specialized metric engineered specifically for craftspeople, makers, and servi
     </div>
   </div>
   <div class="formula-card-bottom">
-    <p>Reveals authentic hourly return at the workstation, machine, or order desk after deducting material consumption, workshop overhead, and depreciation.</p>
+    <p>Shows gross profit from sales per hour of work recorded in the recipes.</p>
   </div>
 </div>
 
@@ -16824,8 +17038,10 @@ A specialized metric engineered specifically for craftspeople, makers, and servi
 The multi-line chart visualizes your financial evolution over the trailing six months, integrating three key indicators:
 
 * 🟢 **Revenue:** Total cash inflow received from customer transactions.
-* 🟠 **Total Expenses:** The true cost of goods sold based on moving average cost (MAC) plus overhead expenses recorded in Cash Flow and linear equipment depreciation from the Workshop tab.
+* 🟠 **Total Expenses:** The cost of the goods or services sold plus operating expenses from Cash Flow, such as rent, staff salaries, and workshop consumables. Purchases of raw materials and equipment and payments for labor already covered in recipes contribute to the cash-flow balance.
 * 🔵 **Net Profit:** Real operational profit (the monthly surplus between revenue and total expenses).
+
+Calendar depreciation from Workshop reduces the value of equipment on the balance sheet. If you include wear in recipe overhead, it affects profit through the cost of the sale.
 
 ::: tip Beware the "Financial Scissors" Trap
 Keep a close watch on the gap between the green revenue line and the orange expense line. If revenue is steadily expanding while the profit line stays flat or declines, your profit margin is deteriorating.
@@ -17105,6 +17321,8 @@ Here, the system consolidates physical machinery, warehouse materials, finished 
 
 ---
 
+The workspace **"Capital"** tab shows its physical assets and the result recorded in Cash Flow. A positive balance contributes to workspace equity. A negative balance shows how much of the owner's funding has yet to be recovered. ["My Capital"](../spaces/moy-kapital/dashboard) combines workshop materials, finished goods, and equipment with actual balances on the owner's accounts. You can add a separate business bank account or cash drawer under **"My Capital → Accounts"**.
+
 ## Mathematical Model: Net Asset Equation
 
 The module operates on the fundamental equation of managerial accounting:
@@ -17176,7 +17394,7 @@ In everyday life, spending money is often perceived as a loss. In professional a
 Beneath the primary capital figure, visual progress bars display **in what form** your business capital is currently deployed:
 
 ### 1. Liquid Cash (Treasury)
-The actual positive cash balance across bank accounts and cash drawers. This is the most agile asset class, ready for immediate raw material orders, tax payments, or owner dividend withdrawals.
+The positive Cash Flow balance for this workspace. It shows how much revenue and other receipts remain after recorded payments.
 
 ### 2. Warehouse Materials and Supplies
 The valuation of all on-hand materials calculated using the **Moving Average Cost (MAC)** method. The system accounts for real supplier invoices and freight shipping allocations, reflecting fair warehouse equity.
@@ -17352,9 +17570,9 @@ URL: https://omnicraft-erp.com/docs/resources/dds
   <figcaption>Main window of the Cash Flow tab</figcaption>
 </figure>
 
-The **"Cash Flow" (DDS)** tab serves as the centralized cash register and treasury hub for your business. Whether you operate a manufacturing workshop, run a repair service center, sell goods on online marketplaces, or work as an independent artisan, this tool monitors physical liquidity across cash drawers and bank accounts.
+The **"Cash Flow" (DDS)** tab tracks how much money went into the business and how much came back through sales and other receipts.
 
-Unlike the "Capital" balance sheet, which tracks the overall net worth of your enterprise (including machinery, tools, warehouse raw materials, and finished goods), the Cash Flow module operates on a strict cash basis. It logs each unit of currency exclusively when it physically enters or leaves your accounts, safeguarding you against cash shortages.
+If you use the same card or wallet for business and personal spending, record business receipts and payments in Cash Flow. Track actual card, bank, and cash balances under ["My Capital → Accounts"](../spaces/moy-kapital/accounts).
 
 ---
 
@@ -17464,8 +17682,8 @@ The financial engine relieves you of double data entry. Most cash ledger entries
 | **Warehouse (Batch Procurement)** | Expense | The system automatically creates two orders: material purchase and freight delivery |
 | **Sales (Checkout Receipt)** | Income | Revenue is immediately deposited into cash upon completing a sale |
 | **Work Orders (Service Sector)** | Income | Deposit payments and final order closings increase the cash balance |
-| **Workshop (Asset Purchase)** | Expense | If machinery is marked as paid from cash, an expense order is generated |
-| **Online Storefront** | Income | Customer order confirmations add the transaction to the ledger |
+| **Workshop** | Expense | Paid equipment purchases are recorded under **"Equipment & Tools"**. Purchases and replenishments of supplies go under **"Workshop Consumables"**. |
+| **Online Storefront** | Income | Completing a sale from the Order Inbox records the proceeds in the ledger. |
 
 ### Entering Miscellaneous (Manual) Transactions
 
@@ -17475,7 +17693,7 @@ All operational money movements not tied directly to standard finished goods sal
    * **Expense (Disbursement):** operational costs of the enterprise (rent, cloud services, marketing).
    * **Non-operating Income:** supplemental receipts (hosting a training masterclass, consulting, renting out equipment, selling scrap materials or offcuts).
 2. **Category Selection:**
-   * *For expenses:* **Advertising**, **Hosting & Services**, **Facility Rent**, **Logistics**, **Equipment Maintenance**, or the universal **Other** category.
+   * *For expenses:* **Advertising**, **Hosting & Services**, **Rent**, **Craftsman Pay (in recipes)**, **Staff Payroll (fixed salary)**, or **Other**.
    * *For income:* **Masterclass**, **Custom Services**, **Other**.
 3. **Smart Amount Input:** clicking the input field clears default zeroes automatically to accelerate form entry.
 4. **Date Selection:** transactions can be recorded under any past date using the integrated calendar.
@@ -17484,15 +17702,21 @@ All operational money movements not tied directly to standard finished goods sal
 
 Income or expenses posted by an external agent appear in the same cash flow ledger. To allow posting, enable Trusted Mode in [Global Settings](../global-settings).
 
+### Recording Pay
+
+* Use **"Craftsman Pay (in recipes)"** when you pay someone for labor already included in a recipe. The payment reduces the Cash Flow balance. The labor cost affects profit through the cost of the sale.
+* Use **"Staff Payroll (fixed salary)"** for pay outside recipes. It reduces both the Cash Flow balance and profit.
+* If you work alone and share a card between personal and business spending, use the recipe labor rate to price your work. No separate payment to yourself is needed in Cash Flow.
+
 ## Dedicated Section: Tax Payment
 
 To avoid confusing tax obligations with routine operational expenses, a streamlined **"Tax Payment"** form is positioned at the bottom of the right panel:
 
-1. Specify the tax amount calculated for your current reporting period.
-2. Select the actual payment date.
-3. The system generates an expense record under the protected **"Taxes"** system category.
+1. Enter the amount after you remit the tax for the reporting period.
+2. Select the payment date in the calendar in **"Add Other Transaction"**.
+3. Click **"Pay Taxes"**. The app records the expense under **"Taxes"**.
 
-These payments are isolated in analytical reports, allowing you to clearly monitor operating profit before taxes and net earnings after fiscal disbursements.
+The payment counts toward expenses in the month you remit it.
 
 ---
 
@@ -17511,7 +17735,7 @@ A frequent cause of small business distress is the habit of withdrawing all cash
 ::: warning Cash Inflow is Not Pure Personal Salary
 Until raw materials for the next production cycle, facility rent, and fiscal obligations are accounted for, those funds belong to the enterprise.
 
-Withdraw money for personal consumption strictly via a dedicated expense transaction noted as *"Owner Profit Distribution"* or *"Founder Salary"*, maintaining a resilient working cash buffer in your business.
+When deciding how much you can spend from a shared card, check the actual account balance and the business payments still due.
 :::
 
 ---
@@ -17534,7 +17758,7 @@ Withdraw money for personal consumption strictly via a dedicated expense transac
   <details class="faq-item">
     <summary class="faq-summary">Why does cash balance diverge from net profit in analytical reports?</summary>
     <div class="faq-content">
-      <p>Cash Flow tracks physical liquidity upon real movement (cash accounting method). Net profit is recognized upon delivery under accrual accounting, factoring in batch cost deductions and equipment depreciation.</p>
+      <p>Cash Flow shows receipts and payments, including purchases for future production. Profit reflects the cost of what was sold and operating expenses. Calendar depreciation affects the book value of equipment.</p>
     </div>
   </details>
 </div>
@@ -19405,7 +19629,7 @@ The program reconciles each asset category against total consolidated capital:
     </div>
   </div>
   <div class="formula-card-bottom">
-    <p>Consolidated Net Worth = Liquid Accounts + Investments + Personal Property + Active Workshop Assets. Workshop valuation includes cash on hand, raw material inventory calculated via Moving Average Cost (MAC), finished goods via First-In, First-Out (FIFO), and machinery book value net of linear depreciation.</p>
+    <p>Consolidated Net Worth = Liquid Accounts + Investments + Personal Property + Workshop Property. Workshop property includes raw materials at moving average cost, finished goods at their batch cost, and equipment at its depreciated value. Cash comes from actual account balances.</p>
   </div>
 </div>
 
@@ -19598,11 +19822,13 @@ Captures tangible property owned outside commercial enterprise operations: resid
 
 ### 4. Workspace Property (Industrial Capital)
 
-Aggregates the physical and operational book value of all registered workshops and studios:
-* **Workspace Operational Cash:** actual cash register balances tracked in the workspace Cash Flow (DDS) ledger;
-* **Raw Materials Inventory:** aggregate valuation of leather, lumber, metal, and consumable supplies calculated via **Moving Average Cost (MAC)**;
-* **Finished Goods and Workbench:** manufacturing cost of completed stock evaluated via **First-In, First-Out (FIFO)**, plus direct accumulated material costs in open work-in-progress batches;
+Adds up the physical assets in your workspaces:
+
+* **Raw Materials Inventory:** the value of materials on hand at **moving average cost (MAC)**;
+* **Finished Goods:** the value of finished stock at the cost of the remaining batches;
 * **Machinery and Equipment:** depreciated book value of production tools and machinery accounting for straight-line wear and tear and allocated workspace ownership shares.
+
+When you mix personal and business finances, Cash Flow tracks how much went into the business and how much came back from sales. **"My Capital"** takes cash from actual balances in **"Accounts"**. You can add a separate business bank account or cash drawer there as well.
 
 ---
 
@@ -19629,7 +19855,7 @@ The primary **Total Net Worth** card sits at the top of the workspace. Its valua
     </div>
   </div>
   <div class="formula-card-bottom">
-    <p>Workspace net equity evaluates dynamically: the engine queries SQLite databases across all active commercial spaces in real time, summing cash registers, raw material reserves, finished goods valuation, and depreciated machinery shares.</p>
+    <p>Workspace property consists of raw material reserves, finished stock, and equipment valued after depreciation and adjusted for ownership shares.</p>
   </div>
 </div>
 
@@ -19662,7 +19888,7 @@ The lower screen quadrant houses the income and expenditure diagnostic board. It
   </tbody>
 </table>
 
-1. **"Earned in businesses":** cumulative operational net profit across all workshops throughout their lifecycle (gross sales revenue minus raw materials cost, rent, utilities, consumables, and machinery depreciation);
+1. **"Earned in businesses":** cumulative profit from active workshops. It includes sales revenue and other income, less the cost of sales and operating expenses such as rent, staff salaries, and consumables;
 2. **"Outside income / Saved":** total recorded personal revenue logged in the Personal Operations tab (external consulting retainers, guest lectures, sales of private items);
 3. **"Investment Profit":** cumulative net yield across the entire investment portfolio. Combines unrealized mark-to-market valuation on open positions with net realized profits from settled trades. Highlighted with an emerald `+` prefix for capital appreciation or crimson `-` for drawdowns;
 4. **"Untracked living expenses":** family living costs and discretionary household burn, calculated automatically through balance sheet delta analysis without manual receipt collection.
@@ -19757,8 +19983,8 @@ This table outlines calculation methodologies and database origins for each dash
 | **"Accounts (Cash)"** | `personal_accounts` | Aggregate balance of active accounts translated to base currency | Readily spendable liquidity and cash reserves |
 | **"Investments"** | `personal_assets` (`asset_kind = 'investment'`) | Real-time market valuation of active portfolio positions | Capital deployed in securities, crypto, and loans |
 | **"Personal Assets"** | `personal_assets` (`asset_kind = 'property'`) | Appraised asset valuation × master's ownership percentage | Real estate, vehicles, and tangible assets |
-| **"Workspace Property"** | `transactions`, `materials`, `products`, `assets` in workspaces | Cash register + raw materials (MAC) + finished goods (FIFO) + depreciated tools | Operating manufacturing assets of business |
-| **"Earned in businesses"** | `sales_log`, `transactions`, `assets` in workspaces | Revenue − cost of goods sold − operational overhead − tool depreciation | Operational net profit across workshops |
+| **"Workspace Property"** | `materials`, `finished_goods_batches`, `workshop_assets` | Raw materials + finished goods + depreciated equipment | Physical business assets |
+| **"Earned in businesses"** | `sales_log`, `transactions` in workspaces | Sales revenue + other income − cost of sales − operating expenses | Operating profit |
 | **"Outside income"** | `personal_transactions` (`type = 'income'`) | Sum of all logged external non-workshop earnings | Earnings generated outside core workshops |
 | **"Investment Profit"** | `personal_assets` | Unrealized appreciation on active holdings + realized profit on closed deals | Aggregate investment portfolio performance |
 | **"Living expenses"** | Balance delta formula | Total earning pool − (major outflows + net worth delta) | Discretionary domestic living expenditure |
@@ -20141,11 +20367,8 @@ The category dropdown automatically rebuilds its options depending on the active
 * **"Travel and Vacations":** family holidays, seasonal retreats, and physical recuperation following demanding delivery cycles;
 * **"Other Major Expenses":** tax assessments, legal retainers, insurance premiums, or targeted philanthropic gifts.
 
-::: tip Craftsman's Advice: Logging Business Dividends
-When your workshop generates surplus net earnings, transferring profit from the workshop cash register into your personal account involves two straightforward steps:
-1. In the workshop workspace **"Cash Flow (DDS)"** tab, record an expense categorized as *“Profit Distribution / Dividends”*;
-2. In the **"Personal Operations"** tab, register an income entry under *“Passive Income”* or *“Other Personal Income”* with the note *“Workshop dividend distribution”*.
-This procedure ensures flawless operational clarity: the workshop accurately notes the cash outflow, while personal net worth registers true owner wealth appreciation.
+::: tip Recording a Transfer Between Your Accounts
+If you transfer money from the workshop's bank account to your personal card, update both actual balances under **"My Capital → Accounts"**. The transfer moves money between your accounts. The workshop already recorded the revenue when you completed the sale.
 :::
 
 ---
@@ -20165,13 +20388,13 @@ The craftsman upgrades logistical equipment: an aging delivery van is sold for $
 
 **Outcome:** The system registers $12,000 as external capital. On the capital summary dashboard, this sudden liquidity jump is not mistakenly treated as workshop manufacturing revenue.
 
-### Scenario 2: Personal Capital Injection into Workshop (Owner Loan)
+### Scenario 2: Buying Workshop Equipment on a Personal Card
 
-To acquire a precision CNC cutter, the craftsman transfers $5,000 from personal savings into the workshop operational cash register.
+The craftsman uses a shared card to buy a CNC cutter for $5,000.
 
-1. In the personal operations ledger, record a major expense under **"Other Major Expenses"** with comment: *“Working capital injection for CNC purchase”*;
-2. In the workshop **"Cash Flow (DDS)"** tab, record an income entry categorized as *“Owner Capital Injection”*;
-3. The workshop treasury is funded for procurement, while consolidated net worth eliminates the danger of counting the same capital twice.
+1. Record the paid purchase in **"Workshop"**. It appears in that workspace's Cash Flow.
+2. Enter the card's actual balance after payment in **"My Capital → Accounts"**.
+3. Check that the cutter appears under workspace property. The summary includes the cutter among the workshop assets and the remaining money on the card.
 
 ---
 
@@ -20249,7 +20472,7 @@ Attempting to manage personal finances using rigid workshop logging or, converse
 
 | Dimension | Single Pocket Chaos | OmniCraft ERP Framework |
 | :--- | :--- | :--- |
-| **Financial Boundary** | Workshop cash and personal funds mixed on one bank card | Two isolated contours: operational workshop and personal capital |
+| **Financial Boundary** | A shared card makes business performance hard to distinguish from the account balance | Cash Flow shows business performance. My Capital shows account balances and property. |
 | **Personal Expense Tracking** | Manual daily entry of receipts for coffee, groceries, and travel | Automated expense calculation via capital balance delta |
 | **Wealth Evaluation** | Scattered balances across multiple mobile banking apps and wallets | Consolidated net worth dashboard accounting for workshop equity |
 | **Data Confidentiality** | Personal savings and investment data risk leaking into shop reports | Physically isolated local database file `personal_finance.db` |
@@ -20262,6 +20485,8 @@ The financial architecture of the platform separates money flows into two indepe
 
 1. **Workshop Operational Contour (Production Workspaces):** raw material inventory tracked via moving average cost (MAC), recipe and cutting consumption calculations, work-in-progress batch tracking on the workbench, cash flow ledger (DDS), and finished goods showcase with first-in, first-out (FIFO) shipments.
 2. **Consolidated Capital Contour (My Capital Workspace):** the aggregate net worth of the owner. This includes cash on hand, bank accounts, savings deposits, investment portfolios, equipment outside the workshop, real estate, personal vehicles, and ownership equity across all connected business ventures.
+
+My Capital takes raw materials, finished goods, and depreciated equipment values from your workspaces. If the workshop has its own business account or cash drawer, add it under **"Accounts"**.
 
 ::: info Physical Database Isolation
 Personal finances are stored in a dedicated, isolated database file `personal_finance.db`. Records of personal bank accounts, investments, equity shares, and family reserves are physically separated from operational workshop databases (`omnicraft_erp.db`, `workspaces/*.db`) and never leak into production audit trails or inventory reports.
@@ -20740,6 +20965,8 @@ A single physical asset often serves the craftsman's family, assists in batch pr
 ### Hamilton Largest Remainder Balancing
 
 The ownership share editor incorporates the Hamilton largest remainder algorithm. When you modify the share percentage for one sector, the system automatically recalculates the remaining values, ensuring the total stays locked at 100.00% (10,000 basis points) without rounding drift.
+
+The fields show shares to the nearest hundredth of a percentage point. The assistant can read the current shares for personal property and shared resources. To let it update the shares, enable **Trusted Mode** and specify all three shares, totaling 100%. On the first allocation, the app creates a shared asset record and saves its link together with the shares.
 
 **Workshop Practical Case:**
 
@@ -21385,6 +21612,24 @@ Your bonus balance never expires. You can spend it freely across the OmniCraft E
 ---
 
 ## Workshop Frequently Asked Questions
+
+<a id="standalone-transfer"></a>
+
+### How do I move from the standalone Partner Hub to the full app?
+
+In the standalone Partner Hub, select **Switch to the full app**. If a compatible version of OmniCraft ERP is installed, it opens directly. Otherwise, the Partner Hub offers to download a verified installer. Your records and settings transfer, and the saved activation can be used if the ERP has yet to be activated.
+
+Even after you uninstall the standalone app, its data may remain in `%APPDATA%\OmniCraftAmbassador\ambassador_local.db`. If the ERP shows transfer options at launch, compare the file path, its last modified date, the most recent ERP record date, and the active record counts in both apps.
+
+- **Add to ERP and keep existing matches** adds missing records and keeps matching ERP records and settings.
+- **Add to ERP and replace matches** adds missing records and updates matches from the standalone app. Matches are based on channel identifiers, tag or built-in source names, cached page addresses, and records transferred before. Where settings differ, this option uses the settings from the standalone app.
+- **Defer** closes the dialog until the next launch. **Don't transfer** hides the automatic reminder for this copy. To request the transfer again, open the standalone Partner Hub and select **Switch to the full app**.
+
+::: warning If the ERP asks you to update
+Install the latest version of the ERP and open it again. This lets it read data saved by a newer version of the standalone app.
+:::
+
+The original file stays in place. After the transfer, the standalone Partner Hub offers to open the section in the full app. You can return to the standalone copy saved at the time of transfer if you need it.
 
 ### Is an external AI API key mandatory to use the module?
 No, it is entirely optional. The module is architected so that all primary workflows — manual link building, source directory management, ad spend tracking, receipt QR codes, conversion funnels, and analytics — function completely without external neural models. AI serves strictly as an optional workflow accelerator.
@@ -24126,7 +24371,7 @@ Documentation & Knowledge Base
 <a href="/docs/about">About the Developers</a>
 <a href="/docs/contacts">Contacts & Details</a>
 <a href="/docs/terms#payment-delivery-returns">Payment, Delivery & Returns</a>
-<a href="https://github.com/NikMurashkin/OmniCraft-ERP-Releases" target="_blank" rel="noopener">Project Repository</a>
+<a href="https://github.com/NikMurashkin/OmniCraft-ERP-Releases" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px;">Project Repository </a>
 </nav>
 <nav class="footer-links footer-links-resources" aria-label="Resources">
 <a href="/articles/">Guides & Articles</a>
@@ -24143,30 +24388,32 @@ URL: https://omnicraft-erp.com/ru/apps/
 
 # Отдельные программы экосистемы ОмниКрафт ЕРП
 
-Некоторые инструменты экосистемы можно запускать как самостоятельные портативные программы без установки основного учётного комплекса. Они используют единый лицензионный токен и поддерживают мгновенную синхронизацию при переходе на полную версию **ОмниКрафт ЕРП**.
+**ОмниКрафт ЕРП** — это единая платформа для управления делом, на которой строятся рабочие пространства и дополнительные инструменты. Каждый такой инструмент можно использовать двумя способами: как встроенный модуль внутри основной системы или как самостоятельную программу.
+
+На этой странице собраны все **отдельные программы**. Они подходят, когда вам нужно решить одну узкую задачу без установки всей платформы целиком. При этом каждая программа остаётся связанной с общей основой экосистемы: использует единый ключ доступа и общее локальное хранилище, поэтому в любой момент вы сможете **расширить её до полноценной ОмниКрафт ЕРП** без переноса и потери данных. О том, как подключать те же инструменты в виде встроенных модулей, читайте в [документации по модулям](/ru/docs/spaces/marketplace).
 
 <AppsCatalog />
 
-## Как устроены отдельные приложения
+## Как устроены отдельные программы
 
 <ul class="craft-feature-list">
   <li>
     <span class="craft-list-bullet">
       
     </span>
-    <span><strong>Работа без установки.</strong> Каждая программа собрана в один исполняемый файл — достаточно перенести его в удобную папку и открыть.</span>
+    <span><strong>Узкая задача без лишней установки.</strong> Каждая программа собрана в один портативный файл — просто перенесите его в удобную папку и откройте. Внутри только нужный инструмент, без перегрузки другими разделами.</span>
   </li>
   <li>
     <span class="craft-list-bullet">
       
     </span>
-    <span><strong>Единая лицензия экосистемы.</strong> Бесплатный или коммерческий ключ действует сразу и в отдельной программе, и в полной системе ОмниКрафт ЕРП.</span>
+    <span><strong>Единый ключ и общая основа.</strong> Бесплатный или коммерческий ключ доступа действует сразу и в отдельной программе, и внутри основной платформы ОмниКрафт ЕРП.</span>
   </li>
   <li>
     <span class="craft-list-bullet">
       
     </span>
-    <span><strong>Бесшовный переход.</strong> При запуске полного учётного комплекса на том же компьютере локальные базы модулей автоматически подхватываются без повторного ввода данных.</span>
+    <span><strong>Расширение до полноценной ОмниКрафт ЕРП.</strong> Все данные отдельных программ сохраняются в общем локальном хранилище. Когда вам понадобятся производство, услуги или финансы, достаточно запустить основную систему на том же компьютере — все записи, ссылки и настройки подхватятся автоматически.</span>
   </li>
 </ul>
 
@@ -24181,9 +24428,9 @@ URL: https://omnicraft-erp.com/ru/apps/partner/guide/faq
 <div class="craft-faq-accordion">
 
 <details open>
-<summary>Нужно ли покупать платную лицензию для запуска <code>PartnerHub.exe</code>?</summary>
+<summary>Нужно ли покупать платную лицензию для запуска отдельной программы?</summary>
 <div class="faq-body">
-<p>Нет. Отдельная версия <strong>Партнёрского кабинета</strong> бесплатна. При первом запуске достаточно нажать кнопку <strong>«Получить бесплатный ключ»</strong> — система выпустит бесплатный токен экосистемы, который сразу откроет генерацию реферального кода, статистику переходов и накопление баллов.</p>
+<p>Нет. Отдельная версия <strong>Партнёрского кабинета</strong> полностью бесплатна. При первом запуске нажмите <strong>«Начать как новый партнёр»</strong> — программа сама выпустит и сохранит бесплатный ключ без регистрации на сайте. Если на этом компьютере уже установлена ОмниКрафт ЕРП, программа найдёт её и предложит кнопку <strong>«Подхватить ключ ОмниКрафт ЕРП»</strong>.</p>
 </div>
 </details>
 
@@ -24259,11 +24506,11 @@ URL: https://omnicraft-erp.com/ru/apps/partner/guide/install
   </li>
 </ol>
 
-## Шаг 2. Привязка или выпуск бесплатного ключа
+## Шаг 2. Первый вход и подключение ключа
 
-Чтобы программа могла закрепить за вами реферальный код и вести подсчёт бонусных баллов, в ней должен быть указан лицензионный токен вида `LIC-XXXX-XXXX-XXXX`.
+Чтобы программа могла закрепить за вами персональный партнёрский код и вести подсчёт бонусных баллов, нужен бесплатный или действующий ключ экосистемы (без регистрации на сайте).
 
-Выберите один из двух способов на вкладке **«Кабинет»** (верхняя панель) или во вкладке **«Настройки»**:
+На главном экране во вкладке **«Кабинет»** выберите подходящий вариант (или откройте вкладку **«Настройки»**):
 
 <table class="craft-matrix-table">
   <thead>
@@ -24274,12 +24521,16 @@ URL: https://omnicraft-erp.com/ru/apps/partner/guide/install
   </thead>
   <tbody>
     <tr>
-      <td><strong>У вас ещё нет ключа ОмниКрафт ЕРП</strong></td>
-      <td>Нажмите кнопку <strong>«Получить бесплатный ключ»</strong>. Программа обратится к серверу, бесплатно выпустит новый токен и сразу сохранит его локально.</td>
+      <td><strong>Вы впервые в ОмниКрафт ЕРП</strong></td>
+      <td>Нажмите <strong>«Начать как новый партнёр»</strong> на главном экране (или <strong>«Получить бесплатный ключ»</strong> во вкладке «Настройки»). Программа сама выпустит бесплатный ключ в один клик и сохранит его локально.</td>
     </tr>
     <tr>
-      <td><strong>У вас уже есть ключ («Бесплатный», «Стандарт» или «ПРО»)</strong></td>
-      <td>Откройте вкладку <strong>«Настройки»</strong>, вставьте ваш токен в поле <em>«Лицензионный токен»</em> и нажмите <strong>«Сохранить ключ»</strong>.</td>
+      <td><strong>На этом компьютере уже установлена ОмниКрафт ЕРП</strong></td>
+      <td>Программа автоматически проверит установленную ОмниКрафт ЕРП и покажет кнопку <strong>«Подхватить ключ ОмниКрафт ЕРП»</strong> — нажмите её, чтобы не копировать ключ вручную и копить баллы на общий баланс.</td>
+    </tr>
+    <tr>
+      <td><strong>У вас есть ключ с другого компьютера</strong></td>
+      <td>Нажмите <strong>«У меня уже есть ключ ОмниКрафт ЕРП»</strong>, вставьте ключ в поле <em>«Ключ ОмниКрафт ЕРП»</em> и нажмите <strong>«Сохранить ключ»</strong>.</td>
     </tr>
   </tbody>
 </table>
@@ -24362,52 +24613,167 @@ URL: https://omnicraft-erp.com/ru/apps/partner/guide/update
 
 URL: https://omnicraft-erp.com/ru/apps/partner/
 
-<PartnerHubShowcase />
+<AppLandingHero
+  appId="partner"
+  kicker="ОмниКрафт ЕРП · Отдельная программа"
+  title="Партнёрский кабинет"
+  lead="Для мастеров, авторов каналов и партнёров экосистемы: создавайте точные ссылки с метками, ведите площадки и кампании и получайте баллы на лицензии и модули — в одном лёгком файле без установки всей платформы."
+  downloadLabel="Скачать «Партнёрский кабинет»"
+  guideLabel="Справка по запуску"
+  guideLink="/ru/apps/partner/guide/install"
+  darkImg="/img/ru/apps/ambassador_standalone_dark.webp"
+  lightImg="/img/ru/apps/ambassador_standalone_light.webp"
+  frameTitle="Партнёрский кабинет"
+  caption="Отдельная программа «Партнёрский кабинет»: личный статус, быстрый конструктор ссылок и аналитика рекомендаций."
+  altDark="Интерфейс отдельной программы Партнёрский кабинет (тёмная тема)"
+  altLight="Интерфейс отдельной программы Партнёрский кабинет (светлая тема)"
+  :chips="['Бесплатно', 'Windows', 'Без установки']"
+/>
 
-## Что даёт отдельная программа
+<section class="apps-band apps-band--alt">
+<div class="apps-band-inner">
+<div class="apps-section-head">
+  <span class="apps-section-kicker">
+    
+    Для кого и какие задачи решает
+  </span>
+  <h2>Порядок в рекомендациях и кампаниях без лишней громоздкости</h2>
+  <p class="apps-section-lead">Если вам нужен только инструмент партнёра и продвижения, не обязательно устанавливать всю систему учёта производства и финансов. Программа закрывает конкретную задачу и остаётся связанной с общей экосистемой.</p>
+</div>
+<div class="apps-editorial-grid">
+  <article class="apps-editorial-item">
+    <span class="apps-editorial-item-head">01 · Рекомендации коллегам</span>
+    <h3>Ссылки с вашим кодом без ручных ошибок</h3>
+    <p>Когда советуете калькулятор себестоимости или программу в чате мастеров, легко забыть параметр или потерять хвост адреса. Программа сама прикрепляет ваш партнёрский код и метку площадки к нужной странице сайта.</p>
+  </article>
+  <article class="apps-editorial-item">
+    <span class="apps-editorial-item-head">02 · Авторы и ведущие сообществ</span>
+    <h3>Единая база площадок вместо разрозненных заметок</h3>
+    <p>Правила форумов, контакты администраторов, бюджеты размещений и даты прошлых постов больше не теряются в переписках. В карточке каждой площадки видна пауза до следующей публикации и история кампаний.</p>
+  </article>
+  <article class="apps-editorial-item">
+    <span class="apps-editorial-item-head">03 · Раздельный рабочий контур</span>
+    <h3>Отдельный файл под задачи продвижения</h3>
+    <p>Можно держать партнёрский кабинет и кампании отдельно от рабочего пространства мастерской или запускать на отдельном компьютере для маркетинга — в одном переносимом файле без прав администратора.</p>
+  </article>
+  <article class="apps-editorial-item">
+    <span class="apps-editorial-item-head">04 · Пользователи ОмниКрафт ЕРП</span>
+    <h3>Общий ключ и единый баланс баллов</h3>
+    <p>Если на этом компьютере уже установлена ОмниКрафт ЕРП, программа найдёт её и предложит подхватить ваш ключ в один клик. Начисленные баллы пойдут на тот же баланс для оплаты тарифа «ПРО», продления «Стандарт» и модулей.</p>
+  </article>
+</div>
+</div>
+</section>
 
-<ul class="craft-feature-list">
+<section class="apps-band">
+<div class="apps-band-inner">
+<div class="apps-section-head">
+  <span class="apps-section-kicker">
+    
+    Возможности внутри программы
+  </span>
+  <h2>Четыре рабочих раздела в одном окне</h2>
+  <p class="apps-section-lead">Переключайте вкладки, чтобы посмотреть реальный интерфейс программы и задачи каждого раздела.</p>
+</div>
+<AppTabsShowcase
+  :tabs="partnerTabs"
+  frame-title-prefix="Партнёрский кабинет"
+  aria-label="Разделы программы Партнёрский кабинет"
+/>
+</div>
+</section>
+
+<section class="apps-band apps-band--tint">
+<div class="apps-band-inner">
+<div class="apps-section-head">
+  <span class="apps-section-kicker">
+    
+    Старт за пару минут
+  </span>
+  <h2>Три шага до первой партнёрской ссылки</h2>
+  <p class="apps-section-lead">Без анкет на сайте, подтверждения почты и привязки банковских карт.</p>
+</div>
+<ol class="craft-list-steps">
   <li>
-    <span class="craft-list-bullet">
-      
-    </span>
-    <span><strong>Точные ссылки без ошибок:</strong> конструктор сам добавляет метки площадок и ваш персональный код к нужной странице сайта — главной, калькуляторам, тарифам или каталогу программ.</span>
+    <div>
+      <strong>Скачайте программу и перенесите в постоянную папку:</strong><br>
+      Установщик не требуется — откройте загруженный файл с рабочего стола или из папки программ.
+    </div>
   </li>
   <li>
-    <span class="craft-list-bullet">
-      
-    </span>
-    <span><strong>База площадок и воронка публикаций:</strong> ведите список сообществ, фиксируйте бюджеты, напоминания о частоте постов и считайте отдачу от каждого размещения.</span>
+    <div>
+      <strong>Выберите способ первого входа на вкладке «Кабинет»:</strong><br>
+      Если вы впервые — нажмите <strong>«Начать как новый партнёр»</strong>, и программа бесплатно создаст ваш личный ключ в один клик (регистрация не нужна). Если уже пользуетесь ОмниКрафт ЕРП на этом компьютере — нажмите <strong>«Подхватить ключ ОмниКрафт ЕРП»</strong> или введите ключ вручную во вкладке <strong>«Настройки»</strong>, чтобы баллы шли на общий баланс.
+    </div>
   </li>
   <li>
-    <span class="craft-list-bullet">
+    <div>
+      <strong>Создайте первую ссылку и отслеживайте отдачу:</strong><br>
+      Выберите нужную страницу сайта, при необходимости добавьте метку кампании и скопируйте готовый адрес — переходы и начисленные баллы появятся в верхней панели.
+    </div>
+  </li>
+</ol>
+</div>
+</section>
+
+<section class="apps-band">
+<div class="apps-band-inner">
+<div class="apps-section-head">
+  <span class="apps-section-kicker">
+    
+    Надёжность и честные условия
+  </span>
+  <h2>Спокойная работа без облачной зависимости и скрытых платежей</h2>
+</div>
+<div class="apps-trust-grid">
+  <div class="apps-trust-col">
+    <span class="apps-trust-icon" aria-hidden="true">
       
     </span>
-    <span><strong>Внутренние бонусные баллы экосистемы:</strong> за рекомендации начисляются бессрочные баллы (от 20% до 50% по курсу <code>1 балл = 1 ₽</code>), которыми оплачиваются лицензии «Стандарт», переход на «ПРО» и модули Маркетплейса.</span>
-  </li>
-  <li>
-    <span class="craft-list-bullet">
+    <h3>Портативный файл без мусора</h3>
+    <p>Программа не прописывает лишних служб в систему. При выходе нового выпуска она сама проверяет цифровую подпись обновления и предупреждает о доступной версии.</p>
+  </div>
+  <div class="apps-trust-col">
+    <span class="apps-trust-icon" aria-hidden="true">
       
     </span>
-    <span><strong>Мгновенный старт на бесплатном токене:</strong> при первом входе не нужно покупать подписку — бесплатный ключ экосистемы выпускается прямо в программе за один клик.</span>
-  </li>
-</ul>
+    <h3>Локальные данные под вашим контролем</h3>
+    <p>Ваша база площадок, заметок, кампаний и ссылок хранится локально на вашем компьютере. Ключ профиля защищается встроенным шифрованием операционной системы.</p>
+  </div>
+  <div class="apps-trust-col">
+    <span class="apps-trust-icon" aria-hidden="true">
+      
+    </span>
+    <h3>Понятная экономика баллов</h3>
+    <p>Вознаграждение составляет от 20% до 50% по рангу партнёра и начисляется во внутренних баллах (<code>1 балл = 1 ₽</code>) для оплаты тарифов «Стандарт», перехода на «ПРО» и модулей. Подробнее — в <a href="/ru/docs/loyalty-terms">правилах программы</a>.</p>
+  </div>
+</div>
+</div>
+</section>
 
-## Два режима работы
-
+<section class="apps-band apps-band--alt">
+<div class="apps-band-inner">
+<div class="apps-section-head">
+  <span class="apps-section-kicker">
+    
+    Два режима работы
+  </span>
+  <h2>Самостоятельная программа или встроенный модуль в ОмниКрафт ЕРП</h2>
+  <p class="apps-section-lead">Оба режима используют одинаковые вкладки, единый ключ и общую локальную базу данных.</p>
+</div>
 <table class="craft-matrix-table">
   <thead>
     <tr>
-      <th style="width: 30%;">Параметр</th>
-      <th style="width: 35%;">Отдельная <code>PartnerHub.exe</code></th>
-      <th style="width: 35%;">Внутри ОмниКрафт ЕРП</th>
+      <th style="width: 28%;">Параметр</th>
+      <th style="width: 36%;">Отдельная программа</th>
+      <th style="width: 36%;">Встроенный модуль в ОмниКрафт ЕРП</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Установка</strong></td>
-      <td>Не требуется — один портативный файл</td>
-      <td>Встроен в боковое меню (раздел «Модули»)</td>
+      <td><strong>Запуск и установка</strong></td>
+      <td>Один переносимый файл без мастера установки</td>
+      <td>Открывается из бокового меню в разделе «Модули»</td>
     </tr>
     <tr>
       <td><strong>Стоимость</strong></td>
@@ -24415,51 +24781,91 @@ URL: https://omnicraft-erp.com/ru/apps/partner/
       <td>Бесплатно на всех тарифах, включая «Бесплатный»</td>
     </tr>
     <tr>
-      <td><strong>Ключ доступа</strong></td>
-      <td>Выпускается в один клик или вводится существующий</td>
-      <td>Выпускается автоматически при подключении</td>
+      <td><strong>Подключение ключа</strong></td>
+      <td>Создание нового ключа в 1 клик, ввод вручную или автоподхват из ЕРП</td>
+      <td>Подключается автоматически вместе с основным профилем</td>
     </tr>
     <tr>
-      <td><strong>Обмен баллов</strong></td>
-      <td>Лицензии «Стандарт» (подписка или навсегда), «ПРО» и модули</td>
-      <td>Лицензии «Стандарт», переход на «ПРО» и модули</td>
+      <td><strong>Куда тратить баллы</strong></td>
+      <td>Подписка и бессрочный «Стандарт», переход на «ПРО» и модули</td>
+      <td>Продление «Стандарт», бессрочный «Стандарт», «ПРО» и модули</td>
+    </tr>
+    <tr>
+      <td><strong>Переход между режимами</strong></td>
+      <td colspan="2">В любой момент можно <strong>бесплатно расшириться</strong> до полной ОмниКрафт ЕРП кнопкой в шапке окна — ссылки, площадки, кампании и ключ перенесутся автоматически</td>
     </tr>
   </tbody>
 </table>
-
-Подробнее о работе всех вкладок внутри основной системы читайте в [документации встроенного модуля «Партнёрский кабинет»](/ru/docs/spaces/partner).
-
-## Полезные разделы справки
-
-<div class="craft-matrix-table-wrap">
-  <table class="craft-matrix-table">
-    <thead>
-      <tr>
-        <th style="width: 34%;">Руководство</th>
-        <th style="width: 66%;">Что внутри</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a href="/ru/apps/partner/guide/install">Установка и первый запуск</a></td>
-        <td>Перенос файла, выпуск бесплатного ключа в один клик или ввод токена от основной программы.</td>
-      </tr>
-      <tr>
-        <td><a href="/ru/apps/partner/guide/update">Обновление программы</a></td>
-        <td>Как проходит автоматическая проверка новой версии, проверка подписи и сохранение локальной базы.</td>
-      </tr>
-      <tr>
-        <td><a href="/ru/apps/partner/guide/faq">Вопросы и ответы</a></td>
-        <td>Единый ключ, переход на полную ОмниКрафт ЕРП, условия бонусных баллов и работа без интернета.</td>
-      </tr>
-    </tbody>
-  </table>
+<div class="apps-bridge-note">
+  <p><strong>Начните с одной задачи — переходите к полной системе, когда потребуется.</strong> Если позже вы установите ОмниКрафт ЕРП на этот же компьютер, все ваши ссылки, база площадок и накопленный баланс автоматически откроются во встроенном разделе «Партнёрский кабинет».</p>
+  <a href="/ru/docs/spaces/partner" class="apps-bridge-link">
+    <span>Документация встроенного модуля</span>
+    
+  </a>
 </div>
-
-<div class="apps-footer-nav" style="margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--vp-c-divider); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem;">
-  <a href="/ru/apps/">← Все программы экосистемы</a>
-  <a href="/ru/">Перейти к ОмниКрафт ЕРП →</a>
 </div>
+</section>
+
+<section class="apps-band">
+<div class="apps-band-inner">
+<div class="apps-section-head">
+  <span class="apps-section-kicker">
+    
+    Главные вопросы перед скачиванием
+  </span>
+  <h2>Частые вопросы</h2>
+</div>
+<div class="craft-faq-accordion">
+  <details class="faq-item" open>
+    <summary class="faq-summary">Нужно ли регистрироваться на сайте или покупать лицензию для запуска?</summary>
+    <div class="faq-body">
+      <p>Нет. Программа полностью бесплатна. При первом запуске нажмите <strong>«Начать как новый партнёр»</strong> на главном экране — программа сама выпустит и сохранит бесплатный ключ без анкет и регистрации.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">У меня уже есть ОмниКрафт ЕРП. Начислятся ли баллы на мой основной ключ?</summary>
+    <div class="faq-body">
+      <p>Да. При первом открытии программа проверит, установлена ли на этом компьютере ОмниКрафт ЕРП, и предложит кнопку <strong>«Подхватить ключ ОмниКрафт ЕРП»</strong>. Также ключ всегда можно вставить вручную во вкладке <strong>«Настройки»</strong>.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">Можно ли позже бесплатно расшириться до полной ОмниКрафт ЕРП?</summary>
+    <div class="faq-body">
+      <p>Да, в любой момент. Базовая версия ОмниКрафт ЕРП бесплатна, а кнопка перехода в шапке программы установит или откроет полную платформу и бережно перенесёт все накопленные ссылки, площадки, кампании и ключ.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">Что можно оплатить баллами и можно ли вывести их на карту?</summary>
+    <div class="faq-body">
+      <p>Сейчас вознаграждение начисляется во внутренних баллах экосистемы (<code>1 балл = 1 ₽</code>) и не выводится на банковские карты. Баллы можно обменять прямо в окне списания на подписку или бессрочную лицензию «Стандарт», переход на «ПРО» и модули Маркетплейса.</p>
+    </div>
+  </details>
+</div>
+<div class="apps-faq-more">
+  <a href="/ru/apps/partner/guide/faq" class="apps-bridge-link">
+    <span>Все ответы и подробности в разделе вопросов</span>
+    
+  </a>
+</div>
+</div>
+</section>
+
+<AppCtaBand
+  appId="partner"
+  kicker="Готовы начать?"
+  title="Скачайте «Партнёрский кабинет» бесплатно"
+  lead="Работайте в отдельном лёгком окне или как во встроенном модуле внутри ОмниКрафт ЕРП. В любой момент вы сможете бесплатно расшириться до полной платформы без потери ссылок, площадок и баланса."
+  downloadLabel="Скачать «Партнёрский кабинет»"
+  erpLabel="Перейти к ОмниКрафт ЕРП"
+  erpLink="/ru/"
+  :footerLinks="[
+    { label: 'Установка и первый запуск', link: '/ru/apps/partner/guide/install' },
+    { label: 'Обновление программы', link: '/ru/apps/partner/guide/update' },
+    { label: 'Вопросы и ответы', link: '/ru/apps/partner/guide/faq' },
+    { label: 'Документация модуля', link: '/ru/docs/spaces/partner' }
+  ]"
+  :backLink="{ label: '← Все программы экосистемы', link: '/ru/apps/' }"
+/>
 
 ---
 
@@ -33215,7 +33621,9 @@ URL: https://omnicraft-erp.com/ru/docs/backups
 Новые резервные копии переносят рабочие данные. Восстановление сохраняет действующую активацию текущей учётной записи Windows. Если в новом профиле лицензия ещё не активирована или Windows не может прочитать сохранённую активацию, введите токен из письма о покупке в настройках. Восстановленные рабочие данные доступны. Старые архивы могли содержать токен, поэтому храните их в закрытом доступе. [Как перенести активацию](licenses.md#как-перенести-активацию-на-другой-компьютер)
 :::
 
-Процедуры восстановления вызываются через пункты системного меню **«Файл» ➔ «Импорт данных...»** и **«Файл» ➔ «Восстановить из автосохранения...»**.
+Откройте **«Файл» → «Импорт данных…»**, чтобы выбрать файл, или **«Файл» → «Восстановить из автосохранения…»**, чтобы открыть копию из списка. Оба пункта доступны на стартовом экране до создания рабочего пространства.
+
+Перед восстановлением программа сохраняет текущие данные отдельно. Эту копию можно найти под названием **«Копия перед восстановлением»** в списке автосохранений. Если копию не удалось сохранить, программа сообщает причину до замены записей. Устраните причину и нажмите **«Повторить попытку»**. Выбранный файл сохраняется в окне.
 
 ### 1. Восстановление из автосохранения через меню отката
 Пункт меню **«Восстановить из автосохранения...»** открывает хронологический реестр встроенных снимков. Каждая точка отката снабжена наглядной карточкой с указанием даты фиксации, точного времени и физического размера архива:
@@ -33225,7 +33633,7 @@ URL: https://omnicraft-erp.com/ru/docs/backups
 3. Программа распакует базу, проверит контрольные структуры и выполнит чистый перезапуск приложения.
 
 ### 2. Селективное восстановление из архивного файла
-При выборе пункта **«Восстановление системы из бэкапа (.zip)»** в меню импорта программа предварительно считывает служебный манифест `backup_manifest.json` из выбранного файла и открывает диалог выборочной загрузки:
+Выберите **«Восстановить из резервной копии (.zip или .db)»**. После выбора архива `.zip` программа покажет, какие разделы из него можно восстановить:
 
 * Мастер может восстановить только номенклатуру склада и справочники рецептов, оставив текущие диалоги ассистента нетронутыми;
 * Можно выборочно накатить каталог рабочих пространств, не затрагивая основную коммерческую базу;
@@ -33614,7 +34022,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   <img class="craft-case-poster-img" src="/img/ru/cases/production/poster.webp" alt="Кожевенная мастерская: рабочий стол с кожей растительного дубления, клатчем, кошельком, латунной фурнитурой и шорным инструментом" />
   <div class="craft-case-poster-scrim" aria-hidden="true"></div>
   <div class="craft-case-poster-caption">
-    <p>Пошаговый разбор учёта коллекции из 33 изделий в программе <strong>ОмниКрафт ЕРП</strong>: от постановки инструмента и закупки шкур до пошива, запуска собственного сайта на Витрине и расчёта чистой прибыли.</p>
+    <p>Пошаговый разбор учёта коллекции из 33 изделий в программе <strong>«ОмниКрафт ЕРП»</strong>: от постановки инструмента и закупки шкур до пошива, запуска собственного сайта во вкладке <strong>«Витрина»</strong> и расчёта чистой прибыли.</p>
   </div>
 </div>
 
@@ -33647,7 +34055,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   </li>
   <li>
     <div>
-      <span class="craft-badge craft-badge-emerald">Этап 3 • Раскрой КИС</span> <strong>Распределяем шкуру и обрезки без потерь</strong><br>
+      <span class="craft-badge craft-badge-emerald">Этап 3 • Раскрой и выход кожи</span> <strong>Распределяем шкуру и обрезки без потерь</strong><br>
       Кроим сумки и клатчи из плотного чепрака, а оставшиеся обрезки кожи сразу пускаем на кошельки и ременные тренчики (петли для хвостика ремня).
     </div>
   </li>
@@ -33682,6 +34090,14 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 :::
 
 ---
+
+## Что подготовить перед стартом
+
+<ol class="craft-list-steps">
+  <li>Откройте рабочее пространство <strong>«Производство»</strong>.</li>
+  <li>Во вкладке <strong>«Настройки»</strong> задайте ставку <strong>400 ₽/ч</strong> и заведите статьи накладных расходов для износа инструмента и оснастки.</li>
+  <li>Во вкладке <strong>«Сырьё»</strong> нажмите <strong>«Добавить материал»</strong> (кнопка со знаком «+») и заведите карточки кожи, подкладки и фурнитуры из сметы ниже. В <strong>«Партионной закупке сырья»</strong> можно выбрать уже заведённые материалы.</li>
+</ol>
 
 ## Входные данные: разделим задачу, оборудование и материалы
 
@@ -33750,7 +34166,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   </tbody>
 </table>
 
-Износ оборудования, инструментов и специальной оснастки закладывается в технологических картах — на усмотрение мастера как в процентах, так и фиксированной суммой. В этом кейсе мы учитываем износ обоих видов активов, чтобы себестоимость каждого изделия отражала реальную нагрузку на мастерскую. Стоимость износа во вкладке <strong>«Мастерская»</strong> служит наглядным показателем того, насколько основные активы теряют в цене со временем.
+Износ оборудования, инструментов и специальной оснастки закладывается через статьи накладных расходов в настройках программы (процентом или фиксированной суммой на единицу изделия) с индивидуальным коэффициентом в технологических картах. В этом кейсе мы учитываем износ обоих видов активов, чтобы себестоимость каждого изделия отражала реальную нагрузку на мастерскую. Стоимость износа во вкладке **«Мастерская»** рассчитывается линейно по сроку службы в годах и служит наглядным показателем того, насколько основные активы теряют в цене со временем.
 
 ### 3. Материалы и фурнитура (прямое сырьё) и расходники мастерской
 
@@ -33795,7 +34211,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 ## Этап 1: Оборудование и оснастка (Вкладка «Мастерская»)
 
-Любой грамотный учёт начинается с рабочего места. Прежде чем покупать кожу и считать розничную цену, зафиксируем, чем мы работаем. Во вкладке **«Мастерская»** всё оборудование, ручной инструмент и специальная оснастка (лекала, колодки) заносятся в раздел **«Имущество»** с указанием стоимости и срока службы — программа автоматически показывает, как эти активы теряют в цене со временем. А в раздел **«Расходники»** заносим водный клей ЭкоСар 41-55 (`1 250 ₽`), 5 катушек вощёной нити (`2 500 ₽`) и финиш Токоноле с воском (`1 000 ₽`) — всего на **4 750 ₽**, чтобы списывать их сразу на мастерскую и не высчитывать граммы клея и метры нити в техкарте каждого изделия. В себестоимость же конкретных изделий («Калькулятор») износ активов закладывается отдельно — на усмотрение мастера процентом или фиксированной суммой в накладных расходах техкарты.
+Любой грамотный учёт начинается с рабочего места. Прежде чем покупать кожу и считать розничную цену, зафиксируем, чем мы работаем. Во вкладке **«Мастерская»** всё оборудование, ручной инструмент и специальная оснастка (лекала, колодки) заносятся в раздел **«Имущество»** с указанием стоимости и срока службы в годах — программа автоматически показывает, как эти активы теряют в цене со временем. А в раздел **«Расходники»** заносим водный клей ЭкоСар 41-55 (`1 250 ₽`), 5 катушек вощёной нити (`2 500 ₽`) и финиш Токоноле с воском (`1 000 ₽`) — всего на **4 750 ₽**, чтобы списывать их сразу на мастерскую и не высчитывать граммы клея и метры нити в техкарте каждого изделия. В себестоимость же конкретных изделий (**«Калькулятор»**) износ активов закладывается отдельно — через статьи накладных расходов в настройках (процентом или фиксированной суммой на единицу) с индивидуальным коэффициентом в техкарте.
 
 <figure class="craft-diagram-figure">
   <div class="diagram-figure-header">
@@ -33810,7 +34226,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   <figcaption>Вкладка «Мастерская»: учёт инструмента и оснастки в разделе «Имущество» с контролем износа</figcaption>
 </figure>
 
-Приобретаем и вносим во вкладку **«Мастерская»** (раздел **«Имущество»**) базовый инструмент и оборудование (`22 000 ₽`) и три позиции специальной оснастки (`9 900 ₽`) — всего на **31 900 ₽**. Покупать всё это можно прямо с обычной личной карты: программа автоматически зафиксирует траты в журнале **«Движение денег»** только в рамках учёта мастерской. Чтобы себестоимость коллекции была честной, в накладные расходы техкарт переносим износ обоих видов активов: по инструменту и оборудованию — исходя из расчётного ресурса `2 200 ч` (`10 ₽/ч` работы), а по модельной оснастке — фиксированной суммой на планируемый тираж:
+Приобретаем и вносим во вкладку **«Мастерская»** (раздел **«Имущество»**) базовый инструмент и оборудование (`22 000 ₽`) и три позиции специальной оснастки (`9 900 ₽`) — всего на **31 900 ₽**. Покупать всё это можно прямо с обычной личной карты: программа автоматически зафиксирует траты во вкладке **«ДДС»** (движение денег) только в рамках учёта мастерской. Чтобы себестоимость коллекции была честной, в накладные расходы техкарт переносим износ обоих видов активов: по инструменту и оборудованию — исходя из расчётного ресурса `2 200 ч` (`10 ₽/ч` работы), а по модельной оснастке — фиксированной суммой на планируемый тираж:
 
 <table class="craft-matrix-table">
   <caption>Оборудование, инструмент и спецоснастка: расчёт износа на коллекцию</caption>
@@ -33866,7 +34282,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 Оборудование и оснастка на балансе — теперь закупаем материалы на всю коллекцию. В программе работают **смешанные финансы**: когда у мастера нет отдельного расчётного счёта и все деньги (личные и рабочие) лежат в одном кошельке или на одной карте, он просто оплачивает накладную как обычно, без лишних переводов.
 
-Во вкладке **«Сырьё»** открываем **«Партионная закупка сырья»**, вносим позиции, доставку и нажимаем **«Провести»** — выбирать счёт оплаты не требуется. Программа автоматически запишет расход в журнал **«Движение денег» (ДДС)**, и пока выручки ещё нет, баланс по делу уйдёт в минус. В разделе **«Капитал»** этот минус виден как **«Личные инвестиции (Отрицательная касса)»** — он показывает, сколько своих средств вы вложили, пока продажи их не окупили.
+Во вкладке **«Сырьё»** открываем **«Партионная закупка сырья»**, вносим позиции, доставку и нажимаем **«Провести»** — выбирать счёт оплаты не требуется. Программа автоматически запишет расход во вкладку **«ДДС»** (движение денег), и пока выручки ещё нет, баланс по делу уйдёт в минус. В разделе **«Капитал»** этот минус виден как **«Личные инвестиции (Отрицательная касса)»** — он показывает, сколько своих средств вы вложили, пока продажи их не окупили.
 
 ::: tip В чём смысл смешанных финансов
 Вы платите из общих денег, как привыкли в жизни, а программа сама отделяет рабочие расходы от бытовых. Бытовые траты в учёт не попадают, а вложения в дело копятся в минусе, пока выручка от продаж полностью их не перекроет. Поэтому вы не примете возврат своих же затрат за чистую прибыль.
@@ -33933,7 +34349,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   </tbody>
 </table>
 
-После нажатия кнопки **«Провести»** программа зачисляет все материалы на склад по отдельным позициям (каждый цвет кожи и вид фурнитуры учитываются самостоятельно), пересчитывает среднюю цену и автоматически создаёт расход в журнале **«Движение денег»**.
+После нажатия кнопки **«Провести»** программа зачисляет все материалы на склад по отдельным позициям (каждый цвет кожи и вид фурнитуры учитываются самостоятельно), пересчитывает среднюю цену и автоматически создаёт расход во вкладке **«ДДС»**.
 
 <div class="craft-checkpoint-card is-emerald">
   <div class="checkpoint-card-header">
@@ -33944,7 +34360,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   <ul>
     <li><strong>58 050 ₽</strong> — направлены в закупку партии прямого сырья и фурнитуры (числится в стоимости складских запасов);</li>
     <li><strong>36 650 ₽</strong> — вложены во вкладке <strong>«Мастерская»</strong>: инструмент (<code>22 000 ₽</code>), оснастка (<code>9 900 ₽</code>) в разделе <strong>«Имущество»</strong> и клей, нити и химия (<code>4 750 ₽</code>) в разделе <strong>«Расходники»</strong>;</li>
-    <li><strong>94 700 ₽ (58 050 + 31 900 + 4 750 ₽)</strong> — итоговые стартовые вложения в мастерскую и первую коллекцию, зафиксированные в кассе ДДС как отрицательное сальдо и отображаемые во вкладке <strong>«Капитал»</strong> в карточке <strong>«Личные инвестиции (Отрицательная касса)»</strong> до полной окупаемости с продаж.</li>
+    <li><strong>94 700 ₽ (58 050 + 31 900 + 4 750 ₽)</strong> — итоговые стартовые вложения в мастерскую и первую коллекцию, зафиксированные во вкладке <strong>«ДДС»</strong> как отрицательное сальдо и отображаемые во вкладке <strong>«Капитал»</strong> в карточке <strong>«Личные инвестиции (Отрицательная касса)»</strong> до полной окупаемости с продаж.</li>
   </ul>
 </div>
 
@@ -33975,7 +34391,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   </li>
 </ul>
 
-Мелкие обрезки кожи, которые уже никуда не пустить, обычно сразу закладывают в норму расхода техкарты — просто немного увеличивают расход на изделие, чтобы эти отходы вошли в себестоимость. А если по факту обрезков оказалось больше, расхождения потом списывают в убыток при инвентаризации, и на складе в учёте остаётся только годная к работе кожа.
+Мелкие обрезки кожи, которые уже никуда не пустить, обычно сразу закладывают в норму расхода техкарты — просто немного увеличивают расход на изделие, чтобы эти отходы вошли в себестоимость. А если по факту обрезков оказалось больше, расхождения списывают со складского остатка при инвентаризации (без денежной проводки в **«ДДС»**), и на складе в учёте остаётся только годная к работе кожа.
 
 <figure class="craft-diagram-figure">
   <div class="diagram-figure-header">
@@ -33987,9 +34403,18 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 ---
 
+Раскрой выполняем вне программы. Переносим полученные нормы в техкарты **«Калькулятора»** на следующем этапе. Когда фактический расход отличается от нормы, сверяем остаток в **«Сырье»** и проводим инвентаризацию.
+
 ## Этап 4: Технологические карты коллекции (Вкладка «Калькулятор»)
 
 Теперь у нас есть стоимость оснастки и точные нормы расхода кожи. Чтобы не утонуть в десяти одинаковых сметах, разберём **подробно одну эталонную модель** (клатч-лонг), а всю коллекцию из 10 моделей сведём в единую компактную матрицу.
+
+<ol class="craft-list-steps">
+  <li>Откройте <strong>«Калькулятор»</strong>, нажмите <strong>«Создать рецепт»</strong> и назовите его «Клатч-лонг».</li>
+  <li>Добавьте 12 дм² лицевой кожи, 14 дм² подкладки и две молнии. Для одной штуки укажите <strong>8,5 ч</strong> работы. Сырьё и фурнитура по ценам примера дают <strong>1 640 ₽</strong>.</li>
+  <li>Раскройте <strong>«Настройка ставки, наценки и накладных расходов»</strong>. Проверьте ставку <strong>400 ₽/ч</strong> и задайте коэффициенты статей так, чтобы на клатч приходилось <strong>15 ₽</strong> износа колодки и <strong>85 ₽</strong> износа инструмента.</li>
+  <li>Проверьте себестоимость одной штуки — <strong>5 140 ₽</strong>. Задайте наценку и укажите <strong>10 900 ₽</strong> в поле <strong>«Цена для сайта»</strong>.</li>
+</ol>
 
 <figure class="craft-diagram-figure">
   <div class="diagram-figure-header">
@@ -34008,7 +34433,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 По такому же принципу в **«Калькуляторе»** создаются техкарты для остальных моделей: в рецепт закладываются только прямые материалы (кожа и фурнитура), без взвешивания граммов клея и подсчёта метров нити — клей, нити и химия (`4 750 ₽`) уже учтены отдельно в разделе **«Мастерская → Расходники»** и учитываются в общих затратах при расчёте итоговой прибыли.
 
-У всех пяти моделей ремней стоимость полосы, тренчика и пряжки одинаковая (`1 405 ₽`), а разница в себестоимости и цене строится за счёт ручной работы — от `2` часов у «Классики» до `7` часов у «Премиум» (и пропорционального износа инструмента `10 ₽/ч`). Наценку (например, `+112%` на клатч) или итоговую розничную цену вы задаёте самостоятельно. В результате получаем единую, прозрачную экономику всей коллекции из 33 изделий:
+У всех пяти моделей ремней стоимость полосы, тренчика и пряжки одинаковая (`1 405 ₽`), а разница в себестоимости и цене строится за счёт ручной работы — от `2` часов у «Классики» до `7` часов у «Премиум» (и пропорционального износа инструмента `10 ₽/ч`). Коэффициент наценки (например, до `+112%` на клатч) задаётся в параметрах техкарты, а точную итоговую розничную цену можно зафиксировать в поле **«Цена для сайта»** на вкладке **«Витрина»** (или по каналам в разделе **«Продажи»**). В результате получаем единую, прозрачную экономику всей коллекции из 33 изделий:
 
 <table class="craft-matrix-table">
   <thead>
@@ -34115,7 +34540,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 ---
 
-## Этап 5: Запуск коллекций во вкладке «Производство»
+## Этап 5: Запуск партий во вкладке «Производство»
 
 Все 10 технологических карт готовы, цены зафиксированы. Переходим от расчётов к учёту самого пошива во вкладке **«Производство»**. Порядок запуска моделей — ремни, кошельки, клатчи или сумки — здесь не принципиален: все **10 партий (33 изделия)** отправляются в работу по единому сценарию прямо из техкарт **«Калькулятора»**:
 
@@ -34123,7 +34548,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   <li>
     <div>
       <strong>Запуск партии из техкарты:</strong><br>
-      Выбираем модель, рассчитанную в <strong>«Калькуляторе»</strong>, и задаём объём тиража (например, <code>5 клатчей</code>, <code>7 кошельков</code> или <code>2 сумки</code>). Программа сама подтягивает нормы расхода кожи, подкладки, фурнитуры и времени работы.
+      Выбираем модель в <strong>«Калькуляторе»</strong>, задаём объём тиража на панели расчёта (например, <code>5 клатчей</code>) и нажимаем <strong>«Запустить в производство»</strong>. Программа подтягивает нормы расхода материалов и времени работы.
     </div>
   </li>
   <li>
@@ -34135,13 +34560,13 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   <li>
     <div>
       <strong>Контроль очереди пошива:</strong><br>
-      Все запущенные заказы отображаются в работе со статусом обеспеченности сырьём: пока партия не завершена, материалы числятся в резерве, а готовые изделия ещё не выведены на баланс продаж.
+      Во вкладке <strong>«Производство»</strong> проверяем обеспеченность партии сырьём. При необходимости меняем порядок кнопками <strong>«Поднять в очереди»</strong> и <strong>«Опустить в очереди»</strong>. Кнопка <strong>«Отменить»</strong> снимает резерв ошибочно запущенной партии.
     </div>
   </li>
 </ol>
 
 ::: tip Гибкая очередь: зачем набирать позиции заранее и можно ли уходить в минус
-Чтобы при каждой небольшой партии не открывать «Калькулятор» и не рассчитывать производство заново, мастер может заранее набрать в очередь **«Производства»** сразу весь список нужных моделей. Дальше всё просто: отшил нужную партию — перевёл её в готовые изделия, а остальные продолжают ждать своей очереди. При этом программа **не блокирует запуск** при нехватке сырья и позволяет материалам уходить в минус — она лишь предупреждает об этом прямо в карточках заказов, показывая, какие партии полностью обеспечены материалами, а по каким не хватает конкретных позиций.
+Чтобы при каждой небольшой партии не открывать **«Калькулятор»** и не рассчитывать производство заново, мастер может заранее набрать в очередь **«Производства»** сразу весь список нужных моделей. Дальше всё просто: отшил нужную партию — перевёл её в готовые изделия, а остальные продолжают ждать своей очереди. При этом программа **не блокирует запуск** при нехватке сырья и позволяет материалам уходить в минус — она лишь предупреждает об этом прямо в карточках заказов, показывая, какие партии полностью обеспечены материалами, а по каким не хватает конкретных позиций.
 :::
 
 <figure class="doc-image craft-window-frame" data-title="ОмниКрафт ЕРП — Вкладка «Производство»">
@@ -34153,7 +34578,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 <figure class="doc-image craft-window-frame" data-title="ОмниКрафт ЕРП — Вкладка «Товары»">
   <img src="/img/ru/cases/production/finished_goods.webp" alt="Вкладка «Товары»: оприходованные партии готовых изделий с остатками, себестоимостью и розничными ценами" />
-  <figcaption>Вкладка «Товары»: вся готовая коллекция на балансе с точной себестоимостью (МАС) и розничными ценами</figcaption>
+  <figcaption>Вкладка «Товары»: вся готовая коллекция на балансе с точной себестоимостью (скользящая средняя, МАК) и розничными ценами</figcaption>
 </figure>
 
 <div class="craft-checkpoint-card is-brand">
@@ -34181,7 +34606,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
       </ul>
     </li>
     <li>
-      <strong>Расходники мастерской:</strong> <strong>4 750 ₽</strong> (клей, нити, химия) уже ушли в расход в ДДС сразу при покупке во вкладке <strong>«Мастерская»</strong>, поэтому в активах на балансе не числятся.
+      <strong>Расходники мастерской:</strong> <strong>4 750 ₽</strong> (клей, нити, химия) уже ушли в расход во вкладке <strong>«ДДС»</strong> сразу при покупке во вкладке <strong>«Мастерская»</strong>, поэтому в активах на балансе не числятся.
     </li>
     <li>
       <strong>Техкарты и готовая продукция:</strong>
@@ -34218,7 +34643,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 <figure class="doc-image craft-window-frame" data-title="Сгенерированный сайт мастерской — Главная страница">
   <img src="/img/ru/cases/production/site_home.webp" alt="Сгенерированный сайт кожевенной мастерской: главный экран с обложкой и подборкой изделий" />
-  <figcaption>Готовый интернет-магазин мастерской, собранный программой за один клик</figcaption>
+  <figcaption>Готовый интернет-магазин мастерской, собранный программой из карточек каталога</figcaption>
 </figure>
 
 <figure class="doc-image craft-window-frame" data-title="Сгенерированный сайт мастерской — Каталог и фильтры">
@@ -34243,18 +34668,18 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   <li>
     <div>
       <strong>Группируем модели и настраиваем дизайн («Управление сайтом»):</strong><br>
-      В разделе <strong>«Связанные товары»</strong> связываем 3 модели сумок и 5 моделей ремней по полю <strong>«Модель товара»</strong> (или по любой другой характеристике — например, цвету или типу кожи), чтобы покупатель переключался между вариантами и цветами одной модели прямо в карточке. В группе <strong>«Основа и дизайн»</strong> задаём название мастерской и контакты, а в <strong>«Продажах и доставке»</strong> подключаем способы доставки и приём заказов через корзину на сайте, через мессенджер или оба способа одновременно.
+      В разделе <strong>«Связанные товары»</strong> связываем 3 модели сумок и 5 моделей ремней способом группировки <strong>«По модели изделия»</strong> (по полю <strong>«Модель товара»</strong> в карточках или по любой другой характеристике — например, цвету или типу кожи), чтобы покупатель переключался между вариантами и цветами одной модели прямо в карточке. В группе <strong>«1. ОСНОВА И ДИЗАЙН»</strong> задаём название мастерской и контакты, а в группе <strong>«3. ПРОДАЖИ И ДОСТАВКА»</strong> подключаем способы доставки и приём заказов через корзину на сайте, через мессенджер или оба способа одновременно.
     </div>
   </li>
   <li>
     <div>
-      <strong>Проверяем сайт в «Живом предпросмотре»:</strong><br>
-      Нажимаем иконку глаза — программа мгновенно собирает автономный сайт на компьютере и открывает его в браузере для проверки фильтров, карточек и корзины до выхода в сеть.
+      <strong>Проверяем сайт через «Живой предпросмотр»:</strong><br>
+      Нажимаем кнопку <strong>«Живой предпросмотр»</strong> (с иконкой глаза) — программа мгновенно собирает автономный сайт на компьютере и открывает его в браузере для проверки фильтров, карточек и корзины до выхода в сеть.
     </div>
   </li>
   <li>
     <div>
-      <strong>Публикуем сайт в один клик:</strong><br>
+      <strong>Публикуем сайт на хостинг:</strong><br>
       Для публикации выбираем Cloudflare или свой хостинг и нажимаем <strong>«Опубликовать сайт»</strong>. Для копии на компьютере выгружаем <code>.zip</code>-архив сайта. <a href="/ru/docs/resources/web-store/site-setup">Настройка публикации витрины</a>. Заявки покупателей приходят прямо в <strong>«Стол заказов»</strong> программы и сразу бронируют нужный остаток на складе.
     </div>
   </li>
@@ -34276,7 +34701,9 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 ## Этап 7: Реализация, чистая прибыль и итоговый баланс (Вкладка «Капитал»)
 
-Все **33 изделия** коллекции проданы через сгенерированную витрину, соцсети и ярмарку. Заявки проведены через модуль **«Продажи»** со списанием партий по методу ФИФО (сначала списываются более ранние закупки). Финансовые результаты отражаются сразу в нескольких разделах программы: в **«Продажах»** — выручка и валовая прибыль, в **«ДДС»** — движение денег по кассе и возврат вложений, а во вкладке **«Капитал»** — итоговый управленческий баланс (чистая стоимость бизнеса и распределение всех активов). Посмотрим на главный итог, ради которого мы вели учёт — <span class="craft-mark-brand">куда именно распределились 354 100 ₽ выручки</span>.
+Когда покупатель оплатил заказ с витрины, откройте его в **«Столе заказов»** и нажмите **«Провести продажу»**. Программа спишет готовые изделия начиная с ранних партий по методу ФИФО и запишет выручку в **«ДДС»**.
+
+Все **33 изделия** коллекции проданы через сгенерированную витрину, соцсети и ярмарку. Заявки проведены через модуль **«Продажи»** со списанием партий по методу ФИФО (сначала списываются более ранние выпуски партий). Финансовые результаты отражаются сразу в нескольких разделах программы: во вкладке **«Продажи»** — выручка и валовая прибыль, во вкладке **«ДДС»** — движение денег по кассе и возврат вложений, а во вкладке **«Капитал»** — итоговый управленческий баланс (чистая стоимость бизнеса и распределение всех активов). Посмотрим на главный итог, ради которого мы вели учёт — <span class="craft-mark craft-mark-brand">куда именно распределились 354 100 ₽ выручки</span>.
 
 <div class="formula-hero-card">
   <div class="formula-card-top">
@@ -34308,10 +34735,19 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
       <li><strong>Оплата труда мастера (264 часа): 105 600 ₽.</strong> Это оплата ручной работы — ваш личный заработок, если вы шьёте сами, или зарплата наёмного рабочего, если у вас в мастерской работают сотрудники. Она заранее заложена в себестоимость изделий, чтобы вы видели чистую прибыль бизнеса отдельно от платы за работу руками.</li>
       <li><strong>Окупаемость вложенных средств: 64 199 ₽.</strong> Из стартовых <strong>94 700 ₽</strong> в эту коллекцию ушли кожа, фурнитура и расходники (<code>61 315 ₽</code>), а также износ инструмента и оснастки (<code>2 884 ₽</code>) — эти затраты полностью окупились с продаж. Остальные <strong>30 501 ₽</strong> не пропали — они продолжают работать в деле в виде активов на балансе: пригодные остатки кожи (<code>1 485 ₽</code>), остаточный ресурс оснастки (<code>9 656 ₽</code>) и инструмента с оборудованием (<code>19 360 ₽</code>).</li>
       <li><strong>Налог самозанятого (4% при продажах физлицам): 14 164 ₽.</strong> Уходит в бюджет.</li>
-      <li><strong>Чистая прибыль с продажи коллекции: +170 137 ₽.</strong> Это чистая прибыль именно с реализации 33 изделий (<code>354 100 − 183 963</code>) — непроданные остатки в неё не входят. При этом, поскольку стартовый закуп (<code>94 700 ₽</code>) был сделан с запасом на будущие партии, часть заработанных средств осталась в деле в виде запасов: <strong>139 636 ₽</strong> — это свободные деньги сверх всех стартовых трат (<code>354 100 − 14 164 − 105 600 − 94 700</code>), а <strong>30 501 ₽</strong> — оставшиеся активы (кожа и ресурс оборудования). Во вкладке <strong>«Капитал»</strong> они вместе дают те же <strong>170 137 ₽</strong> капитала мастерской.</li>
+      <li><strong>Чистая прибыль с продажи коллекции: +170 137 ₽.</strong> После учёта себестоимости 33 изделий, расходников мастерской и налога остаётся <code>354 100 − 183 963</code>. В расчёте партии <strong>139 636 ₽</strong> остаются после закупок, налога и выделения суммы на оплату труда, ещё <strong>30 501 ₽</strong> составляют остатки кожи и расчётный ресурс оборудования.</li>
     </ul>
   </div>
 </div>
+
+### Как завершить цикл в программе
+
+<ol class="craft-list-steps">
+  <li>Проверьте, что <strong>105 600 ₽</strong> за 264 часа учтены в себестоимости на вкладках <strong>«Калькулятор»</strong> и <strong>«Продажи»</strong>. Если шьёте сами и пользуетесь общей картой, эту сумму оставляете на карте. После закупок и уплаты налога сальдо <strong>«ДДС»</strong> в примере составит <strong>245 236 ₽</strong>.</li>
+  <li>Если сдельную оплату получили сторонние мастера, при выплате запишите её в <strong>«ДДС»</strong> как <strong>«Зарплата мастерам (по техкартам)»</strong>. Сальдо уменьшится на выплаченную сумму, а труд войдёт в прибыль один раз через себестоимость.</li>
+  <li>Когда перечислите налог за период, выберите фактическую дату в календаре формы <strong>«Внести прочие операции»</strong>. В карточке <strong>«Уплата налога»</strong> введите <strong>14 164 ₽</strong> и нажмите <strong>«Уплатить»</strong>.</li>
+  <li>Сверьте стоимость оборудования во вкладке <strong>«Капитал»</strong>. Она учитывает календарный износ из <strong>«Мастерской»</strong>. Сдельные <strong>2 884 ₽</strong> износа заложены в накладных расходах техкарт <strong>«Калькулятора»</strong> для расчёта себестоимости и цены партии.</li>
+</ol>
 
 <figure class="craft-diagram-figure">
   <div class="diagram-figure-header">
@@ -34335,7 +34771,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
     <tr>
       <td><strong>Валовая выручка от продаж (33 шт.)</strong></td>
       <td><strong>354 100 ₽</strong></td>
-      <td>Поступает в общий денежный поток (фиксируется в «ДДС»)</td>
+      <td>Поступает в общий денежный поток (фиксируется во вкладке <strong>«ДДС»</strong>)</td>
     </tr>
     <tr>
       <td><strong>Списание прямого сырья и фурнитуры</strong></td>
@@ -34345,7 +34781,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
     <tr>
       <td><strong>Расходники мастерской (клей, нить, финиш)</strong></td>
       <td>−4 750 ₽</td>
-      <td><strong>Окупаемость вложений</strong> <em>(расходники из вкладки «Мастерская»)</em></td>
+      <td><strong>Окупаемость вложений</strong> <em>(расходники из вкладки <strong>«Мастерская»</strong>)</em></td>
     </tr>
     <tr>
       <td><strong>Амортизационный фонд инструмента и оборудования</strong></td>
@@ -34370,7 +34806,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
     <tr>
       <td><strong>ЧИСТАЯ ПРИБЫЛЬ С ПРОДАЖИ</strong></td>
       <td><strong>+170 137 ₽</strong></td>
-      <td><strong>Прибыль от 33 изделий сверх зарплаты и затрат</strong> <em>(в <strong>«Капитале»</strong>: 139 636 ₽ деньгами, а 30 501 ₽ — в остатках сырья и ресурсе оборудования)</em></td>
+      <td><strong>Прибыль от 33 изделий с учётом труда и затрат</strong>. В расчёте партии это 139 636 ₽ после выделения оплаты труда и 30 501 ₽ в остатках сырья и расчётном ресурсе оборудования.</td>
     </tr>
   </tbody>
 </table>
@@ -34394,7 +34830,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
     <li>
       <div>
         <strong>Честная себестоимость каждой модели:</strong><br>
-        Расходники, износ инструмента, оборудования, лекал и колодки учтены в 10 техкартах без догадок «на глаз».
+        Износ инструмента и оснастки заложен в техкарты, а расходники мастерской учтены отдельно при покупке.
         <a class="summary-anchor-link" href="#этап-4-технологические-карты-коллекции-вкладка-«калькулятор»">
           <span>К Этапу 4: Матрица коллекции</span>
           
@@ -34425,7 +34861,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
       <div>
         <strong>Контроль обеспеченности при параллельном пошиве:</strong><br>
         Все модели можно заранее набрать в очередь производства — программа покажет, какие партии обеспечены сырьём, а какие ушли в минус.
-        <a class="summary-anchor-link" href="#этап-5-запуск-коллекции-во-вкладке-«производство»">
+        <a class="summary-anchor-link" href="#этап-5-запуск-партии-во-вкладке-«производство»">
           <span>К Этапу 5: Очередь производства</span>
           
         </a>
@@ -34434,7 +34870,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
     <li>
       <div>
         <strong>Свой интернет-магазин без абонентской платы и комиссий:</strong><br>
-        Все 4 категории и 10 моделей выгружены на собственную Витрину с прямым приёмом заказов в программу.
+        Все 4 категории и 10 моделей выгружены во вкладку <strong>«Витрина»</strong> с прямым приёмом заказов в программу.
         <a class="summary-anchor-link" href="#этап-6-генерация-саита-для-продажи-коллекции-вкладка-«витрина»">
           <span>К Этапу 6: Генерация сайта</span>
           
@@ -34460,9 +34896,25 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 <div class="faq-grid">
   <details class="faq-item">
+    <summary class="faq-summary">Почему кожа или фурнитура не находятся при партионной закупке?</summary>
+    <div class="faq-content"><p>Сначала заведите карточку через <strong>«Добавить материал»</strong> во вкладке <strong>«Сырьё»</strong>. Затем снова откройте <strong>«Партионная закупка сырья»</strong> и выберите материал.</p></div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">Как закрыть дефицит сырья или исправить ошибочный запуск партии?</summary>
+    <div class="faq-content"><p>Оформите приход недостающего материала в <strong>«Сырье»</strong> и проверьте обеспеченность партии. Если партия запущена ошибочно, нажмите <strong>«Отменить»</strong> во вкладке <strong>«Производство»</strong>, чтобы освободить резерв.</p></div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">Как освободить изделия, если покупатель отменил заявку с витрины?</summary>
+    <div class="faq-content"><p>Откройте заявку в <strong>«Столе заказов»</strong> и нажмите <strong>«Отменить заказ»</strong>. Изделия из брони снова станут доступны.</p></div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">Когда проводить оплату труда и налог и почему суммы капитала отличаются?</summary>
+    <div class="faq-content"><p>Собственный труд учтён в техкарте. Выплату стороннему мастеру проведите при выдаче как <strong>«Зарплата мастерам (по техкартам)»</strong>, а налог — после перечисления за период. Внутренний <strong>«Капитал»</strong> показывает сальдо ДДС и активы всего рабочего пространства с календарным износом. <strong>«Мой капитал»</strong> берёт из мастерской только имущество, а деньги — из остатков на счетах. Расчёт коллекции охватывает одну партию изделий и использует сдельный износ.</p></div>
+  </details>
+  <details class="faq-item">
     <summary class="faq-summary">Что делать, если при раскрое шкуры на сумку допущен брак детали?</summary>
     <div class="faq-content">
-      <p>Ходить и списывать каждый испорченный кусочек не нужно — мелкий брак и обрезки обычно закладываются в норму расхода техкарты с небольшим запасом. Фактический остаток кожи выровняется сам при плановой <strong>инвентаризации</strong> во вкладке <strong>«Сырьё»</strong>: если потерь оказалось больше заложенного — недостача спишется в расход, а если норма была с запасом — программа оприходует излишки. <em>(Разовое списание вручную имеет смысл делать только при крупном браке, если, например, целиком испорчен большой кусок или целая шкура.)</em></p>
+      <p>Ходить и списывать каждый испорченный кусочек не нужно — мелкий брак и обрезки обычно закладываются в норму расхода техкарты с небольшим запасом. Фактический остаток кожи выровняется сам при плановой <strong>инвентаризации</strong> во вкладке <strong>«Сырьё»</strong>: если потерь оказалось больше заложенного — недостача спишется со складского остатка (без денежной проводки во вкладке <strong>«ДДС»</strong>), а если норма была с запасом — программа оприходует излишки. <em>(Разовое списание вручную имеет смысл делать только при крупном браке, если, например, целиком испорчен большой кусок или целая шкура.)</em></p>
     </div>
   </details>
   <details class="faq-item">
@@ -35930,7 +36382,7 @@ URL: https://omnicraft-erp.com/ru/docs/resources/analytics
 * **Практическое применение:** Если вы добавили фирменную упаковку, ввели подарочные комплекты или подняли расценки на услуги, рост среднего чека наглядно подтверждает правильность выбранного шага.
 
 ### 2. Точка безубыточности (Порог стабильности)
-Фундаментальный порог финансовой выживаемости мастерской или сервисного центра. Программа анализирует постоянные и переменные расходы за последние полгода (включая аренду, рекламу, связь, расходники и линейную амортизацию оборудования) и делит их на среднюю прибыль с одной сделки.
+Ориентир по количеству продаж. Программа делит среднюю месячную сумму денежных расходов по ДДС за последние полгода на среднюю валовую прибыль с одной сделки.
 
 * **Смысл показателя:** Число показывает **минимальное количество изделий или заказ-нарядов в месяц**, необходимое для работы строго «в ноль» без образования кассовых разрывов.
 * **Экономический ориентир:** Всё, что изготовлено или выполнено сверх этого порогового значения, формирует чистую прибыль владельца.
@@ -35954,7 +36406,7 @@ URL: https://omnicraft-erp.com/ru/docs/resources/analytics
     </div>
   </div>
   <div class="formula-card-bottom">
-    <p>Показывает реальную чистую отдачу за каждый час работы за рабочим столом, станком или приёмом заказов с учётом списания сырья, накладных расходов и амортизации.</p>
+    <p>Показывает валовую прибыль с продаж в расчёте на час работы, указанный в техкартах.</p>
   </div>
 </div>
 
@@ -35968,8 +36420,10 @@ URL: https://omnicraft-erp.com/ru/docs/resources/analytics
 Линейный график раскрывает финансовую динамику мастерской за последние 6 месяцев. Он объединяет три взаимосвязанные линии:
 
 * 🟢 **Выручка:** Фактический объем денежных средств, поступивший от клиентов и розничных покупателей.
-* 🟠 **Совокупные затраты:** Полная себестоимость израсходованных материалов по методу скользящей средней стоимости (МАК) плюс операционные расходы из ДДС и начисленный линейный износ оборудования из вкладки «Мастерская».
+* 🟠 **Совокупные затраты:** Себестоимость проданных изделий или услуг плюс операционные расходы из ДДС, например аренда, оклады и расходники мастерской. Закупки сырья и оборудования, а также выплаты за труд, заложенный в техкартах, учитываются при расчёте сальдо ДДС.
 * 🔵 **Чистая прибыль:** Реальный финансовый остаток каждого месяца (разница между выручкой и полными затратами).
+
+Календарный износ из «Мастерской» уменьшает стоимость оборудования в капитале. Если вы включили износ в накладные расходы техкарты, он повлияет на прибыль через себестоимость продажи.
 
 ::: tip Опасный эффект «финансовых ножниц»
 Внимательно следите за расхождением между зеленой линией выручки и оранжевой линией затрат. Если выручка стабильно растет, а кривая прибыли прижимается вниз или падает — вы столкнулись со снижением маржинальности. 
@@ -36249,6 +36703,8 @@ URL: https://omnicraft-erp.com/ru/docs/resources/capital
 
 ---
 
+Внутренняя вкладка **«Капитал»** показывает имущество рабочего пространства и денежный результат по ДДС. Положительное сальдо входит в баланс, а отрицательное показывает личные вложения, которые предстоит вернуть. В пространстве [«Мой капитал»](../spaces/moy-kapital/dashboard) стоимость сырья, готовой продукции и оборудования складывается с фактическими остатками на счетах владельца. Отдельный расчётный счёт или кассу можно добавить в **«Мой капитал → Счета»**.
+
 ## Математическая модель: Формула чистых активов
 
 В основе работы модуля лежит фундаментальное уравнение управленческого учета:
@@ -36320,7 +36776,7 @@ URL: https://omnicraft-erp.com/ru/docs/resources/capital
 Под главным числом капитала расположен блок наглядных индикаторов, показывающий, **в какой именно форме** сейчас работают ваши ресурсы:
 
 ### 1. Свободные деньги (Касса)
-Физический положительный остаток на банковских счетах и в наличных кассах. Это наиболее подвижная часть активов, готовая к немедленной закупке материалов, выплате налогов или изъятию в качестве личного дохода владельца.
+Положительное сальдо ДДС рабочего пространства. Оно показывает, сколько поступлений осталось после учтённых расходов.
 
 ### 2. Материалы и сырье на складе
 Стоимость всех складских запасов, вычисленная по профессиональному методу **скользящей средней стоимости (МАК)**. Программа учитывает реальные закупочные цены партий и справедливую долю расходов на доставку, показывая честную материальную оценку полок.
@@ -36496,9 +36952,9 @@ URL: https://omnicraft-erp.com/ru/docs/resources/dds
   <figcaption>Главное окно вкладки «ДДС» (Движение денег)</figcaption>
 </figure>
 
-Вкладка **«ДДС»** (Движение денежных средств) служит единым расчетно-кассовым центром вашего дела. Вне зависимости от направления — создаёте ли вы вещи в цехе, ремонтируете технику в сервисном центре, продаёте товары на маркетплейсах или работаете как частный мастер — этот инструмент контролирует физическое наличие денег в кассе и на расчетных счетах.
+Вкладка **«ДДС»** (движение денежных средств) показывает денежный результат дела. Сальдо отвечает на вопрос, сколько денег ушло на работу и сколько вернулось от продаж и других поступлений.
 
-В отличие от отчета «Капитал», где отражается общая совокупная стоимость всего бизнеса (включая станки, инструмент, складские остатки сырья и готовую продукцию), модуль ДДС работает по строгому кассовому методу. Он фиксирует каждую копейку исключительно в момент ее фактического поступления или списания, надежно защищая от кассовых разрывов.
+При смешанных финансах закупки и выручка проходят через общую карту или наличные. Записывайте движение по делу в ДДС, а реальные остатки по картам, расчётным счетам и наличным — в разделе [«Мой капитал → Счета»](../spaces/moy-kapital/accounts).
 
 ---
 
@@ -36608,8 +37064,8 @@ URL: https://omnicraft-erp.com/ru/docs/resources/dds
 | **Склад (Партионная закупка)** | Расход | Программа автоматически создает два ордера: стоимость сырья и стоимость доставки |
 | **Продажи (Кассовый чек)** | Приход | Выручка мгновенно поступает в кассу при пробитии продажи |
 | **Заказ-наряды (Сфера услуг)** | Приход | Оплата аванса и закрытие наряда увеличивают кассовый остаток |
-| **Мастерская (Покупка активов)** | Расход | Если оборудование оплачено из кассы, формируется расходный ордер |
-| **Онлайн-витрина** | Приход | Подтверждение интернет-заказа клиентом добавляет сумму в журнал |
+| **Мастерская** | Расход | Оплаченная покупка оборудования записывается как **«Оборудование и инструменты»**, а покупка и пополнение расходников — как **«Расходники мастерской»** |
+| **Онлайн-витрина** | Приход | Сумма появляется в журнале после проведения продажи из «Стола заказов» |
 
 ### Внесение прочих (ручных) операций
 
@@ -36619,7 +37075,7 @@ URL: https://omnicraft-erp.com/ru/docs/resources/dds
    * **Расход (Траты):** эксплуатационные издержки дела (аренда, сервисы, реклама).
    * **Внереализационный доход:** любые дополнительные поступления (проведение обучающего мастер-класса, платная консультация, сдача в аренду инструмента, реализация производственных отходов или обрезков).
 2. **Выбор статьи учета:**
-   * *Для расходов:* **Реклама**, **Хостинг и Сервисы**, **Аренда помещения**, **Транспорт**, **Обслуживание оборудования** или универсальная категория **Прочее**.
+   * *Для расходов:* **Реклама**, **Хостинг и Сервисы**, **Аренда помещения**, **Зарплата мастерам (по техкартам)**, **Зарплата персонала (оклад)** и **Прочее**.
    * *Для доходов:* **Мастер-класс**, **Индивидуальные услуги**, **Прочее**.
 3. **Умный ввод суммы:** при щелчке в поле ввода лишние нули автоматически стираются, ускоряя заполнение бланка.
 4. **Выбор даты:** вы можете провести операцию любым прошедшим числом через встроенный календарь.
@@ -36628,15 +37084,21 @@ URL: https://omnicraft-erp.com/ru/docs/resources/dds
 
 Если вы поручаете внешнему агенту внести доход или расход, операция попадёт в тот же журнал ДДС. Для проведения включите доверенный режим в [общих настройках](../global-settings).
 
+### Как учесть оплату труда
+
+* **Зарплата мастерам (по техкартам)** применяется при фактической выплате за труд, уже заложенный в себестоимость изделия. Выплата уменьшает сальдо ДДС, а труд учитывается в прибыли через себестоимость.
+* **Зарплата персонала (оклад)** применяется для выплат, которые не заложены в техкарты. Такая операция уменьшает и сальдо ДДС, и прибыль.
+* Если вы работаете сами и пользуетесь общей картой, учитывайте свой труд в техкарте для расчёта цены. Отдельная выплата себе в ДДС не нужна.
+
 ## Специальный блок: Уплата налога
 
 Для предотвращения путаницы между производственными затратами и фискальными обязательствами в нижней части панели вынесена быстрая форма **«Уплата налога»**:
 
-1. Укажите сумму налога, рассчитанную по вашей системе налогообложения.
-2. Выберите дату фактического списания средств.
-3. Программа создаст ордер с защищенной системной статьей **«Налоги»**.
+1. После перечисления налога за период укажите фактически уплаченную сумму.
+2. Укажите дату платежа в календаре формы **«Внести прочие операции»**.
+3. Нажмите **«Уплатить»**. Программа запишет расход в категории **«Налоги»**.
 
-Такие платежи изолируются в аналитических отчетах, позволяя видеть чистую операционную прибыль до налогообложения и после уплаты сборов.
+Уплаченная сумма войдёт в расходы месяца, в котором вы её перечислили.
 
 ---
 
@@ -36655,7 +37117,7 @@ URL: https://omnicraft-erp.com/ru/docs/resources/dds
 ::: warning Выручка в кассе — это не ваша чистая зарплата
 Пока из полученной суммы не оплачены материалы на следующий заказ, аренда и налоги, эти деньги принадлежат делу. 
 
-Изымайте средства на личное потребление только через отдельный расходный ордер с комментарием *«Вывод прибыли»* или *«Личный доход владельца»*, сохраняя неснижаемый кассовый буфер на счетах.
+При расчёте свободной суммы на общей карте учитывайте предстоящие платежи по делу и фактический остаток на счёте.
 :::
 
 ---
@@ -36678,7 +37140,7 @@ URL: https://omnicraft-erp.com/ru/docs/resources/dds
   <details class="faq-item">
     <summary class="faq-summary">Почему сумма денег в кассе отличается от чистой прибыли в отчете?</summary>
     <div class="faq-content">
-      <p>Касса ДДС фиксирует реальное движение живых денег по факту их поступления (кассовый метод). Прибыль в отчетах рассчитывается по методу начисления в момент отгрузки готовой продукции с учетом списания себестоимости и амортизации.</p>
+      <p>ДДС отражает поступления и выплаты, в том числе закупки на будущее. В прибыль входят себестоимость проданных изделий и операционные расходы. Календарный износ учитывается в стоимости оборудования.</p>
     </div>
   </details>
 </div>
@@ -38549,7 +39011,7 @@ URL: https://omnicraft-erp.com/ru/docs/spaces/moy-kapital/analytics
     </div>
   </div>
   <div class="formula-card-bottom">
-    <p>Абсолютный капитал = Счета + Инвестиции + Личное имущество + Чистые активы мастерских. В стоимость мастерских входят остатки касс цехов, склад материалов по скользящей средней (МАК), склад готовой продукции по методу первых партий (ФИФО) и остаточная стоимость оборудования за вычетом амортизации.</p>
+    <p>Абсолютный капитал = Счета + Инвестиции + Личное имущество + Имущество мастерских. Из мастерских учитываются сырьё по скользящей средней стоимости (МАК), готовая продукция по себестоимости партий и оборудование по остаточной стоимости. Деньги берутся из фактических остатков на счетах.</p>
   </div>
 </div>
 
@@ -38742,11 +39204,13 @@ URL: https://omnicraft-erp.com/ru/docs/spaces/moy-kapital/dashboard
 
 ### 4. Имущество рабочих пространств (Производственный капитал)
 
-Суммирует реальную балансовую стоимость всех зарегистрированных цехов и студий:
-* **Касса рабочего пространства:** фактический остаток денег по журналу ДДС цеха;
-* **Склад материалов и сырья:** совокупная стоимость остатков кожи, дерева, металла и расходников, рассчитанная по **скользящей средней стоимости (МАК)**;
-* **Склад готовой продукции и верстак:** себестоимость выпущенных изделий по **методу первых партий (ФИФО)** плюс прямые затраты в незавершенных партиях;
+Суммирует стоимость имущества рабочих пространств:
+
+* **Склад материалов и сырья:** стоимость остатков сырья по **скользящей средней стоимости (МАК)**;
+* **Склад готовой продукции:** стоимость остатков выпущенных изделий по себестоимости партий;
 * **Оборудование и станки:** остаточная балансовая стоимость машин и инструмента цеха с учетом начисленной линейной амортизации и установленных долей использования.
+
+При смешанных финансах ДДС показывает, сколько денег ушло на дело и сколько вернулось от продаж. В **«Моём капитале»** деньги берутся из фактических остатков в разделе **«Счета»**. Туда же можно добавить отдельный расчётный счёт или кассу бизнеса.
 
 ---
 
@@ -38773,7 +39237,7 @@ URL: https://omnicraft-erp.com/ru/docs/spaces/moy-kapital/dashboard
     </div>
   </div>
   <div class="formula-card-bottom">
-    <p>Активы рабочих пространств рассчитываются динамически: программа в реальном времени обращается к базам данных всех активных цехов, суммирует остатки касс, складские запасы материалов, себестоимость готовой продукции и амортизированную стоимость оборудования с учетом коэффициентов долей.</p>
+    <p>Вклад рабочих пространств состоит из стоимости запасов сырья, остатков готовой продукции и оборудования с учётом износа и долей.</p>
   </div>
 </div>
 
@@ -38806,7 +39270,7 @@ URL: https://omnicraft-erp.com/ru/docs/spaces/moy-kapital/dashboard
   </tbody>
 </table>
 
-1. **«Заработано в бизнесах»:** совокупная операционная чистая прибыль всех мастерских за все время работы (валовая выручка за вычетом себестоимости списанных материалов, аренды, коммунальных услуг, расходников и амортизации оборудования);
+1. **«Заработано в бизнесах»:** совокупная прибыль действующих мастерских за всё время. Это выручка и прочие доходы за вычетом себестоимости продаж и операционных расходов, в том числе аренды, окладов и расходников;
 2. **«Внешние доходы / Накоплено»:** суммарный объем зафиксированных личных доходов из вкладки «Личные операции» (сторонние контрактные гонорары, преподавательская деятельность, продажа личных вещей);
 3. **«Прибыль от инвестиций»:** общий финансовый результат инвестиционного портфеля. Включает как нереализованную бумажную переоценку открытых позиций, так и чистую зафиксированную прибыль по закрытым сделкам. Отображается со знаком `+` изумрудного цвета при росте портфеля или `-` кирпично-красного цвета при просадке;
 4. **«Свободные траты на жизнь»:** объем личных потребительских расходов семьи мастера, вычисленный математическим путем без ручного сбора кассовых чеков.
@@ -38901,8 +39365,8 @@ URL: https://omnicraft-erp.com/ru/docs/spaces/moy-kapital/dashboard
 | **«Счета (Деньги)»** | `personal_accounts` | Сумма балансов активных счетов с пересчетом по курсу валюты | Свободная наличность и банковские остатки |
 | **«Инвестиции»** | `personal_assets` (`asset_kind = 'investment'`) | Текущая рыночная стоимость открытых инвестиционных инструментов | Резервы в ценных бумагах, крипте и займах |
 | **«Личные активы»** | `personal_assets` (`asset_kind = 'property'`) | Оценочная стоимость объектов × персональная доля владения мастера | Недвижимость, земля и автомобили семьи |
-| **«Имущество пространств»** | `transactions`, `materials`, `products`, `assets` пространств | Остаток кассы + склад сырья МАК + склад готовой продукции ФИФО + станки за вычетом износа | Материально-производственная база бизнеса |
-| **«Заработано в бизнесах»** | `sales_log`, `transactions`, `assets` пространств | Выручка − себестоимость − накладные расходы − амортизация оборудования | Операционная чистая прибыль цехов |
+| **«Имущество пространств»** | `materials`, `finished_goods_batches`, `workshop_assets` | Сырьё + готовая продукция + остаточная стоимость оборудования | Имущество бизнеса |
+| **«Заработано в бизнесах»** | `sales_log`, `transactions` пространств | Выручка + прочие доходы − себестоимость − операционные расходы | Операционная прибыль |
 | **«Внешние доходы»** | `personal_transactions` (`type = 'income'`) | Сумма всех зафиксированных внешних личных доходов | Заработки мастера за пределами мастерской |
 | **«Прибыль от инвестиций»** | `personal_assets` | Нереализованный прирост открытых позиций + закрытый финансовый результат | Совокупная доходность инвестиций |
 | **«Свободные траты»** | Балансовая формула | Доходный пул − (Крупные траты + Дельта чистой стоимости) | Бытовой потребительский бюджет семьи |
@@ -39285,11 +39749,8 @@ URL: https://omnicraft-erp.com/ru/docs/spaces/moy-kapital/operations
 * **«Путешествия и отдых»:** затраты на семейные отпуска, загородные поездки, санатории и восстановление сил после интенсивных рабочих сезонов;
 * **«Прочие крупные расходы»:** государственные пошлины, страховые премии, представительские расходы или целевая благотворительность.
 
-::: tip Совет мастера: как фиксировать дивиденды собственного бизнеса
-Когда мастерская генерирует чистую прибыль, вывод средств из производственной кассы на личную банковскую карту оформляется в два действия:
-1. Во вкладке **«ДДС»** производственного пространства регистрируется расход по статье *«Вывод прибыли / Дивиденды»*;
-2. Во вкладке **«Личные операции»** вносится доход в категории *«Пассивный доход»* или *«Прочие личные доходы»* с комментарием *«Дивиденды мастерской»*.
-Это обеспечивает безупречную прозрачность: цех зафиксировал отток денег, а личный капитал отразил реальное увеличение благосостояния владельца.
+::: tip Как отразить перевод между своими счетами
+Если вы перевели деньги с расчётного счёта мастерской на личную карту, обновите фактические остатки обоих счетов в **«Мой капитал → Счета»**. Перевод меняет распределение денег между счетами владельца. Выручка мастерской уже отражена при продаже.
 :::
 
 ---
@@ -39309,13 +39770,13 @@ URL: https://omnicraft-erp.com/ru/docs/spaces/moy-kapital/operations
 
 **Результат:** Программа учитывает 850 000 ₽ как внешний капитал. В сводке общего благосостояния этот скачок баланса на карте не будет ошибочно воспринят как сверхприбыль мастерской от продажи изделий.
 
-### Сценарий 2: Личные инвестиции в оборудование мастерской (Заем бизнесу)
+### Сценарий 2: Покупка оборудования с личной карты
 
-Для покупки лазерного раскройного станка мастер решает временно перевести 400 000 ₽ из личных семейных накоплений в кассу рабочего цеха.
+Мастер покупает лазерный раскройный станок за 400 000 ₽ с общей карты.
 
-1. В личном журнале фиксируется крупный расход: категория **«Прочие крупные расходы»**, комментарий: *«Вливание в оборот мастерской на покупку лазера»*;
-2. Во вкладке «ДДС» рабочего пространства вносится приход по статье *«Личные инвестиции владельца»*;
-3. В результате касса мастерской пополняется для сделки, а в сводке капитала исключается риск двойного счета одних и тех же денег.
+1. В **«Мастерской»** зарегистрируйте оплаченную покупку. Она появится в ДДС рабочего пространства.
+2. В **«Мой капитал → Счета»** внесите фактический остаток на карте после оплаты.
+3. Проверьте, что станок появился в имуществе пространства. В сводке стоимость станка учтена в имуществе, а оставшаяся сумма — на карте.
 
 ---
 
@@ -39393,7 +39854,7 @@ URL: https://omnicraft-erp.com/ru/docs/spaces/moy-kapital/overview
 
 | Критерий | Хаос единого кошелька | Модель ОмниКрафт ЕРП |
 | :--- | :--- | :--- |
-| **Финансовая граница** | Касса мастерской и личные деньги перемешаны на одной карте | Два изолированных контура: операционный цех и личный капитал |
+| **Финансовая граница** | На общей карте трудно отделить результат дела от остатка денег | ДДС показывает результат дела, «Мой капитал» — остатки на счетах и стоимость имущества |
 | **Учет личных расходов** | Ежедневный ручной ввод чеков за кофе, продукты и бытовые траты | Автоматический расчет расходов через балансовую дельту капитала |
 | **Оценка благосостояния** | Разрозненные остатки в нескольких мобильных банках и кошельках | Единая сводка чистых активов мастера с учетом долей в мастерских |
 | **Конфиденциальность** | Данные о личных счетах и вкладах рискуют попасть в отчеты цеха | Физически обособленная база данных `personal_finance.db` |
@@ -39406,6 +39867,8 @@ URL: https://omnicraft-erp.com/ru/docs/spaces/moy-kapital/overview
 
 1. **Операционный контур цеха (Рабочие пространства):** учет складских остатков по методу скользящей средней стоимости (МАК), расчет норм расхода сырья в калькуляторе, движение партий на верстаке, кассовые ордера движения денег (ДДС) и реализация готовых изделий по методу первых партий (ФИФО).
 2. **Консолидированный контур капитала (Пространство «Мой капитал»):** совокупная стоимость всех активов владельца. Сюда входят наличные средства, банковские счета, накопительные депозиты, инвестиционный портфель, ценности вне производственного цеха, недвижимость, транспорт и фактические доли владения в каждом из подключенных направлений бизнеса.
+
+Из рабочих пространств в «Мой капитал» попадают сырьё, готовая продукция и остаточная стоимость оборудования. Если у мастерской есть собственный счёт или касса, добавьте его в **«Счета»**.
 
 ::: info Физическая изоляция баз данных
 Личные финансы хранятся в изолированном файле базы данных `personal_finance.db`. Сведения о личных счетах, инвестициях, долях и семейных резервах физически отделены от операционных баз мастерских (`omnicraft_erp.db`, `workspaces/*.db`) и никогда не попадут в производственные отчеты или акты сверки.
@@ -39884,6 +40347,8 @@ URL: https://omnicraft-erp.com/ru/docs/spaces/moy-kapital/property
 ### Балансировка долей по методу Гамильтона
 
 В окне настройки долей владения реализован математический алгоритм пропорционального пересчета (метод наибольших остатков Гамильтона). При изменении процента для одного направления программа автоматически корректирует остальные показатели, гарантируя строгое соблюдение баланса 100.00% (10 000 базисных пунктов) без ошибок округления.
+
+Поля показывают доли с точностью до сотой процента. Помощник может прочитать текущие доли личного имущества и общих ресурсов. Чтобы поручить ему изменение, включите **«Доверенный режим»** и укажите все три доли, которые вместе составляют 100%. При первом распределении программа создаёт общую карточку имущества и сохраняет связь с ней вместе с долями.
 
 **Пример из практики цеха:**
 
@@ -40533,6 +40998,24 @@ URL: https://omnicraft-erp.com/ru/docs/spaces/partner
 ---
 
 ## Вопросы и ответы мастера
+
+<a id="standalone-transfer"></a>
+
+### Как перейти из отдельного кабинета в полную программу?
+
+В отдельном кабинете нажмите **«Расширить до полной программы»**. Если совместимая версия «ОмниКрафт ЕРП» уже установлена, она откроется сразу. В остальных случаях кабинет предложит загрузить проверенный установщик. Записи и настройки перенесутся, а сохранённый доступ можно будет использовать в ЕРП, если там ещё нет активации.
+
+Даже после удаления отдельной программы её данные могут остаться в файле `%APPDATA%\OmniCraftAmbassador\ambassador_local.db`. Если при запуске ЕРП появляются варианты переноса, сравните путь, дату изменения файла, дату последних записей в ЕРП и число активных записей в обеих программах.
+
+- **«Добавить в ЕРП (оставить текущие при совпадении)»** добавляет недостающие записи и сохраняет совпадающие данные и настройки ЕРП.
+- **«Добавить в ЕРП и заменить совпадения»** добавляет недостающие записи и обновляет совпадающие данными из отдельной программы. Совпадения определяются по обозначению канала, названию тега или встроенного источника, адресу сохранённой страницы и истории переноса. При различии настроек этот вариант берёт настройки из отдельной программы.
+- **«Отложить»** закрывает окно до следующего запуска. **«Не переносить»** скрывает автоматическое напоминание для этой копии. Чтобы снова запросить перенос, откройте отдельный кабинет и нажмите **«Расширить до полной программы»**.
+
+::: warning Если ЕРП просит обновиться
+Установите свежую версию ЕРП и снова откройте программу. Это позволит прочитать данные, которые сохранила более новая версия отдельного кабинета.
+:::
+
+Исходный файл сохраняется. После переноса отдельный кабинет предложит открыть раздел в полной программе. При необходимости можно вернуться к автономной копии, сохранённой на момент переноса.
 
 ### Обязательно ли подключать ключ нейросети для работы с модулем?
 Нет, совершенно необязательно. Модуль спроектирован так, что весь базовый функционал — ручное создание ссылок, ведение базы площадок, учет рекламных расходов, печать QR-кодов на чеках, воронка конверсий и аналитика — доступен в полном объеме без настройки нейросетей. Искусственный интеллект является лишь удобным ускорителем рутины.
@@ -43273,7 +43756,7 @@ URL: https://omnicraft-erp.com/ru/
 <a href="/ru/docs/about">О разработчике</a>
 <a href="/ru/docs/contacts">Контакты и реквизиты</a>
 <a href="/ru/docs/terms#payment-delivery-returns">Оплата, доставка и возврат</a>
-<a href="https://github.com/NikMurashkin/OmniCraft-ERP-Releases" target="_blank" rel="noopener">Репозиторий проекта</a>
+<a href="https://github.com/NikMurashkin/OmniCraft-ERP-Releases" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px;">Репозиторий проекта </a>
 </nav>
 <nav class="footer-links footer-links-resources" aria-label="Ресурсы и материалы">
 <a href="/ru/articles/">Статьи и руководства</a>
