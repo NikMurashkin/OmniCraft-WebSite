@@ -12,15 +12,15 @@
 
 ## Standalone Ecosystem Apps
 - [OmniCraft ERP Ecosystem Apps](https://omnicraft-erp.com/apps/): Portable standalone desktop utilities of the OmniCraft ERP ecosystem for workshop promotion, referral tracking, and quick workflows without installing the full ERP suite.
-- [Standalone FAQ — Partner Hub](https://omnicraft-erp.com/apps/partner/guide/faq): Frequently asked questions about portable PartnerHub.exe — free ecosystem license token, sharing keys with full OmniCraft ERP, and redeeming internal bonus points.
+- [Standalone FAQ — Partner Hub](https://omnicraft-erp.com/apps/partner/guide/faq): Frequently asked questions about portable PartnerHub.exe — free ecosystem license key, sharing keys with full OmniCraft ERP, and redeeming internal bonus points.
 - [Setup & First Launch — Partner Hub](https://omnicraft-erp.com/apps/partner/guide/install): Step-by-step instructions for running standalone PartnerHub.exe, issuing a free ecosystem license key, or linking an existing OmniCraft ERP token.
 - [App Updates — Partner Hub](https://omnicraft-erp.com/apps/partner/guide/update): How automatic update verification works in standalone PartnerHub.exe, including cryptographic manifest checks and safe manual updates without losing data.
-- [Partner Hub — Standalone Promotion & Partner App](https://omnicraft-erp.com/apps/partner/): Download the free portable Partner Hub app from OmniCraft ERP to build tracking links, manage outreach channels and campaigns, and earn bonus points for licenses and add-ons.
+- [Partner Hub — Standalone Promotion & Partner App](https://omnicraft-erp.com/apps/partner/): Download the free portable Partner Hub app from OmniCraft ERP to build tracking links, manage outreach channels and campaigns, and earn bonus points for Standard and PRO licenses.
 - [Отдельные программы экосистемы ОмниКрафт ЕРП](https://omnicraft-erp.com/ru/apps/): Портативные программы и вспомогательные утилиты экосистемы ОмниКрафт ЕРП для продвижения мастерской, партнёрского кабинета и работы без установки основного комплекса.
-- [Частые вопросы по отдельной программе «Партнёрский кабинет»](https://omnicraft-erp.com/ru/apps/partner/guide/faq): Ответы на частые вопросы об отдельной программе PartnerHub.exe — бесплатный лицензионный токен, единая учётная запись с ОмниКрафт ЕРП, начисление и обмен бонусных баллов.
-- [Установка и первый запуск «Партнёрский кабинет»](https://omnicraft-erp.com/ru/apps/partner/guide/install): Пошаговая инструкция по запуску отдельной программы PartnerHub.exe, выпуску бесплатного ключа экосистемы или привязке действующей лицензии ОмниКрафт ЕРП.
+- [Частые вопросы по отдельной программе «Партнёрский кабинет»](https://omnicraft-erp.com/ru/apps/partner/guide/faq): Ответы на частые вопросы об отдельной программе PartnerHub.exe — бесплатный ключ экосистемы, единая учётная запись с ОмниКрафт ЕРП, начисление и обмен бонусных баллов.
+- [Установка и первый запуск «Партнёрский кабинет»](https://omnicraft-erp.com/ru/apps/partner/guide/install): Пошаговая инструкция по запуску отдельной программы PartnerHub.exe, выпуску бесплатного ключа экосистемы или привязке действующего ключа ОмниКрафт ЕРП.
 - [Обновление программы «Партнёрский кабинет»](https://omnicraft-erp.com/ru/apps/partner/guide/update): Как работает автоматическая проверка обновлений отдельной программы PartnerHub.exe, криптографическая проверка подписи и ручное обновление с сохранением базы данных.
-- [Партнёрский кабинет — отдельная программа продвижения и партнёрского кабинета](https://omnicraft-erp.com/ru/apps/partner/): Скачайте бесплатную портативную программу «Партнёрский кабинет» от ОмниКрафт ЕРП для создания партнёрских ссылок, учёта площадок и кампаний, и накопления бонусов на лицензии и модули.
+- [Партнёрский кабинет — отдельная программа продвижения и партнёрского кабинета](https://omnicraft-erp.com/ru/apps/partner/): Скачайте бесплатную портативную программу «Партнёрский кабинет» от ОмниКрафт ЕРП для создания партнёрских ссылок, учёта площадок и кампаний и накопления баллов на тарифы «Стандарт» и «ПРО».
 
 ## Documentation
 - [.landings/.last_backup/en.md](https://omnicraft-erp.com/.landings/.last_backup/en)
@@ -78,7 +78,7 @@
 - [Правила партнёрской программы лояльности](https://omnicraft-erp.com/ru/docs/loyalty-terms): Публичные условия бонусной программы лояльности экосистемы ОмниКрафт ЕРП: начисление и списание баллов, ограничения и маркировка рекламы.
 - [Аналитика и отчетность](https://omnicraft-erp.com/ru/docs/resources/analytics): Сквозная финансовая аналитика, динамика выручки и расходов, расчет точки безубыточности и окупаемость времени мастера в ОмниКрафт ЕРП.
 - [Оборудование и активы](https://omnicraft-erp.com/ru/docs/resources/assets): Универсальный учет оборудования, станков, приборов, инструментов и расчет их амортизации в ОмниКрафт ЕРП.
-- [Капитал (Управленческий баланс)](https://omnicraft-erp.com/ru/docs/resources/capital): Управленческий баланс бизнеса в реальном времени, чистые активы, структура распределения ресурсов и контроль капитала в ОмниКрафт ЕРП.
+- [Капитал (Управленческий баланс)](https://omnicraft-erp.com/ru/docs/resources/capital): Управленческий баланс бизнеса в реальном времени, оценка сырья, готовой продукции и оборудования в ОмниКрафт ЕРП.
 - [Движение денег (ДДС)](https://omnicraft-erp.com/ru/docs/resources/dds): Учет кассы, наличные и безналичные потоки, смешанные финансы, личные инвестиции и проведение расходов в ОмниКрафт ЕРП.
 - [Настройки пространства](https://omnicraft-erp.com/ru/docs/resources/space-settings): Управление ставкой мастера, наценкой, распределением накладных расходов, паспортом мастерской и архивацией рабочих пространств в ОмниКрафт ЕРП.
 - [Материалы и склад](https://omnicraft-erp.com/ru/docs/resources/warehouse): Универсальный складской учет, партионные закупки, метод МАК, логистика и печать этикеток со штрихкодами в ОмниКрафт ЕРП.
