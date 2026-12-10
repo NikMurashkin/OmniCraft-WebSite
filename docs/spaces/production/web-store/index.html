@@ -5,7 +5,14 @@
   <title>Redirecting...</title>
   <link rel="canonical" href="https://omnicraft-erp.com/docs/resources/web-store">
   <meta http-equiv="refresh" content="0; url=/docs/resources/web-store">
-  <script>window.location.replace('/docs/resources/web-store')</script>
+  <script>
+    const target = new URL("/docs/resources/web-store", location.href);
+    for (const [key, value] of new URLSearchParams(location.search)) {
+      if (!target.searchParams.has(key)) target.searchParams.set(key, value);
+    }
+    if (!target.hash) target.hash = location.hash;
+    location.replace(target.href);
+  </script>
 </head>
 <body style="font-family: system-ui, sans-serif; padding: 2rem; text-align: center;">
   <p>Страница перемещена / Page moved.</p>
