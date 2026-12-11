@@ -1,6 +1,6 @@
 # OmniCraft ERP — Full Documentation & Ecosystem Knowledge Base
 
-Generated: 2026-12-10
+Generated: 2026-12-11
 Canonical site: https://omnicraft-erp.com/
 
 ---
@@ -14676,7 +14676,7 @@ The entire journey from an empty workbench to a live storefront and profit recon
   <li>
     <div>
       <span class="craft-badge craft-badge-emerald">Stage 3 • Hide Yield &amp; Waste</span> <strong>Allocate Hides and Set Recipe Waste Norms</strong><br>
-      Cut bags and clutches from the dense bend center, route usable offcuts into wallets and belt keepers, and record unavoidable trimmings per material via "Waste, %".
+      Cut bags and clutches from the dense bend center, route usable zones, the burgundy piece, and large offcuts into wallets and belt keepers, and record unavoidable trimmings per material via "Waste, %".
     </div>
   </li>
   <li>
@@ -14694,7 +14694,7 @@ The entire journey from an empty workbench to a live storefront and profit recon
   <li>
     <div>
       <span class="craft-badge craft-badge-emerald">Stage 6 • Web Store</span> <strong>Generate Your Own Storefront Catalog</strong><br>
-      Publish all 33 items across 4 categories, link bag and belt models as selectable variants, and deploy your online store.
+      Publish all 33 items across 4 categories, group bag and belt lines into selectable variants, and deploy your online store.
     </div>
   </li>
   <li>
@@ -14715,9 +14715,49 @@ This case study is designed to demonstrate the **accounting workflow** in <span 
 
 <ol class="craft-list-steps">
   <li><div>Open the <strong>"Production"</strong> workspace.</div></li>
-  <li><div>In <strong>"Settings"</strong>, set the labor rate to <strong>$15/h</strong> and create overhead categories for tool and fixture wear.</div></li>
+  <li><div>In <strong>"Settings"</strong>, set the labor rate to <strong>$15/h</strong> and create fixed-sum overhead categories: one for tool wear (base <strong>$0.50/pc</strong>, multiplied by labor hours in each recipe) and separate ones for dedicated fixtures.</div></li>
   <li><div>In <strong>"Raw Materials"</strong>, click <strong>"Add material"</strong> (the plus button) and create records for the leather, lining, and hardware in the list below. The <strong>"Batch Purchase of Raw Materials"</strong> dialog lets you choose from existing materials.</div></li>
 </ol>
+
+<table class="craft-matrix-table">
+  <caption>Navigation Across the "Production" Workspace and Connection to "My Capital"</caption>
+  <thead>
+    <tr>
+      <th style="width: 28%;">Tab in OmniCraft ERP</th>
+      <th style="width: 72%;">Role Along the Cycle From Purchase to Profit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Workshop</strong></td>
+      <td>Tracks tools, machines, templates, and blocks (<em>"Fixed Assets"</em>), plus glue, thread, and finishes (<em>"Consumables"</em>).</td>
+    </tr>
+    <tr>
+      <td><strong>Raw Materials</strong></td>
+      <td>Leather, strap, and hardware stock: batch intake, balances, moving average cost, and stocktake adjustments.</td>
+    </tr>
+    <tr>
+      <td><strong>Calculator</strong></td>
+      <td>Building recipe cards, calculating material consumption with cutting waste, labor, wear, and retail pricing.</td>
+    </tr>
+    <tr>
+      <td><strong>Production → Finished Goods</strong></td>
+      <td>Sewing queue with automatic material reservation (<em>"Production"</em>) and sellable finished inventory (<em>"Finished Goods"</em>).</td>
+    </tr>
+    <tr>
+      <td><strong>Web Store → Sales</strong></td>
+      <td>Populating and publishing your storefront, receiving requests in <em>"Order Inbox"</em>, and recording completed sales.</td>
+    </tr>
+    <tr>
+      <td><strong>Cash Flow → Capital</strong></td>
+      <td><strong>"Cash Flow"</strong> tracks cash outlays vs. receipts for this workshop; <strong>"Capital"</strong> shows the value of workshop assets.</td>
+    </tr>
+    <tr>
+      <td><strong>My Capital</strong> <em>(left sidebar)</em></td>
+      <td>Owner's big picture: combines workshop assets with real balances across your personal cards and business accounts.</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Initial Parameters: Scope, Tooling, and Materials
 
@@ -14786,7 +14826,7 @@ To keep everything structured rather than mixing it into one flat estimate, we d
   </tbody>
 </table>
 
-The **"Workshop"** tab maintains your asset balance sheet: you set a service life for every tool, machine, and dedicated fixture, and the system recalculates their residual value daily. Workshop statistics display the combined monthly depreciation across all equipment — knowing that monthly total and your planned output, you can easily calibrate the wear allowance in your overheads. In product COGS, this wear is factored in through **Settings** — either within total overheads or as a dedicated line item (as a percentage of materials and labor, or a fixed amount per unit) with an individual multiplier in each recipe card. In this case study, we include wear for both asset groups so every item's cost reflects real workshop load.
+The **"Workshop"** tab maintains your asset balance sheet: you set a service life for every tool, machine, and dedicated fixture, and the system recalculates their residual value daily (**calendar depreciation**). To factor wear into product COGS, you configure overhead categories in **"Settings"** — each category supports either a **percentage** of materials and labor or a **fixed amount per unit** (there is no dedicated hourly rate type in Settings). To apply **$0.50/h**, we create a fixed category `"Tool wear ($0.50/h)"` with base value `$0.50/pc` and set its **Multiplier** in each recipe equal to that model's labor hours (`8.5` for the clutch = `$4.25`, `20` for the shopper = `$10.00`, etc.). Dedicated fixtures (templates and shaping block) get their own fixed categories with a multiplier per model. This **piecework wear** lets you price and cost every batch accurately without waiting for month-end.
 
 ### 3. Direct Raw Materials, Hardware, and Workshop Consumables
 
@@ -14802,7 +14842,7 @@ The **"Workshop"** tab maintains your asset balance sheet: you set a service lif
     <tr>
       <td><strong>Veg-Tan Bend (1.5–1.8 mm), 5 colors</strong></td>
       <td><strong>350 sq. dm</strong> (cognac, chocolate, black, olive, burgundy)</td>
-      <td>Bag and clutch shells + offcuts of the same colors yield wallets and belt keepers</td>
+      <td>Bag and clutch shells + free zones, the burgundy piece, and large offcuts yield wallets and belt keepers</td>
     </tr>
     <tr>
       <td><strong>Lining Leather (0.9 mm)</strong></td>
@@ -14831,7 +14871,7 @@ The **"Workshop"** tab maintains your asset balance sheet: you set a service lif
 
 ## Stage 1: Equipment and Fixtures ("Workshop" Tab)
 
-We start by setting up the workshop ledger in the **"Workshop"** tab. Under **"Fixed Assets"**, we log all machinery, hand tools, and dedicated fixtures (templates, shaping blocks) with their cost and service life to form the workshop asset balance sheet. Under **"Consumables"**, we add EcoSar 41-55 water-based glue ($25), 5 spools of waxed thread ($50), and Tokonole with beeswax ($20) — **$95** total, expensing them at the workshop level rather than measuring drops of glue or meters of thread in each recipe. The diagram below shows how this balance in **"Workshop"** stays separate from transferring wear into product COGS.
+We start by setting up the workshop ledger in the **"Workshop"** tab. Under **"Fixed Assets"**, we log all machinery, hand tools, and dedicated fixtures (templates, shaping blocks) with their cost and service life to form the workshop asset balance sheet. Under **"Consumables"**, we add EcoSar 41-55 water-based glue ($25), 5 spools of waxed thread ($50), and Tokonole with beeswax ($20) — **$95** total, expensing them at the workshop level rather than measuring drops of glue or meters of thread in each recipe. If you later want to compare unit margins on models with very different chemical or thread usage (such as a hand-stitched briefcase vs. an unstitched belt), simply move thread and glue to **"Raw Materials"** and add them straight to **"Calculator"** recipes. The diagram below shows how this balance in **"Workshop"** stays separate from transferring wear into product COGS.
 
 <figure class="craft-diagram-figure">
   <div class="diagram-figure-header">
@@ -14847,11 +14887,11 @@ We start by setting up the workshop ledger in the **"Workshop"** tab. Under **"F
   <figcaption>Workshop Tab: tracking tools and fixtures in "Fixed Assets" with depreciation control</figcaption>
 </figure>
 
-Under **"Fixed Assets"**, we log the purchased tools and equipment ($1,100) and three dedicated fixture sets ($320) — **$1,420** total. Adding these purchases immediately logs the outlays in **"Cash Flow"** as part of the workshop's cash result — regardless of whether you paid from a personal card, in cash, or from a separate business account. For collection COGS, we allocate tool wear by its 2,200 h lifespan ($0.50/h) and dedicated fixtures as a fixed per-unit amount based on each item's rated piece life.
+Under **"Fixed Assets"**, we log the purchased tools and equipment ($1,100) and three dedicated fixture sets ($320) — **$1,420** total. Adding these purchases immediately logs the outlays in **"Cash Flow"** (the record of actual cash receipts and payments) as part of the workshop's cash result — regardless of whether you paid from a personal card, in cash, or from a separate business account. For collection COGS, we allocate tool wear by its 2,200 h lifespan (`$0.50/h` via each recipe's labor-hour multiplier) and dedicated fixtures as a fixed per-unit amount based on each item's rated piece life.
 
 ::: info Ways to Configure Wear and Key Rules
-- **Craftsman's choice of formula:** calibrate rates using your depreciation benchmark from **"Workshop"** against planned output, or set wear in **"Settings"** — **globally** in one line or **by separate category** (e.g., tools vs. fixtures), as a **percentage** of materials and labor or a **fixed amount** per unit.
-- **Per-model or per-batch control:** recipe multipliers scale or mute any category per product, while one-off costs such as custom dies for a special run can be allocated to that product or batch.
+- **How to configure in the UI:** in **"Settings"**, create a fixed category `"Tool wear ($0.50/h)"` with `$0.50/pc`, plus fixed categories for dedicated fixtures (`$1.00` for bags, clutch block, and wallet templates). In each recipe card, set the tool-wear **Multiplier** to the model's labor hours (e.g., `8.5` for the clutch = `$4.25`) and set fixture multipliers to `1` for matching models and `0` for others.
+- **Calendar vs. piecework depreciation:** on the **"Workshop"** and **"Capital"** screens, OmniCraft ERP computes *calendar* depreciation daily from each asset's lifespan in years. In **"Calculator"** and the batch P&amp;L below, we use *piecework* wear (`$150`) so tooling is built into each item's price — which is why live balance-sheet asset values in **"Capital"** differ from the batch's allocated wear share.
 - **No double-counting:** allocating wear into product COGS never posts duplicate Cash Flow expenses (money is recorded once at purchase), and packaging is excluded from percentage overhead bases.
 :::
 
@@ -14950,8 +14990,8 @@ The **"Cash Flow"** tab tracks only the cash result of workshop operations (what
       <td>Personal card (in Cash Flow)</td>
     </tr>
     <tr>
-      <td><strong>Bag Hardware (6 sets)</strong></td>
-      <td>6 sets × $16.00</td>
+      <td><strong>Bag Hardware (6 sets)</strong><br><em>Shopper $14, crossbody $16, briefcase $18</em></td>
+      <td>6 sets (avg. $16.00)</td>
       <td><strong>$96</strong></td>
       <td>Personal card (in Cash Flow)</td>
     </tr>
@@ -14976,7 +15016,13 @@ The **"Cash Flow"** tab tracks only the cash result of workshop operations (what
   </tbody>
 </table>
 
-After clicking <strong>"Process"</strong>, the system adds every item to warehouse stock individually (each leather color and hardware type is tracked separately), recalculates moving average cost (MAC), and automatically creates an expense entry in <strong>"Cash Flow"</strong>.
+After clicking <strong>"Process"</strong>, the system adds every item to warehouse stock individually (each leather color and hardware type is tracked separately), recalculates moving average cost, and automatically creates an expense entry in <strong>"Cash Flow"</strong>.
+
+::: tip How to Track 4 Leather Colors in One Wallet Model
+When each leather color has its own card in **"Raw Materials"**, sewing multi-color wallets works in two ways:
+1. **Per-color recipes:** create a base "Bifold Wallet" recipe and use **"Copy"** to create 4 color variants (pointing each to its own leather card) so stock deducts strictly from the right color;
+2. **Unified remnant stock (when every color costs the same per sq. dm):** track a shared mixed-color leather card for small leather goods, or reconcile per-color shelves during a monthly stocktake. In the collection matrix below, all 7 wallets are summarized on one row for clarity.
+:::
 
 <div class="craft-checkpoint-card is-emerald">
   <div class="checkpoint-card-header">
@@ -15001,13 +15047,13 @@ Materials are in stock. Purchasing **350 sq. dm** of veg-tan bend across **five 
   <li>
     <span class="craft-list-bullet"></span>
     <div>
-      <strong>Dense Bend Center (252 sq. dm gross = 216 sq. dm net + 36 sq. dm waste):</strong> goes into the main panels of 6 bags (<code>192 sq. dm</code> gross: briefcases — <em>chocolate</em> <code>70 sq. dm</code>, crossbody bags — <em>black</em> <code>56 sq. dm</code>, shoppers — <em>olive</em> <code>66 sq. dm</code>) and 5 clutches (<code>60 sq. dm</code> gross in <em>cognac</em>).
+      <strong>Dense Bend Center Across 4 Colors (252 sq. dm gross = 216 sq. dm net + 36 sq. dm non-reusable trimmings):</strong> goes into the main panels of 6 bags (<code>192 sq. dm</code> gross: briefcases — <em>chocolate</em> <code>70 sq. dm</code>, crossbody bags — <em>black</em> <code>56 sq. dm</code>, shoppers — <em>olive</em> <code>66 sq. dm</code>) and 5 clutches (<code>60 sq. dm</code> gross in <em>cognac</em>).
     </div>
   </li>
   <li>
     <span class="craft-list-bullet"></span>
     <div>
-      <strong>Shoulder &amp; Inter-Pattern Offcuts (71 sq. dm):</strong> are immediately consumed by 7 bifold wallets (<code>56 sq. dm</code>: <em>cognac</em> <code>16 sq. dm</code>, <em>chocolate</em> <code>8 sq. dm</code>, <em>black</em> <code>8 sq. dm</code>, <em>burgundy</em> <code>24 sq. dm</code>) and 15 belt keepers (<code>15 sq. dm</code> from <em>cognac, chocolate, black, and olive</em> remnants).
+      <strong>Free Hide Zones, Burgundy Piece &amp; Usable Offcuts (71 sq. dm):</strong> cover 7 bifold wallets (<code>56 sq. dm</code>: <em>burgundy</em> <code>24 sq. dm</code> from the <code>45 sq. dm</code> burgundy cut, <em>cognac</em> <code>16 sq. dm</code>, <em>chocolate</em> <code>8 sq. dm</code>, <em>black</em> <code>8 sq. dm</code>) and 15 belt keepers (<code>15 sq. dm</code> from <em>cognac, chocolate, black, and olive</em> remnants).
     </div>
   </li>
   <li>
@@ -15018,14 +15064,18 @@ Materials are in stock. Purchasing **350 sq. dm** of veg-tan bend across **five 
   </li>
 </ul>
 
+::: info How to Avoid Double-Deducting Scraps From Stock
+Notice how the balance works: bag and clutch recipes put only *unusable small trimmings* (`36 sq. dm`) into **"Waste, %"**, while remaining clean zones and large offcuts (`71 sq. dm`) stay available for wallet and keeper recipes at `0%` waste. Whenever you actually cut a small item out of scraps already written off under a bag's waste allowance, simply align the physical shelf balance once a month with a **Stocktake** in **"Raw Materials"** (which posts no **"Cash Flow"** entry).
+:::
+
 Instead of inflating pattern measurements manually or applying a flat percentage to hardware, **OmniCraft ERP** keeps **"Net quantity"** and **"Waste, %"** separate on every recipe line. Turn on **"Include production waste"** strictly for materials that generate offcuts, and the app calculates the gross requirement automatically (`Gross = Net × (1 + Waste% / 100)`). For cutting-plan clarity, the table below also lists **MUC** (*Material Utilization Coefficient* — the share of net pattern area in gross material consumption: `MUC = Net / Gross × 100%`):
 
 <table class="craft-matrix-table">
-  <caption>Converting Net Pattern Area and Material Yield (MUC) into Recipe Settings</caption>
+  <caption>Converting Net Pattern Area and Material Yield (MUC) into Recipe Settings (Bend &amp; 0.9 mm Lining)</caption>
   <thead>
     <tr>
-      <th style="width: 32%;">Model (Material)</th>
-      <th style="width: 18%;">Net per Pc</th>
+      <th style="width: 34%;">Model (Material)</th>
+      <th style="width: 16%;">Net per Pc</th>
       <th style="width: 18%;">Waste, % (MUC)</th>
       <th style="width: 32%;">Gross per Pc &amp; Batch</th>
     </tr>
@@ -15050,10 +15100,22 @@ Instead of inflating pattern measurements manually or applying a flat percentage
       <td><strong>33 sq. dm</strong>/pc (<code>66 sq. dm</code>, incl. <code>6 sq. dm</code> waste)</td>
     </tr>
     <tr>
+      <td><strong>Shopper Tote</strong> <em>(lining, 2 pcs)</em></td>
+      <td>20 sq. dm</td>
+      <td><strong>10%</strong> <em>(90.9% MUC)</em></td>
+      <td><strong>22 sq. dm</strong>/pc (<code>44 sq. dm</code>, incl. <code>4 sq. dm</code> waste)</td>
+    </tr>
+    <tr>
       <td><strong>Crossbody Bag</strong> <em>(veg-tan, 2 pcs)</em></td>
       <td>25 sq. dm</td>
       <td><strong>12%</strong> <em>(89.3% MUC)</em></td>
       <td><strong>28 sq. dm</strong>/pc (<code>56 sq. dm</code>, incl. <code>6 sq. dm</code> waste)</td>
+    </tr>
+    <tr>
+      <td><strong>Crossbody Bag</strong> <em>(lining, 2 pcs)</em></td>
+      <td>15 sq. dm</td>
+      <td><strong>20%</strong> <em>(83.3% MUC)</em></td>
+      <td><strong>18 sq. dm</strong>/pc (<code>36 sq. dm</code>, incl. <code>6 sq. dm</code> waste)</td>
     </tr>
     <tr>
       <td><strong>Business Briefcase</strong> <em>(veg-tan, 2 pcs)</em></td>
@@ -15062,10 +15124,22 @@ Instead of inflating pattern measurements manually or applying a flat percentage
       <td><strong>35 sq. dm</strong>/pc (<code>70 sq. dm</code>, incl. <code>14 sq. dm</code> waste)</td>
     </tr>
     <tr>
-      <td><strong>Wallets (7 pcs), Keepers (15 pcs) &amp; Hardware</strong></td>
-      <td>8 / 1 sq. dm / 1 set</td>
+      <td><strong>Business Briefcase</strong> <em>(lining, 2 pcs)</em></td>
+      <td>16 sq. dm</td>
+      <td><strong>25%</strong> <em>(80.0% MUC)</em></td>
+      <td><strong>20 sq. dm</strong>/pc (<code>40 sq. dm</code>, incl. <code>8 sq. dm</code> waste)</td>
+    </tr>
+    <tr>
+      <td><strong>Bifold Wallets</strong> <em>(7 pcs: bend / lining)</em></td>
+      <td>8 / 10 sq. dm</td>
       <td><strong>0%</strong> <em>(off)</em></td>
-      <td>Deducted flat (cut from offcuts or counted as discrete units)</td>
+      <td><code>56 sq. dm</code> bend + <code>70 sq. dm</code> lining (<code>260 sq. dm</code> lining total)</td>
+    </tr>
+    <tr>
+      <td><strong>Keepers (15 pcs) &amp; Hardware</strong></td>
+      <td>1 sq. dm / 1 set</td>
+      <td><strong>0%</strong> <em>(off)</em></td>
+      <td>Deducted flat without waste markup</td>
     </tr>
   </tbody>
 </table>
@@ -15073,7 +15147,7 @@ Instead of inflating pattern measurements manually or applying a flat percentage
 <figure class="craft-diagram-figure">
   <div class="diagram-figure-header">
     <span class="diagram-figure-badge">Cutting Map</span>
-    <span class="diagram-figure-title">Hide Cutting Balance Across 350 sq. dm: Net Parts, Recipe Waste &amp; Offcut Synergy</span>
+    <span class="diagram-figure-title">Typical Bend Cutting Principle &amp; Total 350 sq. dm Balance (5 Colors)</span>
     <span class="spec-box-zoom-badge">Zoom</span>
   </div>
   
@@ -15090,8 +15164,8 @@ We now have exact fixture wear rates, net pattern areas, and per-material waste 
 <ol class="craft-list-steps">
   <li><div>Open <strong>"Calculator"</strong>, switch to <strong>"Recipe Database"</strong>, click <strong>"Create Recipe"</strong>, and name the recipe "Leather Zip-Around Long Clutch".</div></li>
   <li><div>Under <strong>"Product Materials"</strong>, enter each material with its own waste setting: for outer leather (1.5 mm bend, cognac), type <code>10</code> sq. dm in <strong>"Net quantity"</strong>, turn on <strong>"Include production waste"</strong>, and enter <code>20</code> in <strong>"Waste, %"</strong> (the app previews <code>Gross quantity — 12 sq. dm (+2 sq. dm)</code>); for lining leather (0.9 mm), enter <code>12.5</code> sq. dm net and <code>12%</code> waste (<code>14 sq. dm</code> gross); add the two zippers as <code>1</code> set with the waste toggle <strong>off</strong> (<code>0%</code>). Enter <strong>8.5 h</strong> of work per item. These materials and hardware total <strong>$26</strong> at the example prices.</div></li>
-  <li><div>Expand <strong>"Rate, markup and overhead settings"</strong>. Check the <strong>$15/h</strong> rate and set overhead multipliers to allocate <strong>$1.00</strong> in fixture wear and <strong>$4.25</strong> in tool wear per clutch.</div></li>
-  <li><div>Check that the unit cost is <strong>$158.75</strong>. Set your markup and enter <strong>$220</strong> in the <strong>"Website price"</strong> field.</div></li>
+  <li><div>Expand <strong>"Rate, markup and overhead settings"</strong>. Check the <strong>$15/h</strong> rate and set multipliers: enter <code>8.5</code> for tool wear (`$0.50/pc` × `8.5` = <strong>$4.25</strong>), <code>1</code> for the clutch shaping block (`$1.00`), and <code>0</code> for bag and wallet templates.</div></li>
+  <li><div>Check that the unit cost is <strong>$158.75</strong>. Set your markup, switch to the <strong>"Web Store"</strong> tab right inside the <strong>Recipe Builder</strong>, and enter <strong>$220</strong> in the <strong>"Website price"</strong> field (the same field can also be updated later in <strong>"Web Store → Storefront Products"</strong>).</div></li>
 </ol>
 
 <figure class="doc-image craft-window-frame" data-title="OmniCraft ERP — Recipe Builder">
@@ -15115,9 +15189,9 @@ We now have exact fixture wear rates, net pattern areas, and per-material waste 
 
 ### Collection Summary Matrix (All 10 Models)
 
-Using the same approach in the <strong>"Calculator"</strong>, we create recipe cards for the remaining models: only direct materials (leather with its cutting waste percentage and hardware at 0% waste) go into each recipe, without weighing grams of glue or meters of thread — glue, thread, and finishes (`$95`) are already tracked in <strong>"Workshop → Consumables"</strong> and deducted from total collection profit. The columns below show the resulting gross material cost per model.
+Using the same approach in the <strong>"Calculator"</strong>, we create recipe cards for the remaining models: only direct materials (outer leather and lining leather with their cutting waste percentages, plus hardware at 0% waste) go into each recipe, without weighing grams of glue or meters of thread — glue, thread, and finishes (`$95`) are already tracked in <strong>"Workshop → Consumables"</strong> and deducted from total collection profit. For the three bags, direct materials add up as follows: Shopper Tote — `$33` outer (`33 sq. dm`) + `$11` lining (`22 sq. dm`) + `$14` hardware = `$58`; Crossbody Bag — `$28` (`28 sq. dm`) + `$9` (`18 sq. dm`) + `$16` = `$53`; Business Briefcase — `$35` (`35 sq. dm`) + `$10` (`20 sq. dm`) + `$18` = `$63`. The columns below show the resulting gross material cost per model.
 
-All five belt models share the same blank, keeper, and buckle cost (`$28.00`), while COGS and retail prices scale with hand-stitching labor — from `2` hours on the Classic belt to `7` hours on the Premium belt (plus proportional tool wear at `$0.50/h`). You set the markup multiplier in the recipe card, or fix a target retail price directly in the <strong>"Website price"</strong> field on the recipe's <strong>"Web Store"</strong> tab (or per sales channel). Here is the complete unit economics of all 33 items:
+All five belt models share the same blank, keeper, and buckle cost (`$28.00`), while COGS and retail prices scale with hand-stitching labor — from `2` hours on the Classic belt to `7` hours on the Premium belt (plus proportional tool wear at `$0.50/h` via the labor-hour multiplier). You set the markup multiplier in the recipe card, or fix a target retail price directly in the <strong>"Website price"</strong> field — either on the recipe's <strong>"Web Store"</strong> tab or in the product card under <strong>"Web Store → Storefront Products"</strong> (or per sales channel). Here is the complete unit economics of all 33 items:
 
 <table class="craft-matrix-table">
   <thead>
@@ -15243,12 +15317,14 @@ To avoid reopening the <strong>"Calculator"</strong> before every small batch, y
 Use **"Move Up in Queue"** or **"Move Down in Queue"** to change the order. Click **"Cancel"** to release the materials reserved for a batch started by mistake.
 :::
 
+We queue all **10 collection batches (33 items)** at once: each card immediately displays the estimated batch cost and the green **"Fully Stocked"** status (the remaining belt batches scroll below).
+
 <figure class="doc-image craft-window-frame" data-title="OmniCraft ERP — Production Tab">
-  <img src="/img/en/cases/production/production.webp" alt="Production Tab: active batch in progress, material readiness status, and Complete button" />
-  <figcaption>Production Tab: monitoring the sewing queue and releasing finished batches to Finished Goods</figcaption>
+  <img src="/img/en/cases/production/production.webp" alt="Production Tab: queue of all 10 collection batches in progress, material readiness status, and Complete buttons" />
+  <figcaption>Production Tab: sewing queue for all 10 collection models (33 items), material readiness check, and batch completion</figcaption>
 </figure>
 
-At this stage, all **33 items** in the collection are stitched and finished. Clicking <strong>"Complete"</strong> automatically writes off the reserved raw materials from warehouse stock and transfers the finished batches into the <strong>"Finished Goods"</strong> tab with exact unit COGS — totaling **$5,099**.
+As each model is finished, clicking <strong>"Complete"</strong> automatically writes off the reserved raw materials from warehouse stock and transfers the batch into the <strong>"Finished Goods"</strong> tab. Once all **10 batches (33 items)** are completed, the entire collection sits in stock with exact unit COGS — totaling **$5,099**.
 
 <figure class="doc-image craft-window-frame" data-title="OmniCraft ERP — Finished Goods Tab">
   <img src="/img/en/cases/production/finished_goods.webp" alt="Finished Goods Tab: received finished product batches with stock counts, unit COGS, and retail prices" />
@@ -15318,7 +15394,7 @@ We launch the online store in four steps:
   <li>
     <div>
       <strong>Group Variants &amp; Configure Design ("Site Management"):</strong><br>
-      Under <strong>"Linked Items"</strong>, group the 3 bag models and 5 belt models using <strong>"By Product Model"</strong> (from the <strong>"Product model"</strong> field on item cards, or any other attribute such as color or leather type) so shoppers can switch variants directly on the product page. In <strong>"1. FOUNDATION &amp; DESIGN"</strong> set your workshop name and contacts, and in <strong>"3. SALES &amp; DELIVERY"</strong> enable shipping methods and checkout via cart, messenger, or both simultaneously.
+      Under <strong>"Linked Items"</strong>, select <strong>"By Product Model"</strong> (using the <strong>"Product model"</strong> field on item cards): we link all 5 belts into the "Classic" belt line (switching by width, leather, and stitching) and group the 3 bags into one bag series so shoppers can compare related formats right inside each product card (for identical models in multiple colors, the same setting switches colors). In <strong>"1. FOUNDATION &amp; DESIGN"</strong> set your workshop name and contacts, and in <strong>"3. SALES &amp; DELIVERY"</strong> enable shipping methods and checkout via cart, messenger, or both simultaneously.
     </div>
   </li>
   <li>
@@ -15330,7 +15406,7 @@ We launch the online store in four steps:
   <li>
     <div>
       <strong>Publish Your Site:</strong><br>
-      Choose Cloudflare or your own hosting and click <strong>"Publish Website"</strong>, or export a <code>.zip</code> archive for manual upload. <a href="/docs/resources/web-store/site-setup">Storefront Deployment Guide</a>. Incoming orders land straight in the <strong>"Order Inbox"</strong> and automatically reserve stock.
+      Choose Cloudflare (a free static-site hosting platform with no monthly server fee — just create an account and connect a domain) or your own hosting and click <strong>"Publish Website"</strong>, or export a <code>.zip</code> archive for manual upload. <a href="/docs/resources/web-store/site-setup">Storefront Deployment Guide</a>. Incoming orders land straight in the <strong>"Order Inbox"</strong> and automatically reserve stock.
     </div>
   </li>
 </ol>
@@ -15380,14 +15456,14 @@ For a full walkthrough of homepage sections, end-to-end order encryption, and de
 
 ## Stage 7: Sales, Net Profit, and Final Balance ("Capital" Tab)
 
-Once the customer has paid for a storefront order, open it in the **"Order Inbox"** and click **"Complete Sale"**. The app deducts the finished items from the oldest batches first (FIFO) and records the proceeds in **"Cash Flow"**.
+Once the customer has paid for a storefront order, open it in the **"Order Inbox"** and click **"Complete Sale"**. The app deducts the finished items starting from the oldest batches first (FIFO — First In, First Out) and records the proceeds in **"Cash Flow"**.
 
-All **33 items** in the collection are sold through the generated storefront, social channels, and craft fairs. Orders are processed in the <strong>"Sales"</strong> module using FIFO batch costing (earlier production batches are written off first). Financial results appear across three views: <strong>"Sales"</strong> shows revenue and gross margin, <strong>"Cash Flow"</strong> tracks cash movement and seed payback, and <strong>"Capital"</strong> presents the management balance sheet (net business equity and asset distribution). Let's trace <span class="craft-mark craft-mark-brand">where every dollar of $7,125 revenue goes</span>.
+All **33 items** in the collection are sold through the generated storefront, social channels, and craft fairs. Orders are processed in the <strong>"Sales"</strong> module using oldest-batch-first costing (FIFO). Financial results appear across three views: <strong>"Sales"</strong> shows revenue and gross margin, <strong>"Cash Flow"</strong> tracks cash movement and seed payback, and <strong>"Capital"</strong> presents the management balance sheet (workshop assets and inventory). Let's trace <span class="craft-mark craft-mark-brand">where every dollar of $7,125 revenue goes</span>.
 
 <div class="formula-hero-card">
   <div class="formula-card-top">
     <span class="formula-badge">Collection P&amp;L</span>
-    <div class="formula-heading">Allocation of $7,125 Revenue Across Workshop Funds</div>
+    <div class="formula-heading">Allocation of $7,125 Revenue Across Workshop Line Items</div>
   </div>
   <div class="formula-equation-box">
     <div class="math-calc-stack">
@@ -15404,27 +15480,34 @@ All **33 items** in the collection are sold through the generated storefront, so
       <div class="math-calc-row">
         <span class="math-calc-label is-success">Net Profit on Collection Sales:</span>
         <span class="math-calc-expr">$7,125 − $5,479 = <strong class="math-calc-result-success">+$1,646</strong></span>
-        <span class="math-calc-badge success">(to business equity)</span>
+        <span class="math-calc-badge success">(business result)</span>
       </div>
     </div>
   </div>
   <div class="formula-card-bottom">
-    <p>To keep personal wages, seed payback, and business profit strictly separate, we break down the totals:</p>
+    <p>To keep personal wages, consumed seed costs, and business profit strictly separate, we break down the totals:</p>
     <ul>
       <li><strong>Craftsman Labor Pay (264 hours): $3,960.</strong> Compensation for hands-on bench work — your personal wage if you sew solo, or payroll if you employ makers. Because it is baked into COGS upfront, net business profit is shown separately from labor pay.</li>
-      <li><strong>Seed Investment Payback: $1,234.</strong> Out of the initial <strong>$2,531</strong> investment, this collection consumed leather, hardware, and consumables (<code>$1,084</code>) plus tool and fixture wear (<code>$150</code>) — all fully recouped from sales. The remaining <strong>$1,297</strong> did not vanish: it remains working in the business as balance-sheet assets — usable leather stock (<code>$27</code>), remaining fixture life (<code>$302</code>), and remaining tool life (<code>$968</code>).</li>
+      <li><strong>Share of Upfront Outlay Consumed by This Batch: $1,234.</strong> All <strong>$2,531</strong> spent upfront returned in sales revenue. Exactly <strong>$1,234</strong> of that went into consumed leather, hardware, and consumables (<code>$1,084</code>) plus tool and fixture wear (<code>$150</code>). The remaining <strong>$1,297</strong> stays working in the business as balance-sheet assets — usable leather stock (<code>$27</code>), remaining fixture life (<code>$302</code>), and remaining tool life (<code>$968</code>).</li>
       <li><strong>Self-Employed Sales Tax (4%): $285.</strong> Remitted to the tax authority.</li>
-      <li><strong>Net Profit on Collection Sales: +$1,646.</strong> After the cost of making 33 items, workshop consumables, and tax, the collection earns <code>$7,125 − $5,479</code>. The collection calculation leaves <strong>$349</strong> after purchases, tax, and setting aside labor compensation. Another <strong>$1,297</strong> represents the remaining leather and estimated equipment life.</li>
+      <li><strong>Net Profit on Collection Sales: +$1,646.</strong> That is <code>$349</code> in free cash above craftsman labor pay plus <code>$1,297</code> in remaining leather stock and equipment lifespan.</li>
     </ul>
   </div>
 </div>
+
+::: tip Where Is My Money Actually?
+Stripped of accounting labels, the cash picture is completely straightforward:
+- **Actual Cash on Hand / Card (in "Cash Flow"): $4,309** — you collected `$7,125` in sales, spent `$2,531` upfront (raw materials, tools, fixtures, consumables), and paid `$285` in tax (`$7,125 − $2,531 − $285 = $4,309`).
+- **How That $4,309 Cash Splits:** **`$3,960`** is your labor pay for 264 bench hours, leaving **`$349`** in free cash above wages.
+- **Where +$1,646 Net Profit Comes From:** add **`$1,297`** in unsold workshop assets (`$27` leather + `$302` fixtures + `$968` tools) to **`$349`** in free cash = **`+$1,646`** total net profit.
+:::
 
 ### Closing Out the Collection in the App
 
 <ol class="craft-list-steps">
   <li><div>Check that the <strong>$3,960</strong> for 264 hours of labor appears in the cost shown in <strong>"Calculator"</strong> and <strong>"Sales"</strong>. If you work alone and use the same card for personal and business purchases, leave the labor amount on that card. After purchases and the tax payment, the <strong>"Cash Flow"</strong> result will show <strong>$4,309</strong> for this example.</div></li>
   <li><div>When you pay other makers for work covered by the recipes, post the payment in <strong>"Cash Flow"</strong> under <strong>"Craftsman Pay (in recipes)"</strong>. The payment reduces the cash balance. Labor affects profit once through the cost of sales.</div></li>
-  <li><div>Once you remit the tax for the period, select the payment date in the calendar in <strong>"Add Other Transaction"</strong>. In <strong>"Tax Payment"</strong>, enter <strong>$285</strong> and click <strong>"Pay Taxes"</strong>.</div></li>
+  <li><div>Once you remit the tax for the period, select the payment date in the calendar in <strong>"Enter Other Transactions"</strong>. In <strong>"Tax Payment"</strong>, enter <strong>$285</strong> and click <strong>"Pay Taxes"</strong>.</div></li>
   <li><div>Check the equipment value in <strong>"Capital"</strong>. It reflects calendar depreciation based on the lifespan in <strong>"Workshop"</strong>. The <strong>$150</strong> wear allowance in the <strong>"Calculator"</strong> recipes is used to cost and price this collection.</div></li>
 </ol>
 
@@ -15437,14 +15520,16 @@ All **33 items** in the collection are sold through the generated storefront, so
   
 </figure>
 
-### Final Profit and Fund Allocation Statement
+### Final Profit and Cost Breakdown Statement
+
+The table below is an analytical breakdown of how collection revenue splits economically — not separate piggy banks or wallets inside the app:
 
 <table class="craft-matrix-table">
   <thead>
     <tr>
       <th style="width: 34%;">Financial Statement Line</th>
       <th style="width: 22%;">Collection Total</th>
-      <th style="width: 44%;">Where the Funds Go</th>
+      <th style="width: 44%;">Economic Meaning</th>
     </tr>
   </thead>
   <tbody>
@@ -15456,22 +15541,22 @@ All **33 items** in the collection are sold through the generated storefront, so
     <tr>
       <td><strong>Direct Raw Materials &amp; Hardware Write-Off</strong></td>
       <td>−$989</td>
-      <td><strong>Seed Payback</strong> <em>(recouping consumed leather and hardware)</em></td>
+      <td><strong>Direct Cost Recovery</strong> <em>(covering consumed leather and hardware)</em></td>
     </tr>
     <tr>
       <td><strong>Workshop Consumables (glue, thread, finish)</strong></td>
       <td>−$95</td>
-      <td><strong>Seed Payback</strong> <em>(consumables from the <strong>"Workshop"</strong> tab)</em></td>
+      <td><strong>Consumables Cost Recovery</strong> <em>(logged under <strong>"Workshop → Consumables"</strong>)</em></td>
     </tr>
     <tr>
-      <td><strong>Tools &amp; Equipment Depreciation Fund</strong></td>
+      <td><strong>Tools &amp; Equipment Wear Share</strong></td>
       <td>−$132</td>
-      <td><strong>Tool Replacement Fund</strong> <em>(partial payback of fixed assets)</em></td>
+      <td><strong>Tool Wear Allowance</strong> <em>(partial recovery of fixed asset outlay)</em></td>
     </tr>
     <tr>
-      <td><strong>Dedicated Fixtures Depreciation Fund</strong></td>
+      <td><strong>Dedicated Fixtures Wear Share</strong></td>
       <td>−$18</td>
-      <td><strong>Template &amp; Block Fund</strong> <em>(partial payback of dedicated tooling)</em></td>
+      <td><strong>Fixture Wear Allowance</strong> <em>(partial recovery of templates &amp; block outlay)</em></td>
     </tr>
     <tr>
       <td><strong>Craftsman Labor Pay</strong></td>
@@ -15486,7 +15571,7 @@ All **33 items** in the collection are sold through the generated storefront, so
     <tr>
       <td><strong>NET PROFIT ON SALES</strong></td>
       <td><strong>+$1,646</strong></td>
-      <td><strong>Profit from 33 items after labor and costs</strong>. The collection calculation leaves $349 after setting aside labor compensation, plus $1,297 in remaining leather and estimated equipment life.</td>
+      <td><strong>Final collection result:</strong> $349 in free cash after purchases, tax, and labor pay, plus $1,297 in remaining leather and equipment life.</td>
     </tr>
   </tbody>
 </table>
@@ -15520,7 +15605,7 @@ All **33 items** in the collection are sold through the generated storefront, so
     <li>
       <div>
         <strong>Offcuts Stopped Being "Dead Loss":</strong><br>
-        Inter-pattern bend scraps went into 7 wallets and 15 belt keepers, while 27 sq. dm ($27) stayed in usable stock.
+        Free hide zones, the burgundy cut, and offcuts went into 7 wallets and 15 belt keepers, while 27 sq. dm ($27) stayed in usable stock.
         <a class="summary-anchor-link" href="#stage-3-smart-cutting-and-offcut-synergy">
           <span>To Stage 3: Cutting Synergy</span>
           
@@ -15530,7 +15615,7 @@ All **33 items** in the collection are sold through the generated storefront, so
     <li>
       <div>
         <strong>Accounting Without Extra Accounts or Transfers:</strong><br>
-        Out of $2,531 seed investment, $1,234 was recouped from sales and $1,297 remains in working assets ($27 leather, $302 fixtures, $968 tools). No separate bank account was required at launch — and if you open a business account later, simply add it under <strong>"My Capital → Accounts & Wallets"</strong> without changing your workshop workflow.
+        Out of $2,531 seed investment, $1,234 covered the materials, consumables, and wear consumed by this collection, while $1,297 remains in working assets ($27 leather, $302 fixtures, $968 tools). No separate bank account was required at launch — and if you open a business account later, simply add it under <strong>"My Capital → Accounts & Wallets"</strong> without changing your workshop workflow.
         <a class="summary-anchor-link" href="#stage-2-batch-raw-material-purchase-raw-materials-tab">
           <span>To Stage 2: Procurement &amp; Cash Flow</span>
           
@@ -15568,6 +15653,55 @@ All **33 items** in the collection are sold through the generated storefront, so
       </div>
     </li>
   </ol>
+</div>
+
+---
+
+## Practical Questions Before You Start
+
+<div class="craft-faq-accordion">
+  <details class="faq-item">
+    <summary class="faq-summary">How do I migrate existing tools and leather stock without creating a fake negative balance in Cash Flow?</summary>
+    <div class="faq-content">
+      <p>For tools and fixtures bought before you started tracking, check <strong>"Exclude from Cash Flow"</strong> when adding them in <strong>"Workshop"</strong> and enter their estimated current value — they enter your balance sheet without creating a cash outflow. For existing leather inventory, create material cards in <strong>"Raw Materials"</strong> and log a <strong>"Batch Purchase of Raw Materials"</strong> with their cost (so <strong>"Calculator"</strong> picks up accurate unit prices), then immediately offset the resulting negative balance in <strong>"Cash Flow"</strong> via <strong>"Enter Other Transactions" → "Non-Operating Income" → "Other"</strong> for the value of that opening stock (see the <a href="/docs/getting-started">Getting Started guide</a>).</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">How should I handle one-off custom orders (different leather, buckle, or engraving)?</summary>
+    <div class="faq-content">
+      <p>You do not need dozens of permanent recipes for one-off orders. Use <strong>"Calculator → Express Calculator"</strong> to quote a bespoke configuration quickly. If you expect to repeat that variation, open a similar recipe in <strong>"Recipe Database"</strong>, click <strong>"Copy"</strong>, and adjust the leather, hardware, or labor hours in a minute.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">How do I track packaging, supplier shipping, workshop rent, marketplace fees, and 6% B2B tax?</summary>
+    <div class="faq-content">
+      <p><strong>Packaging</strong> (boxes, dust bags, tags) goes into the <strong>"Packaging"</strong> tab inside the <strong>Recipe Builder</strong> or is selected during batch calculation and is excluded from percentage overhead bases. <strong>Supplier shipping</strong> is entered in the <strong>"Shipping"</strong> field of <strong>"Batch Purchase of Raw Materials"</strong> — OmniCraft ERP folds it into your warehouse moving average cost and posts a separate Cash Flow expense. Record <strong>workshop rent</strong> and utilities in <strong>"Cash Flow" → "Enter Other Transactions" → "Expense" → "Facility Rent"</strong> (and optionally build a share into pricing via <strong>"Settings"</strong>). For <strong>marketplaces</strong>, set a compensating <strong>"Markup %"</strong> in <strong>"Sales → Manage Channels"</strong> and log actual platform fees as Cash Flow expenses. Remitted tax (4% or 6% for business sales) is posted under <strong>"Tax Payment"</strong> in <strong>"Cash Flow"</strong>.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">How does a solo maker record personal withdrawals from earned wages and profit?</summary>
+    <div class="faq-content">
+      <p>Under mixed finances on a single card, your labor pay and profit are already on your card — do not log personal spending in <strong>"Cash Flow"</strong> so the tab stays an accurate gauge of workshop performance. If you use a dedicated business account and transfer money to your personal card, track account balances and transfers in <strong>"My Capital → Accounts &amp; Wallets"</strong> (internal transfers between your own accounts never go into Cash Flow). Only actual payouts to hired makers are logged in Cash Flow under <strong>"Craftsman Pay (in recipes)"</strong>.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">Do I have to create material cards for every buckle and zipper before logging my first invoice?</summary>
+    <div class="faq-content">
+      <p>Yes — <strong>"Batch Purchase of Raw Materials"</strong> selects from existing cards in <strong>"Raw Materials"</strong>. Once you enter your staple hides, zippers, and buckles once, repeat restocks take just a few clicks, and for a large initial invoice you can have the built-in AI assistant create the cards from your supplier list.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">How does the Web Store work when my PC is turned off, and how do customers pay?</summary>
+    <div class="faq-content">
+      <p>Your generated Web Store is a static website hosted externally that stays online 24/7 even when your computer is off. When a shopper submits a cart order, the encrypted request goes to your Telegram bot or your host's email handler (or opens a direct Telegram/WhatsApp chat with you). Next time you launch OmniCraft ERP on Windows, new orders download into your <strong>"Order Inbox"</strong>. By default, payment works without expensive online acquiring: after confirming stock, you send the customer a payment link or bank transfer details configured under Web Store payment methods.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">How do I handle hides of irregular area (half-hides or bends with edge defects)?</summary>
+    <div class="faq-content">
+      <p>When receiving a batch, enter the actual measured or invoiced area in <code>sq. dm</code> — the app recalculates the average unit cost automatically. Build typical edge defects and trimmings into recipes via <strong>"Waste, %"</strong>, and reconcile any variance between estimated allowances and your physical shelf once a month using a <strong>Stocktake</strong> in <strong>"Raw Materials"</strong> (without creating Cash Flow entries).</p>
+    </div>
+  </details>
 </div>
 
 ---
@@ -21582,7 +21716,7 @@ Even after you uninstall the standalone app, its data may remain in `%APPDATA%\O
 
 - **Add to ERP** adds missing records and keeps matching ERP records and settings.
 - **Replace matches** adds missing records and updates matches from the standalone app. Matches are based on channel identifiers, tag or built-in source names, cached page addresses, and records transferred before. Where settings differ, this option uses the settings from the standalone app.
-- **Later** closes the dialog until the next launch. **Don't transfer** hides the automatic reminder for this copy. To request the transfer again, open the standalone Partner Hub and select **Switch to the full app**.
+- **Later** closes the dialog until the next launch. **Don't transfer** hides the automatic reminder for this copy. To reopen the transfer, in OmniCraft ERP select **Help → Transfer from Partner Hub**. This option is also available in focused mode and disappears after the transfer is complete.
 
 ::: warning If the ERP asks you to update
 Install the latest version of the ERP and open it again. This lets it read data saved by a newer version of the standalone app.
@@ -34017,7 +34151,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   <li>
     <div>
       <span class="craft-badge craft-badge-emerald">Этап 3 • Раскрой и потери</span> <strong>Распределяем шкуру и закладываем потери в техкарту</strong><br>
-      Кроим сумки и клатчи из плотного чепрака, мелкие обрезки пускаем на кошельки и тренчики, а неизбежные выпады задаём в рецепте через «Потери, %».
+      Кроим сумки и клатчи из плотного чепрака, из свободных зон, бордовой заготовки и крупных выпадов пускаем крой на кошельки и тренчики, а неизбежные обрезки задаём в рецепте через <strong>«Потери, %»</strong>.
     </div>
   </li>
   <li>
@@ -34035,7 +34169,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   <li>
     <div>
       <span class="craft-badge craft-badge-emerald">Этап 6 • Витрина</span> <strong>Генерируем собственный сайт-каталог</strong><br>
-      Выгружаем все 33 изделия в 4 категории, объединяем модели сумок и ремней в варианты и публикуем магазин.
+      Выгружаем все 33 изделия в 4 категории, объединяем линейки сумок и ремней в переключаемые варианты и публикуем магазин.
     </div>
   </li>
   <li>
@@ -34056,9 +34190,49 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 <ol class="craft-list-steps">
   <li><div>Откройте рабочее пространство <strong>«Производство»</strong>.</div></li>
-  <li><div>Во вкладке <strong>«Настройки»</strong> задайте ставку <strong>400 ₽/ч</strong> и заведите статьи накладных расходов для износа инструмента и оснастки.</div></li>
+  <li><div>Во вкладке <strong>«Настройки»</strong> задайте ставку <strong>400 ₽/ч</strong> и заведите фиксированные статьи накладных расходов: для износа инструмента (база <strong>10 ₽/шт.</strong>, чтобы в каждой техкарте умножать её на часы работы) и для спецоснастки.</div></li>
   <li><div>Во вкладке <strong>«Сырьё»</strong> нажмите <strong>«Добавить материал»</strong> (кнопка со знаком «+») и заведите карточки кожи, подкладки и фурнитуры из сметы ниже. В <strong>«Партионной закупке сырья»</strong> можно выбрать уже заведённые материалы.</div></li>
 </ol>
+
+<table class="craft-matrix-table">
+  <caption>Навигация по вкладкам пространства «Производство» и связь с «Моим капиталом»</caption>
+  <thead>
+    <tr>
+      <th style="width: 28%;">Вкладка в программе</th>
+      <th style="width: 72%;">За что отвечает на пути от закупки до прибыли</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Мастерская</strong></td>
+      <td>Учёт инструмента, оборудования, лекал и колодок (<em>«Имущество»</em>), а также клея, ниток и химии (<em>«Расходники»</em>).</td>
+    </tr>
+    <tr>
+      <td><strong>Сырьё</strong></td>
+      <td>Склад кожи, полос и фурнитуры: приёмка по партиям, остатки, средняя цена закупки и акты инвентаризации.</td>
+    </tr>
+    <tr>
+      <td><strong>Калькулятор</strong></td>
+      <td>Сборка технологических карт (рецептов), расчёт расхода сырья с потерями, труда, износа и розничной цены.</td>
+    </tr>
+    <tr>
+      <td><strong>Производство → Товары</strong></td>
+      <td>Очередь пошива с резервом сырья (<em>«Производство»</em>) и склад готовой продукции (<em>«Товары»</em>).</td>
+    </tr>
+    <tr>
+      <td><strong>Витрина → Продажи</strong></td>
+      <td>Наполнение и публикация интернет-магазина, приём заявок в <em>«Столе заказов»</em> и проведение продаж.</td>
+    </tr>
+    <tr>
+      <td><strong>ДДС → Капитал</strong></td>
+      <td><strong>«ДДС»</strong> (движение денежных средств) считает денежный итог дела; <strong>«Капитал»</strong> — стоимость активов этой мастерской.</td>
+    </tr>
+    <tr>
+      <td><strong>Мой капитал</strong> <em>(левое меню)</em></td>
+      <td>Общий обзор владельца: объединяет имущество мастерских с реальными остатками на личных картах и счетах бизнеса.</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Входные данные: разделим задачу, оборудование и материалы
 
@@ -34127,7 +34301,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   </tbody>
 </table>
 
-Во вкладке **«Мастерская»** ведётся баланс имущества: для каждого инструмента, станка и элемента оснастки задаётся срок службы, а их остаточная стоимость пересчитывается ежедневно. В статистике мастерской вы сразу видите суммарный износ всего оборудования за месяц — зная эту сумму и свой планируемый выпуск изделий, удобно рассчитать и при необходимости подстроить долю износа в накладных расходах. В себестоимость конкретных моделей он закладывается через **«Настройки»** — в общей сумме накладных расходов либо отдельной статьёй (процентом от материалов и работы или фиксированной суммой на единицу) с индивидуальным коэффициентом в каждой техкарте. В этом кейсе мы учитываем износ обоих видов активов, чтобы цена каждого изделия отражала реальную нагрузку на мастерскую.
+Во вкладке **«Мастерская»** ведётся баланс имущества: для каждого инструмента, станка и элемента оснастки задаётся срок службы, а их остаточная стоимость пересчитывается ежедневно (**календарный износ**). В себестоимость изделий износ переносится отдельно через **«Настройки»** — там каждая статья накладных расходов задаётся **процентом** от материалов и работы либо **фиксированной суммой на единицу** (почасового типа в «Настройках» нет). Чтобы заложить в расчёт ставку **10 ₽/ч**, создаём фиксированную статью «Износ инструмента (10 ₽/ч)» со значением `10 ₽/шт.`, а в каждой техкарте умножаем её на время пошива через поле **«Коэффициент»** (`8,5` для клатча = `85 ₽`, `20` для шоппера = `200 ₽` и т.д.). Для лекал и колодок заводим свои фиксированные статьи (или общую с коэффициентом по модели). Такой **сдельный износ** позволяет точно посчитать цену и прибыль конкретной партии, не дожидаясь конца месяца.
 
 ### 3. Материалы и фурнитура (прямое сырьё) и расходники мастерской
 
@@ -34143,7 +34317,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
     <tr>
       <td><strong>Чепрак растишки (1.5–1.8 мм), 5 цветов</strong></td>
       <td><strong>350 дм²</strong> (коньяк, шоколад, чёрный, олива, бордо)</td>
-      <td>Корпуса сумок и клатчей + из обрезков этих же цветов кроятся кошельки и тренчики ремней</td>
+      <td>Корпуса сумок и клатчей + из свободных зон, бордовой заготовки и крупных выпадов кроятся кошельки и тренчики ремней</td>
     </tr>
     <tr>
       <td><strong>Подкладочная кожа (0.9 мм)</strong></td>
@@ -34172,7 +34346,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 ## Этап 1: Оборудование и оснастка (Вкладка «Мастерская»)
 
-Начнём с инвентаризации во вкладке **«Мастерская»**. В раздел **«Имущество»** заносим всё оборудование, ручной инструмент и специальную оснастку (лекала, колодки) с их стоимостью и сроком службы — так формируется баланс активов мастерской. В раздел **«Расходники»** добавляем водный клей ЭкоСар 41-55 (1 250 ₽), 5 катушек вощёной нити (2 500 ₽) и финиш Токоноле с воском (1 000 ₽) — всего на **4 750 ₽**, чтобы списывать их на мастерскую целиком и не высчитывать граммы клея и метры нити в каждой техкарте. Схема ниже показывает, как этот баланс в **«Мастерской»** разграничивается с переносом износа в себестоимость изделий.
+Начнём с инвентаризации во вкладке **«Мастерская»**. В раздел **«Имущество»** заносим всё оборудование, ручной инструмент и специальную оснастку (лекала, колодки) с их стоимостью и сроком службы — так формируется баланс активов мастерской. В раздел **«Расходники»** добавляем водный клей ЭкоСар 41-55 (1 250 ₽), 5 катушек вощёной нити (2 500 ₽) и финиш Токоноле с воском (1 000 ₽) — всего на **4 750 ₽**, чтобы списывать их на мастерскую целиком и не высчитывать граммы клея и метры нити в каждой техкарте. Если позже вам понадобится сравнивать маржу моделей с разным расходом химии (например, полностью прошитого портфеля и ремня без строчки), катушки нити и клей можно перенести в **«Сырьё»** и включать прямо в нужные рецепты **«Калькулятора»**. Схема ниже показывает, как баланс в **«Мастерской»** разграничивается с переносом износа в себестоимость изделий.
 
 <figure class="craft-diagram-figure">
   <div class="diagram-figure-header">
@@ -34188,11 +34362,11 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   <figcaption>Вкладка «Мастерская»: учёт инструмента и оснастки в разделе «Имущество» с контролем износа</figcaption>
 </figure>
 
-В раздел **«Имущество»** вносим купленный инструмент и оборудование (22 000 ₽) и три позиции специальной оснастки (9 900 ₽) — всего на **31 900 ₽**. При добавлении этих покупок программа сразу отразит траты во вкладке **«ДДС»** как денежный результат по мастерской — независимо от того, платили ли вы с личной карты, наличными или с отдельного счёта. В себестоимость коллекции переносим износ обоих видов активов: для инструмента — от ресурса 2 200 ч (10 ₽/ч), для оснастки — фиксированно на изделие по ресурсу каждой позиции.
+В раздел **«Имущество»** вносим купленный инструмент и оборудование (22 000 ₽) и три позиции специальной оснастки (9 900 ₽) — всего на **31 900 ₽**. При добавлении этих покупок программа сразу отразит траты во вкладке **«ДДС»** (**движение денежных средств** — учёт реальных поступлений и выплат) как денежный результат по мастерской, независимо от того, платили ли вы с личной карты, наличными или с отдельного счёта. В себестоимость коллекции переносим износ обоих видов активов: для инструмента — от ресурса 2 200 ч (`10 ₽/ч` через коэффициент по времени работы модели), для оснастки — фиксированно на изделие по ресурсу каждой позиции.
 
 ::: info Способы задания износа и ключевые правила
-- **Формат расчёта по выбору мастера:** ориентируйтесь на норму амортизации из «Мастерской» под свой плановый выпуск либо задавайте износ в «Настройках» — **глобально** одной суммой или **по статьям** (отдельно для оборудования и оснастки), в виде **процента** от материалов и работы либо **фиксированной суммы** на изделие.
-- **Тонкая настройка под модель или партию:** коэффициенты в техкарте масштабируют или отключают статью для конкретной модели, а разовые затраты вроде клише под особый тираж относятся на выпуск этой модели или партии.
+- **Как настроить в интерфейсе:** во вкладке **«Настройки»** создайте фиксированную статью «Износ инструмента (10 ₽/ч)» со значением `10 ₽/шт.` и отдельные фиксированные статьи для оснастки (`20 ₽` — лекала сумок, `15 ₽` — колодка клатча, `7 ₽` — лекала кошельков). Внутри каждой техкарты в поле **«Коэффициент»** для инструмента введите часы пошива модели (например, `8,5` для клатча = `85 ₽`), а для оснастки — `1` для нужных моделей и `0` для остальных.
+- **Календарный и сдельный учёт:** на экранах **«Мастерской»** и **«Капитала»** программа ежедневно рассчитывает *календарный* износ оборудования от срока службы в годах. А в **«Калькуляторе»** и в расчёте коллекции ниже мы используем *сдельный* износ (`2 884 ₽`), чтобы стоимость инструмента точно ложилась в цену каждого изделия — поэтому остаточная стоимость имущества на экране **«Капитал»** в реальной базе будет отличаться от расчётной доли партии.
 - **Без двойного учёта:** перенос износа в себестоимость не создаёт повторных списаний в ДДС (расход уже прошёл при покупке), а стоимость упаковки не входит в базу процентных накладных.
 :::
 
@@ -34291,8 +34465,8 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
       <td>Оплата с личной карты (в ДДС)</td>
     </tr>
     <tr>
-      <td><strong>Фурнитура для сумок (6 компл.)</strong></td>
-      <td>6 шт. × 850 ₽</td>
+      <td><strong>Фурнитура для сумок (6 компл.)</strong><br><em>Шоппер 825 ₽, кросс-боди 850 ₽, портфель 875 ₽</em></td>
+      <td>6 компл. (в ср. 850 ₽)</td>
       <td><strong>5 100 ₽</strong></td>
       <td>Оплата с личной карты (в ДДС)</td>
     </tr>
@@ -34319,6 +34493,12 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 После нажатия кнопки **«Провести»** программа зачисляет все материалы на склад по отдельным позициям (каждый цвет кожи и вид фурнитуры учитываются самостоятельно), пересчитывает среднюю цену и автоматически создаёт расход во вкладке **«ДДС»**.
 
+::: tip Как учитывать 4 цвета кожи в одной модели кошелька
+Если каждый цвет кожи заведён в **«Сырье»** отдельной карточкой, при пошиве разноцветных кошельков есть два удобных способа работы:
+1. **Раздельный учёт по цветам:** создать базовую техкарту «Кошелёк бифолд» и кнопкой **«Копировать»** сделать 4 цветные версии (указывая в каждой нужный цвет кожи) — тогда склад спишет остаток строго с каждого цвета;
+2. **Укрупнённый учёт остатков (когда цена кожи за дм² одинакова):** выделить одну общую позицию для мелких остатков и разноцветной галантереи (либо выравнивать остатки по цветам при ежемесячной инвентаризации). В таблице коллекции ниже все 7 кошельков сведены в одну строку для наглядности.
+:::
+
 <div class="craft-checkpoint-card is-emerald">
   <div class="checkpoint-card-header">
     <span class="checkpoint-badge">Промежуточный итог №1</span>
@@ -34342,13 +34522,13 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   <li>
     <span class="craft-list-bullet"></span>
     <div>
-      <strong>Плотный центр (252 дм² брутто = 216 дм² нетто + 36 дм² потерь):</strong> идёт на стенки 6 сумок (<code>192 дм²</code> брутто: портфели — <em>шоколад</em> <code>70 дм²</code>, кросс-боди — <em>чёрный</em> <code>56 дм²</code>, шопперы — <em>олива</em> <code>66 дм²</code>) и 5 клатчей (<code>60 дм²</code> брутто в цвете <em>коньяк</em>).
+      <strong>Плотный центр 4 цветов (252 дм² брутто = 216 дм² нетто + 36 дм² мелких невозвратных обрезков):</strong> идёт на стенки 6 сумок (<code>192 дм²</code> брутто: портфели — <em>шоколад</em> <code>70 дм²</code>, кросс-боди — <em>чёрный</em> <code>56 дм²</code>, шопперы — <em>олива</em> <code>66 дм²</code>) и 5 клатчей (<code>60 дм²</code> брутто в цвете <em>коньяк</em>).
     </div>
   </li>
   <li>
     <span class="craft-list-bullet"></span>
     <div>
-      <strong>Вороток и крупные выпады (71 дм²):</strong> вместо отправки в утиль сразу забирают 7 кошельков (<code>56 дм²</code>: <em>коньяк</em> <code>16 дм²</code>, <em>шоколад</em> <code>8 дм²</code>, <em>чёрный</em> <code>8 дм²</code>, <em>бордо</em> <code>24 дм²</code>) и тренчики для 15 ремней (<code>15 дм²</code> из остатков <em>коньяка, шоколада, чёрного и оливы</em>).
+      <strong>Свободные зоны шкур, бордовый отрез и крупные деловые выпады (71 дм²):</strong> закрывают 7 кошельков (<code>56 дм²</code>: <em>бордо</em> <code>24 дм²</code> из закупленного бордового отреза <code>45 дм²</code>, <em>коньяк</em> <code>16 дм²</code>, <em>шоколад</em> <code>8 дм²</code>, <em>чёрный</em> <code>8 дм²</code>) и 15 тренчиков для ремней (<code>15 дм²</code> из остатков <em>коньяка, шоколада, чёрного и оливы</em>).
     </div>
   </li>
   <li>
@@ -34359,14 +34539,18 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   </li>
 </ul>
 
+::: info Как не списать обрезок со склада дважды
+Обратите внимание на баланс: в техкартах сумок и клатчей в **«Потери, %»** заложены только *мелкие невозвратные обрезки* (`36 дм²`), а оставшиеся на листе чистые участки и крупные деловые зоны (`71 дм²`) не списываются на сумки — они уходят в работу по техкартам кошельков и тренчиков с `0%` потерь. Если же на практике вы выкроили кошелёк из обрезка, который уже списался в отходы сумки, просто выравнивайте реальный остаток кожи на полке раз в месяц через **«Акт инвентаризации»** во вкладке **«Сырьё»** (без денежной проводки в ДДС).
+:::
+
 Чтобы не пересчитывать припуски на бумаге и не смешивать чистую выкройку со штучной фурнитурой, в **ОмниКрафт ЕРП** для каждой строки техкарты разделены **«Чистый расход (нетто)»** и технологические **«Потери, %»**. Включаете тумблер **«Учитывать потери при изготовлении»** только для раскройных материалов — и программа сама вычисляет валовый расход (брутто) по формуле `Брутто = Нетто × (1 + Потери% / 100)`. Для удобства планирования раскроя в таблице ниже рядом с потерями указан **КИС** (*коэффициент использования сырья* — доля полезного выхода деталей от валового расхода: `КИС = Нетто / Брутто × 100%`):
 
 <table class="craft-matrix-table">
-  <caption>Перевод площади лекал и КИС в настройки техкарты (чепрак и подкладка)</caption>
+  <caption>Перевод площади лекал и КИС в настройки техкарты (лицевой чепрак и подкладка 0.9 мм)</caption>
   <thead>
     <tr>
-      <th style="width: 32%;">Модель (материал)</th>
-      <th style="width: 18%;">Нетто на 1 шт.</th>
+      <th style="width: 34%;">Модель (материал)</th>
+      <th style="width: 16%;">Нетто на 1 шт.</th>
       <th style="width: 18%;">Потери, % (КИС)</th>
       <th style="width: 32%;">Брутто на 1 шт. и на партию</th>
     </tr>
@@ -34391,10 +34575,22 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
       <td><strong>33 дм²</strong>/шт. (<code>66 дм²</code>, в т.ч. <code>6 дм²</code> потерь)</td>
     </tr>
     <tr>
+      <td><strong>Сумка «Шоппер Тоут»</strong> <em>(подкладка, 2 шт.)</em></td>
+      <td>20 дм²</td>
+      <td><strong>10%</strong> <em>(КИС 90.9%)</em></td>
+      <td><strong>22 дм²</strong>/шт. (<code>44 дм²</code>, в т.ч. <code>4 дм²</code> потерь)</td>
+    </tr>
+    <tr>
       <td><strong>Сумка «Кросс-боди»</strong> <em>(чепрак, 2 шт.)</em></td>
       <td>25 дм²</td>
       <td><strong>12%</strong> <em>(КИС 89.3%)</em></td>
       <td><strong>28 дм²</strong>/шт. (<code>56 дм²</code>, в т.ч. <code>6 дм²</code> потерь)</td>
+    </tr>
+    <tr>
+      <td><strong>Сумка «Кросс-боди»</strong> <em>(подкладка, 2 шт.)</em></td>
+      <td>15 дм²</td>
+      <td><strong>20%</strong> <em>(КИС 83.3%)</em></td>
+      <td><strong>18 дм²</strong>/шт. (<code>36 дм²</code>, в т.ч. <code>6 дм²</code> потерь)</td>
     </tr>
     <tr>
       <td><strong>Сумка «Портфель Деловой»</strong> <em>(чепрак, 2 шт.)</em></td>
@@ -34403,10 +34599,22 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
       <td><strong>35 дм²</strong>/шт. (<code>70 дм²</code>, в т.ч. <code>14 дм²</code> потерь)</td>
     </tr>
     <tr>
-      <td><strong>Кошельки (7 шт.), тренчики (15 шт.) и фурнитура</strong></td>
-      <td>8 дм² / 1 дм² / 1 компл.</td>
+      <td><strong>Сумка «Портфель Деловой»</strong> <em>(подкладка, 2 шт.)</em></td>
+      <td>16 дм²</td>
+      <td><strong>25%</strong> <em>(КИС 80.0%)</em></td>
+      <td><strong>20 дм²</strong>/шт. (<code>40 дм²</code>, в т.ч. <code>8 дм²</code> потерь)</td>
+    </tr>
+    <tr>
+      <td><strong>Кошельки бифолд</strong> <em>(7 шт.: чепрак / подкладка)</em></td>
+      <td>8 дм² / 10 дм²</td>
       <td><strong>0%</strong> <em>(выкл.)</em></td>
-      <td>Списываются без накидки (кроятся из выпадов или идут поштучно)</td>
+      <td><code>56 дм²</code> чепрака + <code>70 дм²</code> подкладки (итого <code>260 дм²</code> подкладки)</td>
+    </tr>
+    <tr>
+      <td><strong>Тренчики (15 шт.) и фурнитура</strong></td>
+      <td>1 дм² / 1 компл.</td>
+      <td><strong>0%</strong> <em>(выкл.)</em></td>
+      <td>Списываются без накидки процентов</td>
     </tr>
   </tbody>
 </table>
@@ -34414,7 +34622,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 <figure class="craft-diagram-figure">
   <div class="diagram-figure-header">
     <span class="diagram-figure-badge">Карта раскроя</span>
-    <span class="diagram-figure-title">Баланс раскроя 350 дм² чепрака: чистые детали, потери в техкартах и деловые выпады</span>
+    <span class="diagram-figure-title">Принцип раскроя типового чепрака и общий баланс 350 дм² (5 цветов)</span>
     <span class="spec-box-zoom-badge">Увеличить</span>
   </div>
   
@@ -34431,8 +34639,8 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 <ol class="craft-list-steps">
   <li><div>Откройте <strong>«Калькулятор»</strong>, перейдите в режим <strong>«База рецептов»</strong>, нажмите <strong>«Создать рецепт»</strong> и назовите его «Кожаный клатч-лонг на молнии».</div></li>
   <li><div>Во вкладке <strong>«Сборка изделия»</strong> добавьте материалы с раздельным учётом потерь: для лицевой кожи (чепрак 1.5 мм, коньяк) введите в поле <strong>«Чистый расход (нетто)»</strong> <code>10</code> дм², включите переключатель <strong>«Учитывать потери при изготовлении»</strong> и укажите <strong>«Потери, %»</strong> = <code>20</code> (программа сразу покажет <code>Расход брутто — 12 дм² (+2 дм²)</code>); для подкладки (0.9 мм) задайте <code>12.5</code> дм² нетто и <code>12%</code> потерь (<code>14 дм²</code> брутто); две молнии добавьте как <code>1</code> компл., оставив переключатель потерь <strong>выключенным</strong> (<code>0%</code>). Укажите <strong>8,5 ч</strong> работы. Сырьё и фурнитура по ценам примера дают <strong>1 640 ₽</strong>.</div></li>
-  <li><div>Раскройте <strong>«Настройка ставки, наценки и накладных расходов»</strong>. Проверьте ставку <strong>400 ₽/ч</strong> и задайте коэффициенты статей так, чтобы на клатч приходилось <strong>15 ₽</strong> износа колодки и <strong>85 ₽</strong> износа инструмента.</div></li>
-  <li><div>Проверьте себестоимость одной штуки — <strong>5 140 ₽</strong>. Задайте наценку и укажите <strong>10 900 ₽</strong> в поле <strong>«Цена для сайта»</strong>.</div></li>
+  <li><div>Раскройте <strong>«Настройка ставки, наценки и накладных расходов»</strong>. Проверьте ставку <strong>400 ₽/ч</strong> и задайте коэффициенты: для статьи износа инструмента (`10 ₽/шт.`) укажите коэффициент <code>8,5</code> (= <strong>85 ₽</strong> за 8,5 часов работы), для колодки клатча (`15 ₽/шт.`) — коэффициент <code>1</code> (= <strong>15 ₽</strong>), а для лекал сумок и кошельков — <code>0</code>.</div></li>
+  <li><div>Проверьте себестоимость одной штуки — <strong>5 140 ₽</strong>. Задайте наценку, перейдите на вкладку <strong>«Витрина»</strong> прямо внутри <strong>«Конструктора рецепта»</strong> и укажите <strong>10 900 ₽</strong> в поле <strong>«Цена для сайта»</strong> (это же поле можно позже поправить и в карточке товара во вкладке <strong>«Витрина → Товары на витрине»</strong>).</div></li>
 </ol>
 
 <figure class="doc-image craft-window-frame" data-title="ОмниКрафт ЕРП — Конструктор рецепта">
@@ -34456,9 +34664,9 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 ### Сводная матрица коллекции (все 10 моделей)
 
-По такому же принципу в **«Калькуляторе»** создаются техкарты для остальных моделей: в рецепт закладываются только прямые материалы (кожа с её процентом потерь на крой и штучная фурнитура с 0% потерь), без взвешивания граммов клея и подсчёта метров нити — клей, нити и химия (`4 750 ₽`) уже учтены отдельно в разделе **«Мастерская → Расходники»** и учитываются в общих затратах при расчёте итоговой прибыли. Итоговые колонки ниже показывают уже полный валовый расход (брутто) по каждой модели.
+По такому же принципу в **«Калькуляторе»** создаются техкарты для остальных моделей: в рецепт закладываются только прямые материалы (лицевой чепрак и подкладка с их процентом потерь на крой, плюс штучная фурнитура с 0% потерь), без взвешивания граммов клея и подсчёта метров нити — клей, нити и химия (`4 750 ₽`) уже учтены отдельно в разделе **«Мастерская → Расходники»** и списываются из общей прибыли коллекции. В сумках прямые материалы складываются так: «Шоппер Тоут» — `1 815 ₽` чепрак (`33 дм²`) + `990 ₽` подкладка (`22 дм²`) + `825 ₽` фурнитура = `3 630 ₽`; «Кросс-боди» — `1 540 ₽` (`28 дм²`) + `810 ₽` (`18 дм²`) + `850 ₽` = `3 200 ₽`; «Портфель Деловой» — `1 925 ₽` (`35 дм²`) + `900 ₽` (`20 дм²`) + `875 ₽` = `3 700 ₽`. Итоговые колонки ниже показывают уже полный валовый расход (брутто) по каждой модели.
 
-У всех пяти моделей ремней стоимость полосы, тренчика и пряжки одинаковая (`1 405 ₽`), а разница в себестоимости и цене строится за счёт ручной работы — от `2` часов у «Классики» до `7` часов у «Премиум» (и пропорционального износа инструмента `10 ₽/ч`). Коэффициент наценки (например, до `+112%` на клатч) задаётся в параметрах техкарты, а точную итоговую розничную цену можно зафиксировать в поле **«Цена для сайта»** на вкладке **«Витрина»** (или по каналам в разделе **«Продажи»**). В результате получаем единую, прозрачную экономику всей коллекции из 33 изделий:
+У всех пяти моделей ремней стоимость полосы, тренчика и пряжки одинаковая (`1 405 ₽`), а разница в себестоимости и цене строится за счёт ручной работы — от `2` часов у «Классики» до `7` часов у «Премиум» (и пропорционального износа инструмента `10 ₽/ч` через коэффициент трудоёмкости). Коэффициент наценки (например, до `+112%` на клатч) задаётся в параметрах техкарты, а точную итоговую розничную цену можно зафиксировать в поле **«Цена для сайта»** — как на вкладке **«Витрина»** внутри **«Конструктора рецепта»**, так и в карточке товара во вкладке **«Витрина → Товары на витрине»** (либо по каналам в разделе **«Продажи»**). В результате получаем единую, прозрачную экономику всей коллекции из 33 изделий:
 
 <table class="craft-matrix-table">
   <thead>
@@ -34582,16 +34790,18 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 Чтобы при каждой небольшой партии не открывать **«Калькулятор»** и не рассчитывать производство заново, мастер может заранее набрать в очередь **«Производства»** сразу весь список нужных моделей. Дальше всё просто: отшил нужную партию — перевёл её в готовые изделия, а остальные продолжают ждать своей очереди. При этом программа **не блокирует запуск** при нехватке сырья и позволяет материалам уходить в минус — она лишь предупреждает об этом прямо в карточках заказов, показывая, какие партии полностью обеспечены материалами, а по каким не хватает конкретных позиций.
 :::
 
+Мы ставим в очередь все **10 партий коллекции (33 изделия)**: в каждой карточке сразу видны оценочная себестоимость тиража и зелёный индикатор **«Обеспечен материалами»** (остальные позиции коллекции прокручиваются ниже в списке).
+
 <figure class="doc-image craft-window-frame" data-title="ОмниКрафт ЕРП — Вкладка «Производство»">
-  <img src="/img/ru/cases/production/production.webp" alt="Вкладка «Производство»: активная партия изделий в работе, статус обеспеченности сырьём и кнопка «Завершить»" />
-  <figcaption>Вкладка «Производство»: контроль очереди пошива и выпуск готовых партий во вкладку «Товары»</figcaption>
+  <img src="/img/ru/cases/production/production.webp" alt="Вкладка «Производство»: очередь из 10 партий коллекции в работе, статус обеспеченности материалами и кнопки «Завершить»" />
+  <figcaption>Вкладка «Производство»: очередь пошива всех 10 моделей коллекции (33 изделия), контроль обеспеченности материалами и выпуск готовых партий</figcaption>
 </figure>
 
-Итого на текущем этапе мы отшили и завершили все **33 изделия** коллекции. По нажатию кнопки **«Завершить»** программа автоматически списывает зарезервированное сырьё со склада и переводит готовые партии на баланс вкладки **«Товары»** с точной себестоимостью по каждой модели — суммарно на **165 049 ₽**.
+По мере готовности каждой модели нажимаем **«Завершить»** — программа автоматически списывает зарезервированное сырьё со склада и переводит партию на баланс вкладки **«Товары»**. После завершения всех **10 партий (33 изделия)** вся коллекция собрана на складе готовой продукции с точной себестоимостью по каждой модели — суммарно на **165 049 ₽**.
 
 <figure class="doc-image craft-window-frame" data-title="ОмниКрафт ЕРП — Вкладка «Товары»">
   <img src="/img/ru/cases/production/finished_goods.webp" alt="Вкладка «Товары»: оприходованные партии готовых изделий с остатками, себестоимостью и розничными ценами" />
-  <figcaption>Вкладка «Товары»: вся готовая коллекция на балансе с точной себестоимостью (скользящая средняя, МАК) и розничными ценами</figcaption>
+  <figcaption>Вкладка «Товары»: вся готовая коллекция на балансе с точной себестоимостью (средняя цена выпуска партии) и розничными ценами</figcaption>
 </figure>
 
 <div class="craft-checkpoint-card is-brand">
@@ -34657,7 +34867,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   <li>
     <div>
       <strong>Группируем модели и настраиваем дизайн («Управление сайтом»):</strong><br>
-      В разделе <strong>«Связанные товары»</strong> связываем 3 модели сумок и 5 моделей ремней способом группировки <strong>«По модели изделия»</strong> (по полю <strong>«Модель товара»</strong> в карточках или по любой другой характеристике — например, цвету или типу кожи), чтобы покупатель переключался между вариантами и цветами одной модели прямо в карточке. В группе <strong>«1. ОСНОВА И ДИЗАЙН»</strong> задаём название мастерской и контакты, а в группе <strong>«3. ПРОДАЖИ И ДОСТАВКА»</strong> подключаем способы доставки и приём заказов через корзину на сайте, через мессенджер или оба способа одновременно.
+      В разделе <strong>«Связанные товары»</strong> включаем группировку <strong>«По модели изделия»</strong> (через поле <strong>«Модель товара»</strong> в карточках): 5 ремней объединяем в общую линейку «Классика» (переключение по ширине, коже и ручной строчке), а 3 сумки — в единую серию «Линейка сумок», чтобы покупатель в карточке одной сумки или ремня видел соседние варианты линейки (а для одинаковых изделий в нескольких цветах эта же настройка переключает цвета). В группе <strong>«1. ОСНОВА И ДИЗАЙН»</strong> задаём название мастерской и контакты, а в группе <strong>«3. ПРОДАЖИ И ДОСТАВКА»</strong> подключаем способы доставки и приём заказов через корзину на сайте, через мессенджер или оба способа одновременно.
     </div>
   </li>
   <li>
@@ -34669,7 +34879,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
   <li>
     <div>
       <strong>Публикуем сайт на хостинг:</strong><br>
-      Для публикации выбираем Cloudflare или свой хостинг и нажимаем <strong>«Опубликовать сайт»</strong>. Для копии на компьютере выгружаем <code>.zip</code>-архив сайта. <a href="/ru/docs/resources/web-store/site-setup">Настройка публикации витрины</a>. Заявки покупателей приходят прямо в <strong>«Стол заказов»</strong> программы и сразу бронируют нужный остаток на складе.
+      Для публикации выбираем бесплатный хостинг статических сайтов Клаудфлейр (без ежемесячной платы за сервер — понадобится только регистрация и привязка домена) или свой обычный хостинг и нажимаем <strong>«Опубликовать сайт»</strong>. Для копии на компьютере выгружаем <code>.zip</code>-архив сайта. <a href="/ru/docs/resources/web-store/site-setup">Пошаговая инструкция по настройке публикации</a>. Заявки покупателей приходят прямо в <strong>«Стол заказов»</strong> программы и сразу бронируют нужный остаток на складе.
     </div>
   </li>
 </ol>
@@ -34719,14 +34929,14 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 ## Этап 7: Реализация, чистая прибыль и итоговый баланс (Вкладка «Капитал»)
 
-Когда покупатель оплатил заказ с витрины, откройте его в **«Столе заказов»** и нажмите **«Провести продажу»**. Программа спишет готовые изделия начиная с ранних партий по методу ФИФО и запишет выручку в ДДС.
+Когда покупатель оплатил заказ с витрины, откройте его в **«Столе заказов»** и нажмите **«Провести продажу»**. Программа спишет готовые изделия начиная с самых ранних выпусков (по методу первых партий) и запишет выручку в **«ДДС»**.
 
-Все **33 изделия** коллекции проданы через сгенерированную витрину, соцсети и ярмарку. Заявки проведены через модуль **«Продажи»** со списанием партий по методу ФИФО (сначала списываются более ранние выпуски партий). Финансовые результаты отражаются сразу в нескольких разделах программы: во вкладке **«Продажи»** — выручка и валовая прибыль, во вкладке **«ДДС»** — движение денег по кассе и возврат вложений, а во вкладке **«Капитал»** — итоговый управленческий баланс (чистая стоимость бизнеса и распределение всех активов). Посмотрим на главный итог, ради которого мы вели учёт — <span class="craft-mark craft-mark-brand">куда именно распределились 354 100 ₽ выручки</span>.
+Все **33 изделия** коллекции проданы через сгенерированную витрину, соцсети и ярмарку. Заявки проведены через модуль **«Продажи»** со списанием ранних партий в первую очередь. Финансовые результаты отражаются сразу в нескольких разделах программы: во вкладке **«Продажи»** — выручка и валовая прибыль, во вкладке **«ДДС»** — движение денег по кассе и возврат вложений, а во вкладке **«Капитал»** — итоговый управленческий баланс (стоимость имущества и остатков мастерской). Посмотрим на главный итог, ради которого мы вели учёт — <span class="craft-mark craft-mark-brand">куда именно распределились 354 100 ₽ выручки</span>.
 
 <div class="formula-hero-card">
   <div class="formula-card-top">
     <span class="formula-badge">Финансовый итог коллекции</span>
-    <div class="formula-heading">Распределение 354 100 ₽ выручки по фондам мастерской</div>
+    <div class="formula-heading">Распределение 354 100 ₽ выручки по статьям мастерской</div>
   </div>
   <div class="formula-equation-box">
     <div class="math-calc-stack">
@@ -34736,27 +34946,34 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
         <span class="math-calc-badge success">(100% реализации)</span>
       </div>
       <div class="math-calc-row">
-        <span class="math-calc-label">Сырьё, износ, оплата труда (ФОТ) и налог (4%):</span>
+        <span class="math-calc-label">Сырьё, износ, оплата труда и налог (4%):</span>
         <span class="math-calc-expr">61 315 + 2 884 + 105 600 + 14 164 = <strong>183 963 ₽</strong></span>
         <span class="math-calc-badge danger">(все расходы и налог)</span>
       </div>
       <div class="math-calc-row">
         <span class="math-calc-label is-success">Чистая прибыль с продажи коллекции:</span>
         <span class="math-calc-expr">354 100 − 183 963 = <strong class="math-calc-result-success">+170 137 ₽</strong></span>
-        <span class="math-calc-badge success">(в капитал дела)</span>
+        <span class="math-calc-badge success">(результат дела)</span>
       </div>
     </div>
   </div>
   <div class="formula-card-bottom">
-    <p>Чтобы не смешивать личный заработок, возврат вложений и прибыль бизнеса, разделим итоговые суммы:</p>
+    <p>Чтобы не смешивать личный заработок за работу руками, затраченную долю вложений и прибыль бизнеса, разделим итоговые суммы:</p>
     <ul>
-      <li><strong>Оплата труда мастера (264 часа): 105 600 ₽.</strong> Это оплата ручной работы — ваш личный заработок, если вы шьёте сами, или зарплата наёмного рабочего, если у вас в мастерской работают сотрудники. Она заранее заложена в себестоимость изделий, чтобы вы видели чистую прибыль бизнеса отдельно от платы за работу руками.</li>
-      <li><strong>Окупаемость вложенных средств: 64 199 ₽.</strong> Из стартовых <strong>94 700 ₽</strong> в эту коллекцию ушли кожа, фурнитура и расходники (<code>61 315 ₽</code>), а также износ инструмента и оснастки (<code>2 884 ₽</code>) — эти затраты полностью окупились с продаж. Остальные <strong>30 501 ₽</strong> не пропали — они продолжают работать в деле в виде активов на балансе: пригодные остатки кожи (<code>1 485 ₽</code>), остаточный ресурс оснастки (<code>9 656 ₽</code>) и инструмента с оборудованием (<code>19 360 ₽</code>).</li>
+      <li><strong>Оплата труда мастера (264 часа): 105 600 ₽.</strong> Это ваш личный заработок за пошив руками (если шьёте сами) или зарплата наёмного мастера. Сумма заранее заложена в себестоимость, чтобы чистая прибыль бизнеса считалась отдельно от вашей зарплаты.</li>
+      <li><strong>Доля вложений, ушедшая в проданную партию: 64 199 ₽.</strong> Все стартовые траты (<strong>94 700 ₽</strong>) полностью вернулись с выручки. Из них ровно <strong>64 199 ₽</strong> составили израсходованная на эту коллекцию кожа с фурнитурой и расходниками (<code>61 315 ₽</code>) и доля износа инструмента с оснасткой (<code>2 884 ₽</code>). Остальные <strong>30 501 ₽</strong> не пропали — они лежат в деле в виде остатка кожи (<code>1 485 ₽</code>), ресурса оснастки (<code>9 656 ₽</code>) и ресурса инструмента (<code>19 360 ₽</code>).</li>
       <li><strong>Налог самозанятого (4% при продажах физлицам): 14 164 ₽.</strong> Уходит в бюджет.</li>
-      <li><strong>Чистая прибыль с продажи коллекции: +170 137 ₽.</strong> После учёта себестоимости 33 изделий, расходников мастерской и налога остаётся <code>354 100 − 183 963</code>. В расчёте партии <strong>139 636 ₽</strong> остаются после закупок, налога и выделения суммы на оплату труда, ещё <strong>30 501 ₽</strong> составляют остатки кожи и расчётный ресурс оборудования.</li>
+      <li><strong>Чистая прибыль с продажи коллекции: +170 137 ₽.</strong> Это <code>139 636 ₽</code> свободных денег сверх оплаты труда плюс <code>30 501 ₽</code> стоимости оставшихся в мастерской кожи и ресурса оборудования.</li>
     </ul>
   </div>
 </div>
+
+::: tip Где мои деньги на самом деле?
+Если убрать бухгалтерские термины, итоговая картина выглядит предельно просто:
+- **Живые деньги на руках / карте (в «ДДС»): 245 236 ₽** — вы получили с продаж `354 100 ₽`, потратили на старте `94 700 ₽` (сырьё, инструмент, оснастка, расходники) и заплатили налог `14 164 ₽` (`354 100 − 94 700 − 14 164 = 245 236 ₽`).
+- **Как делятся эти 245 236 ₽ живых денег:** ровно **`105 600 ₽`** — это ваша зарплата за 264 часа ручной работы, а **`139 636 ₽`** — свободный денежный остаток сверх оплаты труда.
+- **Откуда берётся +170 137 ₽ чистой прибыли:** к **`139 636 ₽`** свободных денег прибавляется **`30 501 ₽`** — стоимость неиспользованных материалов и ресурса инструмента (`1 485 + 9 656 + 19 360 ₽`), которые не списались в эту партию и продолжают работать дальше.
+:::
 
 ### Как завершить цикл в программе
 
@@ -34778,12 +34995,14 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
 
 ### Итоговый расчёт прибыли и распределения средств по коллекции
 
+Разбивка ниже — это наглядная расшифровка структуры выручки для понимания экономики коллекции, а не отдельные копилки или счета внутри программы:
+
 <table class="craft-matrix-table">
   <thead>
     <tr>
       <th style="width: 34%;">Статья финансового отчёта</th>
       <th style="width: 22%;">Сумма по коллекции</th>
-      <th style="width: 44%;">Куда направляются средства</th>
+      <th style="width: 44%;">Экономический смысл суммы</th>
     </tr>
   </thead>
   <tbody>
@@ -34795,37 +35014,37 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
     <tr>
       <td><strong>Списание прямого сырья и фурнитуры</strong></td>
       <td>−56 565 ₽</td>
-      <td><strong>Окупаемость вложений</strong> <em>(погашение затрат на израсходованную кожу и фурнитуру)</em></td>
+      <td><strong>Возврат прямых затрат</strong> <em>(покрытие стоимости израсходованной кожи и фурнитуры)</em></td>
     </tr>
     <tr>
       <td><strong>Расходники мастерской (клей, нить, финиш)</strong></td>
       <td>−4 750 ₽</td>
-      <td><strong>Окупаемость вложений</strong> <em>(расходники из вкладки <strong>«Мастерская»</strong>)</em></td>
+      <td><strong>Возврат затрат на химию</strong> <em>(закупка из раздела <strong>«Мастерская → Расходники»</strong>)</em></td>
     </tr>
     <tr>
-      <td><strong>Амортизационный фонд инструмента и оборудования</strong></td>
+      <td><strong>Доля износа инструмента и оборудования</strong></td>
       <td>−2 640 ₽</td>
-      <td><strong>Фонд обновления инструмента и оборудования</strong> <em>(возврат части вложений в основные средства)</em></td>
+      <td><strong>Компенсация износа инструмента</strong> <em>(возврат части вложений в основные средства)</em></td>
     </tr>
     <tr>
-      <td><strong>Амортизационный фонд оснастки</strong></td>
+      <td><strong>Доля износа оснастки</strong></td>
       <td>−244 ₽</td>
-      <td><strong>Фонд замены лекал и колодок</strong> <em>(возврат части вложений в оснастку)</em></td>
+      <td><strong>Компенсация износа лекал и колодки</strong> <em>(возврат части вложений в оснастку)</em></td>
     </tr>
     <tr>
-      <td><strong>Оплата труда мастера (ФОТ)</strong></td>
+      <td><strong>Оплата труда мастера</strong></td>
       <td>−105 600 ₽</td>
-      <td><strong>Оплата труда (ваш личный доход или зарплата наёмного мастера)</strong> <em>(264 часа работы)</em></td>
+      <td><strong>Вознаграждение за ручную работу</strong> <em>(ваш личный доход или зарплата наёмного мастера за 264 ч)</em></td>
     </tr>
     <tr>
-      <td><strong>Налог самозанятого (НПД, 4%)</strong></td>
+      <td><strong>Налог самозанятого (4%)</strong></td>
       <td>−14 164 ₽</td>
-      <td>Уплата налога на проф. доход при продажах физлицам — 4% от всей выручки</td>
+      <td>Уплата налога на профессиональный доход при продажах физлицам — 4% от всей выручки</td>
     </tr>
     <tr>
       <td><strong>ЧИСТАЯ ПРИБЫЛЬ С ПРОДАЖИ</strong></td>
       <td><strong>+170 137 ₽</strong></td>
-      <td><strong>Прибыль от 33 изделий с учётом труда и затрат</strong>. В расчёте партии это 139 636 ₽ после выделения оплаты труда и 30 501 ₽ в остатках сырья и расчётном ресурсе оборудования.</td>
+      <td><strong>Итоговый результат коллекции:</strong> 139 636 ₽ свободных денег после закупок, налога и оплаты труда + 30 501 ₽ в остатках кожи и ресурсе оборудования.</td>
     </tr>
   </tbody>
 </table>
@@ -34859,7 +35078,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
     <li>
       <div>
         <strong>Обрезки кожи перестали быть «потерями»:</strong><br>
-        Межлекальные выпады чепрака ушли в 7 кошельков и 15 тренчиков, а 27 дм² остатка (1 485 ₽) сохранились на складе.
+        Свободные зоны, бордовый отрез и выпады ушли в 7 кошельков и 15 тренчиков, а 27 дм² остатка (1 485 ₽) сохранились на складе.
         <a class="summary-anchor-link" href="#этап-3-рациональныи-раскрои-и-работа-с-обрезками-кожи">
           <span>К Этапу 3: Синергия раскроя</span>
           
@@ -34869,7 +35088,7 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
     <li>
       <div>
         <strong>Учёт без лишних счетов и переводов:</strong><br>
-        Из 94 700 ₽ стартовых вложений 64 199 ₽ окупились за счёт проданной коллекции, а 30 501 ₽ остались в активах (остатки кожи 1 485 ₽, ресурс оснастки 9 656 ₽ и остаточный ресурс инструмента и оборудования 19 360 ₽). Программа не требовала отдельного счёта на старте — а если вы откроете счёт для бизнеса позже, его достаточно добавить в <strong>«Мой капитал → Счета и кошельки»</strong> без изменения порядка учёта.
+        Из 94 700 ₽ стартовых вложений 64 199 ₽ пришлись на сырьё, расходники и износ этой коллекции, а 30 501 ₽ остались в активах (остатки кожи 1 485 ₽, ресурс оснастки 9 656 ₽ и остаточный ресурс инструмента и оборудования 19 360 ₽). Программа не требовала отдельного счёта на старте — а если вы откроете счёт для бизнеса позже, его достаточно добавить в <strong>«Мой капитал → Счета и кошельки»</strong> без изменения порядка учёта.
         <a class="summary-anchor-link" href="#этап-2-партионная-закупка-сырья-вкладка-«сырье»">
           <span>К Этапу 2: Закупка и ДДС</span>
           
@@ -34907,6 +35126,55 @@ URL: https://omnicraft-erp.com/ru/docs/cases/production
       </div>
     </li>
   </ol>
+</div>
+
+---
+
+## Практические вопросы перед стартом
+
+<div class="craft-faq-accordion">
+  <details class="faq-item">
+    <summary class="faq-summary">Как перенести уже купленные инструменты и старые остатки кожи без минуса в ДДС?</summary>
+    <div class="faq-content">
+      <p>Для инструментов и оснастки, купленных до начала учёта, при добавлении в <strong>«Мастерской»</strong> поставьте галочку <strong>«Без учёта затрат в ДДС»</strong> и укажите оценочную начальную стоимость — имущество встанет на баланс без расхода в кассе. Для старых остатков кожи заведите карточки в <strong>«Сырье»</strong> и оформите <strong>«Партионную закупку сырья»</strong> с их стоимостью (чтобы подтянулась цена в «Калькулятор»), а появившийся минус в <strong>«ДДС»</strong> сразу закройте в блоке <strong>«Внести прочие операции»</strong>: выберите <strong>«Внереализационный доход» → «Прочее»</strong> и внесите сумму этих запасов (подробнее в <a href="/ru/docs/getting-started">инструкции быстрого старта</a>).</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">Как считать единичные индивидуальные заказы с заменой кожи, пряжки или гравировкой?</summary>
+    <div class="faq-content">
+      <p>Плодить десятки техкарт на разовые заказы не нужно. Чтобы быстро прикинуть цену под конкретные пожелания клиента (нестандартная кожа, другая фурнитура, гравировка), используйте вкладку <strong>«Калькулятор → Экспресс-расчёт»</strong>. Если же нестандартную комбинацию планируете шить повторно, откройте похожий рецепт в <strong>«Базе рецептов»</strong>, нажмите <strong>«Копировать»</strong> и поправьте состав и трудоёмкость за минуту.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">Как учитывать упаковку, доставку от поставщика, аренду, комиссии маркетплейсов и налог 6%?</summary>
+    <div class="faq-content">
+      <p><strong>Упаковка</strong> (коробки, пыльники, бирки) добавляется на вкладке <strong>«Сборка упаковки»</strong> внутри <strong>«Конструктора рецепта»</strong> или выбирается при расчёте тиража и не входит в базу процентных накладных расходов. <strong>Доставка от поставщика</strong> вводится в поле <strong>«Доставка»</strong> в окне <strong>«Партионная закупка сырья»</strong> — программа автоматически распределяет её в среднюю цену материалов на складе и проводит отдельным расходом в ДДС. <strong>Аренду помещения</strong> и коммунальные траты фиксируйте во вкладке <strong>«ДДС»</strong> через <strong>«Внести прочие операции» → «Расход (Траты)» → «Аренда помещения»</strong> (а для закладывания в цену добавьте статью в <strong>«Настройках»</strong>). Для <strong>маркетплейсов</strong> задайте компенсирующую <strong>«Наценку %»</strong> в <strong>«Продажах → Управление каналами»</strong>, а фактические удержания площадки проводите расходом в ДДС. Налог по ставке <strong>6%</strong> при продажах юрлицам (или 4% физлицам) фиксируется в карточке <strong>«Уплата налога»</strong> во вкладке <strong>«ДДС»</strong>.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">Как мастеру-одиночке фиксировать вывод заработанных денег на личные нужды?</summary>
+    <div class="faq-content">
+      <p>При смешанных финансах на общей карте ваша зарплата за работу руками и прибыль уже лежат на карте — в <strong>«ДДС»</strong> личные снятия вносить не нужно, чтобы вкладка показывала чистый результат работы мастерской. Если вы перешли на отдельный расчётный счёт для дела и переводите деньги с него на личную карту, ведите остатки счетов и переводы между ними в разделе <strong>«Мой капитал → Счета и кошельки»</strong> (в ДДС переводы между своими счетами не записываются). Отдельная статья расхода в ДДС (<strong>«Зарплата мастерам (по техкартам)»</strong>) нужна только тогда, когда вы выплачиваете деньги привлечённому мастеру.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">Нужно ли заранее заводить карточки всей фурнитуры перед первой накладной?</summary>
+    <div class="faq-content">
+      <p>Да, в <strong>«Партионной закупке сырья»</strong> выбираются уже созданные карточки из вкладки <strong>«Сырьё»</strong>. Достаточно один раз занести ходовые пряжки, молнии и виды кожи — дальше новые накладные проводятся в пару кликов, а при большом списке позиций первичный ввод справочника можно поручить встроенному ИИ-агенту по тексту накладной.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">Как работает онлайн-витрина, если компьютер выключен, и как клиенты оплачивают заказы?</summary>
+    <div class="faq-content">
+      <p>Сгенерированная витрина — это набор готовых страниц, которые выгружаются на внешний хостинг и работают круглосуточно независимо от вашего компьютера. Когда покупатель оформляет заказ на сайте, зашифрованная заявка отправляется в вашего бота в Телеграме или на почтовый обработчик хостинга (либо сразу открывает прямой диалог с вами в Телеграме или WhatsApp). Когда вы включаете компьютер и открываете программу, новые заказы загружаются в <strong>«Стол заказов»</strong>. Оплата по умолчанию проходит без подключения дорогого онлайн-эквайринга: после подтверждения наличия вы отправляете покупателю ссылку на оплату по СБП, перевод или счёт — нужные инструкции задаются в настройках способов оплаты витрины.</p>
+    </div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-summary">Как учитывать реальные шкуры нестандартной площади (полукожи, чепраки с краевыми дефектами)?</summary>
+    <div class="faq-content">
+      <p>При приёмке партии вносите фактический метраж по накладной или замеру в <code>дм²</code> — программа сама пересчитает среднюю цену за квадратный дециметр. Неизбежные краевые дефекты и межлекальные обрезки закладывайте в техкарту через <strong>«Потери, %»</strong>, а расхождение между расчётной нормой и фактическим остатком шкуры на стеллаже выравнивайте раз в месяц через <strong>«Акт инвентаризации»</strong> во вкладке <strong>«Сырьё»</strong> (без лишних денежных проводок в ДДС).</p>
+    </div>
+  </details>
 </div>
 
 ---
@@ -40927,7 +41195,7 @@ URL: https://omnicraft-erp.com/ru/docs/spaces/partner
 
 - **«Дополнить ЕРП»** добавляет недостающие записи и сохраняет совпадающие данные и настройки ЕРП.
 - **«Заменить совпадения»** добавляет недостающие записи и обновляет совпадающие данными из отдельной программы. Совпадения определяются по обозначению канала, названию тега или стандартного источника, адресу сохранённой страницы и истории переноса. При различии настроек этот вариант берёт настройки из отдельной программы.
-- **«Отложить»** закрывает окно до следующего запуска. **«Не переносить»** скрывает автоматическое напоминание для этой копии. Чтобы снова запросить перенос, откройте отдельный кабинет и нажмите **«Расширить до полной программы»**.
+- **«Отложить»** закрывает окно до следующего запуска. **«Не переносить»** скрывает автоматическое напоминание для этой копии. Чтобы вернуться к переносу, в ОмниКрафт ЕРП откройте **«Справка» → «Перенос из Партнёрского кабинета»**. Пункт доступен и в режиме фокуса. После завершения переноса он исчезнет.
 
 ::: warning Если ЕРП просит обновиться
 Установите свежую версию ЕРП и снова откройте программу. Это позволит прочитать данные, которые сохранила более новая версия отдельного кабинета.
