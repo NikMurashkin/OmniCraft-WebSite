@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting...</title>
+  <link rel="canonical" href="https://omnicraft-erp.com/docs/modules/partner/guide">
+  <meta http-equiv="refresh" content="0; url=/docs/modules/partner/guide">
+  <script>
+    const target = new URL("/docs/modules/partner/guide", location.href);
+    for (const [key, value] of new URLSearchParams(location.search)) {
+      if (!target.searchParams.has(key)) target.searchParams.set(key, value);
+    }
+    if (!target.hash) target.hash = location.hash;
+    location.replace(target.href);
+  </script>
+</head>
+<body style="font-family: system-ui, sans-serif; padding: 2rem; text-align: center;">
+  <p>Страница перемещена / Page moved.</p>
+  <p>Перенаправление / Redirecting to <a href="/docs/modules/partner/guide">https://omnicraft-erp.com/docs/modules/partner/guide</a>...</p>
+</body>
+</html>
