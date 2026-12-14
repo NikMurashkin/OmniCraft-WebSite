@@ -1,6 +1,6 @@
 # OmniCraft ERP — Full Documentation & Ecosystem Knowledge Base
 
-Generated: 2026-12-13
+Generated: 2026-12-14
 Canonical site: https://omnicraft-erp.com/
 
 ---
