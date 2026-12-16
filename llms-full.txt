@@ -1,6 +1,6 @@
 # OmniCraft ERP — Full Documentation & Ecosystem Knowledge Base
 
-Generated: 2026-12-14
+Generated: 2026-12-16
 Canonical site: https://omnicraft-erp.com/
 
 ---
@@ -18265,6 +18265,14 @@ In trusted mode, the assistant can archive or restore a material by its card ID.
 
 To delete a card from the archive, click the trash icon and confirm. In trusted mode, you can ask the assistant to delete an archived card by its ID. The material must have zero stock and be free of active production sheets and open production orders. Inventory log entries are preserved. If the card is linked to the shared catalog, deletion releases the current workspace's share.
 
+### Categories, Units of Measure, and Suppliers
+
+Select the pencil next to a field to manage its directory. You can add, rename, or remove entries there. Use the star next to a supplier to mark or unmark it as a favorite.
+
+Renaming a category or unit updates active and archived material cards. Removing it clears the field. A unit can be removed once its materials are no longer used in a production sheet or an open order. Hiding a supplier removes it from selection lists and keeps its material links and purchase history.
+
+A connected assistant can list directory entries and show how many materials use each one. Enable trusted mode to let it change entries or mark suppliers as favorites.
+
 ### Multiple Suppliers & Web Bookmarks
 
 Link multiple suppliers to a single inventory card (e.g., an overseas bulk wholesaler and a local retailer for quick restocks):
@@ -18441,6 +18449,15 @@ The resulting website opens instantly on mobile devices and desktop computers, r
 
 ---
 
+## Storefront analytics
+
+1. Select the store and open **Analytics**. For built-in tracking, set the HTTPS address in your store settings and enable collection. Your host must support server-side processing.
+2. Keep the consent notice enabled. For external counters, paste trusted code into the field specified by the provider. These counters skip checkout.
+3. Select **Save settings**, review your privacy policy under **Open site pages** and republish the site.
+4. Select **Sync with website**. To review local data, set both dates and select **Apply dates**. The range includes both dates in UTC.
+
+The funnel counts visits that followed the steps in order. If 5 of 20 visits to a product page continued to the cart, the conversion rate is 25%. The product table counts individual actions. A dash means the metric is unavailable or the percentage cannot be calculated yet.
+
 ## Architecture of Independence: Advantages of a Sovereign Showcase
 
 The storefront is engineered specifically for craftspeople, makers, service engineers, and local studios. The architecture removes intermediaries between creator and buyer.
@@ -18595,6 +18612,7 @@ The site blocks builder allows configuring an informational or conversion compon
 
 #### Available Placement Regions
 
+* **Middle of article** is available for automatic product collections in blog posts.
 * **"End of Content":** renders directly below a product page or journal article body, sustaining visitor engagement.
 * **"Before the Footer":** site-wide pre-footer container available for product pages, journal publications, and standalone pages ("About Workshop", "Shipping & Payment").
 
@@ -18602,6 +18620,7 @@ The site blocks builder allows configuring an informational or conversion compon
 
 | Display Format | Architecture & Contents | Recommended Placement |
 | :--- | :--- | :--- |
+| **[Article collection](./web-store/site-setup)** | Up to eight related products or items from the entire catalog. | Middle or end of a post. |
 | **FAQ Accordion** | Expandable question-and-answer list with accordion toggles. | Complex product pages (maintenance, warranty) or service pages. |
 | **Card Grid** | Responsive card grid: title, description, uploaded image (raster or vector), and descriptive SEO alt text. | Workshop advantages, custom ordering stages, shipping conditions, and guarantee policies. |
 | **Catalog Recommendations ("See Also")** | Automated carousel of related catalog products or services with configurable limits (default: up to 4 items). | End of product or service pages ("End of Content") for cross-selling. |
@@ -18609,14 +18628,13 @@ The site blocks builder allows configuring an informational or conversion compon
 
 #### Step-by-Step Creation and Placement
 
-1. **Define Block Type & Item:** in **"Foundation and Design"**, open **"Regions and blocks → Block types"**. Click **"Add block"** inside an existing type (or create a custom type via **"Add block type"** with a chosen display format) and define an internal editor name and public website title.
-2. **Populate Content:** enter questions and answers for FAQs; provide titles, descriptions, and images for card grids; or specify item thresholds for catalog blocks.
-3. **Assign to Region:** switch to the **"Regions"** tab, click **"Add block"** next to the target region (**"End of Content"** or **"Before the Footer"**), and select your configured block.
-4. **Targeting & Granular Filtering:** select matching page categories ("Product cards", "Publications", "Standard pages"). Optionally add explicit pages via **"Add individual page"** or define suppressions via **"Exclude individual page"** (exclusion rules always override inclusions).
-5. **Reorder & Publish:** reorder items with **"Move up"** / **"Move down"**, enable via **"Show block"**, save changes, and verify the presentation in Live Preview.
+1. Open **Regions and blocks → Regions** and select **Add block** beside a region. Choose **New block** with a compatible type for independent content, or select an existing block to reuse its cards or questions.
+2. Choose the pages to include. Exclusions take priority. Enter a **Heading for this area only**, or leave it blank to use the block or type heading.
+3. Confirm the placement and select **Edit block content** in its row to add questions, edit cards or configure a collection. Content changes apply everywhere you use this block.
+4. Use the arrows to reorder blocks. Disabled placements move to the bottom. Save and preview the storefront.
 
-::: tip
-Content and block parameters update across all active placements simultaneously upon the next site build. Clicking **"Remove from region"** simply detaches the block from that region while keeping it in the library for future reuse.
+::: tip Defaults for new blocks
+In **Block types**, open **Type settings** to edit the name, description and defaults. Use **Add block type** to create your own variant of an existing display format. Disabling a type moves it to the bottom and hides it from the picker. Existing placements stay visible.
 :::
 
 ---
@@ -18879,6 +18897,14 @@ When you complete an order or record a sale, finished goods inventory is deducte
 
 ---
 
+## Checkout confirmations
+
+Acceptance of sales terms and consent to data processing appear separately. Customers select each required checkbox themselves. Ordering does not require analytics consent.
+
+For orders sent through the site server, the handler checks confirmations against published revisions. If a customer opened checkout before a change, ask them to refresh, read the updated text and confirm again. Order notifications include the time and confirmed revision numbers. Open the order after syncing Telegram. If the message contained confirmations, the order shows the revision numbers and confirmation times in local time.
+
+[Configure documents and required confirmations](./site-setup.md#add-a-document-and-configure-confirmation)
+
 ## Frequently Asked Questions
 
 <div class="craft-faq-accordion">
@@ -18935,6 +18961,10 @@ Open a product card and switch to **Landing & Sections**. A new card starts with
 
 Use the arrows to arrange the sections in a **Custom order**. To follow the type order again, click **Reset to product type order** and save the card. The reset keeps your text, photos, and videos.
 
+## Check documents before publication
+
+In preview, open a product, add it to the cart and proceed to checkout. Follow each link in the footer and next to the order form and review its text. If a required document is missing, [check its purpose and publication setting](./site-setup.md#add-a-document-and-configure-confirmation).
+
 ## Inventory and Pricing Sync
 
 * **Prices and variants:** base prices and options (color, size, configuration) are pulled directly from your product or service records without manual duplication.
@@ -18948,6 +18978,8 @@ Use the arrows to arrange the sections in a **Custom order**. To follow the type
 URL: https://omnicraft-erp.com/docs/resources/web-store/site-setup
 
 # Site Setup &amp; Hosting
+
+If files are missing or empty, check the addresses of published products and pages, then rebuild the site. If the previous publication file list cannot be verified, check that the hosting folder matches the site address. Keep the previous file list for inspection.
 
 The **Site Management** tab brings together your storefront's visual design, catalog structure, order checkout, and hosting deployment settings.
 
@@ -19015,7 +19047,18 @@ Go to **Site Management → Articles & Blog** and create or open a post.
   <li>Save the post. <strong>Link catalog product</strong> controls the separate card at the end of the article when that block is enabled in the site layout.</li>
 </ol>
 
-Use the toolbar to insert a heading, bold text, a list item, or an image. For suggestions, select **Place products with AI**, then enter a product count or leave the field blank for up to three suggestions. Your configured AI provider receives the article text and published product details. Review the placements in Preview, edit them or ask for another suggestion, then select **Accept placements**.
+Use the toolbar to insert a heading, bold text, a list item, or an image. Select **+ Block** to insert ready-made layout blocks: master tip, warning, note, two-option comparison, step-by-step guide, key figures, questions & answers, and photo gallery. For suggestions, select **Place products with AI**, then enter a product count or leave the field blank for up to three suggestions. Your configured AI provider receives the article text and published product details. Review the placements in Preview, edit them or ask for another suggestion, then select **Accept placements**.
+
+You can choose the overall **Article & page style** (**Editorial**, **Cards & accents**, or **Minimalist**) for the entire storefront under **Brand & Contacts** → **Showcase Theme & Styling**. Tables, quotes, and photo captions are styled automatically to match your site palette.
+
+### Add collections to multiple posts
+
+1. In **Regions**, select **Add block** beside **Middle of article** or **End of content**. Choose **New block · Article collection**, select the posts and confirm. Open **Edit block content** in the collection row.
+2. Select **Related products first** to prioritize the linked product’s category and categories matching a post tag or topic. Choose **Entire catalog** to give all products equal priority.
+3. Leave the count blank for up to two products in the middle and four with an **Open catalog** button at the end. You can set a count from 1 to 8 and change button visibility. Explicit settings apply wherever you place this block.
+4. To share settings across both regions, select the existing block in the second region. You can set a different heading for each placement. Save and preview the storefront.
+
+Middle placement requires four paragraphs by default. If there is no suitable break, the end collection still works. Collections skip products in manual cards, the separate linked card and earlier collections. Empty collections stay hidden. Rebuilding with unchanged data preserves the selection and article text.
 
 ## Configure delivery and checkout
 
@@ -19024,6 +19067,44 @@ In **Delivery Methods**, you can set a **default delivery country on storefront*
 If the country changes in another window after you open the settings, the app rejects your save. Reopen the settings to see the current value.
 
 Each method has a **delivery type** (`Pickup`, `Pickup point`, `Post office`, `Courier`, or `Custom`). This controls which address fields appear at checkout: pickup hides buyer address fields, pickup point asks for the city and point address or code, post office requires a postal code, and courier shows street, building, and apartment fields. An extra field for non-standard addresses or directions stays available for all shipping types.
+
+## Prepare a privacy policy and terms of sale
+
+1. In the pages section, select the privacy policy or terms. Enter your details and the contact email for the document. The editor does not insert your support address automatically.
+2. Select **Prepare draft**. This replaces the text in the editor. Fill in the placeholders and check how your site handles orders, stores data and collects statistics.
+3. To keep the document as a draft, clear **Include document in the next publication** and save the page. To show the finished text to customers, select the option, save the page and publish the site again.
+
+Templates are provided as is. The developer does not guarantee completeness. You decide what to publish. Preview the footer links and separate checkout confirmations before publishing.
+
+For the privacy policy and terms, select **Prepare draft with AI**. Check the list of categories before submitting. The provider receives the document type, language and shop setting categories. The request excludes the open page text, customer addresses and counter scripts. AI drafts are also provided as is.
+
+## Add a document and configure confirmation
+
+Select **Create document**, enter a title and an available address after `/pages/`, then choose its purpose. The new page appears among your drafts.
+
+| Purpose | What the customer sees |
+| --- | --- |
+| For information | A link without a required checkbox |
+| Terms of sale | A separate acceptance checkbox when enabled |
+| Data processing consent | A separate confirmation linking to your document |
+
+Enter the text and display order. Lower numbers appear first. When you change a custom document address, the old link leads to the new page while it remains enabled. You can disable the built-in policy and terms. You can also remove custom documents after confirmation.
+
+Choose a mode for each confirmation in checkout settings. **Require a separate document and confirmation** stops the build if a required document is disabled or empty. The privacy policy alone does not count as a consent document. Choose **Do not ask for confirmation** to omit a checkbox. **Keep existing checkout behaviour** retains a data processing checkbox and asks customers to accept published terms.
+
+## How visitors control analytics
+
+When analytics is enabled, visitors can choose **Allow analytics** or **No analytics**. They can order either way and change their choice through **Analytics preferences** in the footer. If the owner disables the notice, collection starts immediately unless the visitor opts out.
+
+| Feature | Data involved |
+| --- | --- |
+| Built-in statistics | Page and product IDs, navigation, actions and viewing time. Searches contribute a known topic ID or an anonymous result without the query. Statistics exclude names, phone numbers and delivery addresses. |
+| Browser storage | The browser remembers the choice for this store in `localStorage`. The temporary visit ID stays in the tab’s `sessionStorage`. The cart and theme work independently of analytics. |
+| Third-party counters | Providers may set their own cookies and receive visitor data. Their scripts do not run at checkout. |
+
+Withdrawing consent reloads the page without counters. Visitors can clear existing cookies in their browser settings. Hosting access logs may independently record network addresses and requested pages.
+
+Before publishing, describe the purposes, providers, links to their policies, data collected and possible cross-border transfers in your privacy policy. Only use code from trusted sources. Preview the design without tracking. **Open website** excludes your visits in that browser.
 
 ## Choosing a Upload Protocol: FTPS, SFTP, or FTP
 
@@ -19075,13 +19156,13 @@ Follow these steps to connect a custom domain and encrypted **FTPS** publishing:
   <li><strong>Fill in Site Deployment settings.</strong> Choose <strong>Custom Web Hosting (FTP / FTPS)</strong> and enter:
     <ul class="craft-feature-list">
       <li><strong>Protocol:</strong> <code>FTPS (FTP over TLS)</code>;</li>
-      <li><strong>Host:</strong> FTP server IP address or hostname from your hosting panel;</li>
+      <li><strong>Host:</strong> the upload server hostname from your host's email or control panel. Use the hostname on the server certificate so the app can verify the server's identity;</li>
       <li><strong>Port:</strong> <code>21</code>;</li>
       <li><strong>Username &amp; Password:</strong> your FTP user credentials (stored encrypted via Windows DPAPI);</li>
       <li><strong>Remote Path:</strong> leave <code>/</code> if the FTP user's home directory is already locked to the site folder; otherwise enter the full path such as <code>/www/example.com</code> or <code>/public_html</code>.</li>
     </ul>
   </li>
-  <li><strong>Allow provider certificate when connecting by IP.</strong> If you entered a numeric IP address in <strong>Host</strong> instead of a hosting domain name, the server certificate will usually not match the IP. Enable <strong>Allow self-signed TLS certificate</strong>—traffic remains encrypted over TLS.</li>
+  <li><strong>Check the server name if you get a certificate error.</strong> Ask your hosting provider for the secure upload server hostname and enter it in <strong>Host</strong>.</li>
   <li><strong>Test connection and save.</strong> Click <strong>Test Connection</strong>, verify all checks pass, click <strong>Save Transport</strong>, and then click <strong>Publish Site</strong> in the top bar.</li>
 </ol>
 
@@ -19121,7 +19202,7 @@ Clicking **Test Connection** runs automated pre-flight checks for TLS authentica
     <tr>
       <td>FTP TLS certificate verification failed</td>
       <td>An IP address was entered in <strong>Host</strong> instead of the host's domain name.</td>
-      <td>Use your host's FTP domain name or enable <strong>Allow self-signed TLS certificate</strong>.</td>
+      <td>Use the upload server hostname on the certificate. If the error persists, ask your hosting provider to check the certificate.</td>
     </tr>
     <tr>
       <td>Test page not found (HTTP 404)</td>
@@ -23833,6 +23914,12 @@ The User is strictly prohibited from:
 3. The User has the technical option to eliminate external network transmission entirely by utilizing offline local AI models that execute strictly on the hardware resources of the User's local device without internet connectivity.
 4. All information, calculations, text generations, and materials produced using AI technologies are provided strictly on an "as is" basis and serve informational and assistive purposes only. The User is obligated to independently validate and verify any operational, economic, and financial data prior to its final approval and real-world application.
 
+**Web Store Builder, Web Analytics, and Legal Templates:** The Software provides tools for building online storefronts, configuring built-in anonymized web analytics, connecting third-party counters, and preparing drafts of legal documents. The User acknowledges and agrees to the following:
+1. The Licensor makes reasonable efforts to clearly explain how the Software operates, what technical data is collected, how browser storage and order intake channels work, and how visitor consent notices are configured, but does not guarantee that such explanations are exhaustive or free from omissions or inaccuracies as the Software evolves or laws change.
+2. All built-in presets, drafts (including materials generated using artificial intelligence), and document templates (including privacy policies and terms of sale) are provided strictly on an "as is" basis for informational and assistive purposes only.
+3. The User independently, at their own discretion and sole responsibility, decides whether to use these features as provided—including choosing a hosting provider and configuring its server access logs, selecting an order intake channel (including a server-side handler or messenger bot, taking into account public credentials when submitted from a browser), enabling or disabling analytics, showing or hiding visitor consent notices on the storefront, embedding and ensuring the security of arbitrary code from third-party counters and widgets, and determining the final wording of published legal documents. The Licensor bears no responsibility for the compliance of the User's storefront, any third-party scripts deployed on it, or its documents with the laws of any specific country or jurisdiction, nor for the actions of hosting providers or third-party services.
+4. When using the web store builder and built-in web analytics, order records and visit statistics are transmitted from visitor devices and stored exclusively on servers, hosting environments, and communication channels selected and controlled by the User, as well as locally on the User's device. The Licensor has no access to the User's storefront servers, tokens, databases, or logs.
+
 **Liability Cap:**
 The Licensor's aggregate liability for any claims, demands, or lawsuits arising out of or related to this Agreement or the operation of the Software shall under all circumstances be strictly limited to proven direct actual damages and shall in no event exceed the amount actually paid by the User for the respective license. With respect to the free trial version of the Software, the Licensor bears no financial liability whatsoever. Under no circumstances shall the Licensor be liable for any lost profits, consequential damages, business interruption, or loss of the User's data.
 
@@ -23846,7 +23933,7 @@ The procedure for paying for license keys, delivery methods for the digital prod
 ### 2.1. No Collection of User Project Data
 Due to the architecture prioritizing local data storage, the Licensor has no access to the User's databases. The Licensor does not collect, process, or store the personal data of the User's clients, supplier lists, trade secrets, income data, or account balances.
 
-The Licensor does not act as a data controller or data processor with respect to information entered by the User into the Software's database.
+The Licensor does not act as a data controller or data processor with respect to information entered by the User into the Software's database, nor with respect to personal data of visitors and buyers of online storefronts created and published by the User using the Software. The User acts as the independent data controller with respect to such data.
 
 ### 2.2. Automatically Collected Technical Information (Telemetry)
 To ensure the operation of the licensing system and improve the Software's quality, the Licensor may collect strictly anonymized technical telemetry:
@@ -37995,6 +38082,14 @@ URL: https://omnicraft-erp.com/ru/docs/resources/warehouse
 
 Чтобы удалить карточку из архива, нажмите значок корзины и подтвердите удаление. В доверенном режиме можно попросить помощника удалить архивную карточку по её номеру. Удаление доступно при нулевом остатке и отсутствии активной техкарты или незавершённого заказа, в которых используется материал. Записи в журнале сохраняются. Если карточка связана с общим каталогом, доля текущего пространства освобождается.
 
+### Категории, единицы измерения и поставщики
+
+Откройте справочник кнопкой с карандашом рядом с нужным полем. Там можно добавить запись, изменить её название или убрать из списка. Звезда у поставщика управляет отметкой «Избранное».
+
+При переименовании категории или единицы название обновится в действующих и архивных карточках. При удалении поле очистится. Удалить единицу можно, когда связанные материалы больше не используются в техкартах и незавершённых заказах. Если скрыть поставщика, он исчезнет из списков выбора. Связи с карточками и история закупок сохранятся.
+
+Подключённый помощник может показать записи справочников и число связанных материалов. В доверенном режиме ему можно поручить изменить справочник или отметку «Избранное».
+
 ### Мульти-поставщики и веб-ссылки
 
 К каждому материалу можно привязать несколько ссылок на различных поставщиков (например, крупный оптовый склад и розничный магазин быстрой подсортировки):
@@ -38171,6 +38266,15 @@ URL: https://omnicraft-erp.com/ru/docs/resources/web-store
 
 ---
 
+## Аналитика витрины
+
+1. Выберите витрину и откройте **«Аналитика»**. Для встроенной статистики укажите защищённый адрес сайта в настройках витрины и включите сбор. Нужен совместимый хостинг с поддержкой обработки запросов на сервере.
+2. Оставьте уведомление о согласии включённым. Если нужны сторонние счётчики, вставьте проверенный код в поле, указанное поставщиком. На странице оформления заказа сторонние счётчики не запускаются.
+3. Нажмите **«Сохранить настройки»**, проверьте политику конфиденциальности через **«Открыть страницы сайта»** и опубликуйте сайт повторно.
+4. Нажмите **«Получить данные с сайта»**. Для просмотра уже загруженных данных задайте обе даты и нажмите **«Показать за период»**. В период входят обе даты по всемирному времени.
+
+Воронка считает визиты, в которых покупатель прошёл этапы по порядку. Например, если из 20 посетивших карточку 5 добавили товар в корзину, переход составит 25 %. Таблица товаров учитывает отдельные действия. Прочерк означает, что показатель недоступен или процент пока нельзя вычислить.
+
 ## Архитектура независимости: Преимущества суверенной витрины
 
 Витрина создана специально для прикладных мастеров, сервисных специалистов и локальных производств. Система устраняет посредников между создателем и заказчиком.
@@ -38325,6 +38429,7 @@ URL: https://omnicraft-erp.com/ru/docs/resources/web-store
 
 #### Доступные области размещения (районы страниц)
 
+* **«Середина статьи»** доступна для автоматических подборок в публикациях блога.
 * **«В конце материала»:** блок выводится сразу под карточкой товара или статьи публикации, продолжая внимание посетителя.
 * **«Перед подвалом»:** сквозная зона над футером сайта, доступная для карточек товаров, публикаций журнала и обычных страниц («О нас», «Доставка и оплата»).
 
@@ -38334,19 +38439,19 @@ URL: https://omnicraft-erp.com/ru/docs/resources/web-store
 | :--- | :--- | :--- |
 | **Частые вопросы** | Список раскрывающихся аккордеонов с ответами. Настраивается список вопросов и развернутых ответов мастера. | В карточках сложных изделий (уход, гарантия) или в конце сервисных страниц. |
 | **Карточки** | Адаптивная сетка карточек: заголовок, пояснительный текст, загруженное изображение (растровое или векторное) и описание изображения для поисковой оптимизации. | Преимущества мастерской, этапы индивидуального заказа, условия доставки и гарантийные обязательства. |
+| **[Подборка для статьи](./web-store/site-setup)** | До восьми товаров по теме статьи или из всего каталога. | Середина или конец публикации. |
 | **Подборка из каталога («Смотрите также»)** | Автоматическая карусель сопутствующих позиций из каталога с регулируемым ограничением количества (по умолчанию до 4 позиций). | В конце карточки товара или услуги («В конце материала») для допродаж. |
 | **Позиция из публикации («Товар из статьи»)** | Компактная карточка изделия, выбранного в поле «Привязать товар из каталога» редактора статьи журнала. | В конце публикаций блога для прямой конверсии читателей в покупателей. |
 
 #### Пошаговый порядок создания и размещения
 
-1. **Создание типа и блока:** в группе **«Основа и дизайн»** откройте **«Области и блоки → Типы блоков»**. Нажмите **«Добавить блок»** внутри готового типа (либо создайте собственный тип через кнопку **«Добавить тип блока»**, указав базовый способ вывода) и задайте название в редакторе и заголовок на сайте.
-2. **Наполнение контентом:** для вопросов заполните формулировки и ответы; для карточек добавьте элементы с изображениями и описаниями; для каталога укажите предельное число карточек.
-3. **Размещение в области:** перейдите на вкладку **«Области»**, нажмите **«Добавить блок»** у нужной зоны (**«В конце материала»** или **«Перед подвалом»**) и выберите созданный блок.
-4. **Таргетинг и фильтрация показа:** отметьте целевые типы страниц («Карточки товаров», «Публикации», «Обычные страницы»). При необходимости укажите точечные страницы через **«Добавить отдельную страницу»** или задайте исключения через **«Исключить отдельную страницу»** (правило исключения всегда имеет приоритет).
-5. **Управление порядком:** расставьте блоки в области кнопками **«Выше»** и **«Ниже»**, включите показ тумблером **«Показывать блок»**, сохраните изменения и проверьте витрину в режиме предпросмотра.
+1. Откройте **«Области и блоки → Области»**. Нажмите **«Добавить блок»** рядом с нужной областью. Для независимого содержимого выберите **«Новый блок»** с подходящим типом. Чтобы повторить уже заполненные карточки или вопросы, выберите готовый блок.
+2. Укажите страницы показа. Исключения имеют приоритет. Заполните **«Заголовок только для этой области»**, если здесь нужен другой заголовок. Оставьте поле пустым, чтобы использовать заголовок блока или типа.
+3. Подтвердите размещение. Нажмите **«Изменить содержимое блока»** в его строке, чтобы добавить вопросы, заполнить карточки или настроить подборку. Изменения содержимого действуют везде, где вы используете этот блок.
+4. Расставьте блоки кнопками **«Выше»** и **«Ниже»**. Выключенные размещения уходят вниз. Сохраните изменения и проверьте предпросмотр.
 
-::: tip
-Содержание и настройки блока обновляются во всех местах его размещения одновременно при следующей сборке витрины. Кнопка **«Убрать из области»** лишь отвязывает блок от конкретного района, сохраняя его в библиотеке для будущего использования.
+::: tip Настройки для новых блоков
+На вкладке **«Типы блоков»** откройте **«Настройки типа»**, чтобы изменить название, описание и начальные параметры. Кнопка **«Добавить тип блока»** позволяет сохранить свой вариант на основе готового способа вывода. Если выключить тип, он переместится вниз и исчезнет из списка добавления. Уже размещённые блоки останутся на сайте.
 :::
 
 ---
@@ -38609,6 +38714,14 @@ URL: https://omnicraft-erp.com/ru/docs/resources/web-store/orders
 
 ---
 
+## Подтверждения при оформлении заказа
+
+Подтверждение условий продажи и согласие на обработку данных показываются отдельно. Покупатель сам ставит каждую обязательную отметку. Разрешение на аналитику для заказа не требуется.
+
+При передаче заказа через сервер сайта обработчик сверяет отметки с редакциями из опубликованной формы. Если покупатель открыл страницу до изменения документов, попросите его обновить страницу, прочитать новый текст и подтвердить выбор заново. В уведомлении о заказе указываются время и номера подтверждённых редакций. После синхронизации с Телеграм откройте карточку заказа. Если в сообщении были подтверждения, в карточке появятся номера редакций и местное время подтверждения.
+
+[Настроить документы и обязательные отметки](./site-setup.md#как-добавить-документ-и-настроить-подтверждение)
+
 ## Частые вопросы
 
 <div class="craft-faq-accordion">
@@ -38665,6 +38778,10 @@ URL: https://omnicraft-erp.com/ru/docs/resources/web-store/showcase
 
 Переставьте секции стрелками, чтобы задать **«Свой порядок»**. Чтобы снова применять порядок типа, нажмите **«Сбросить к порядку типа»** и сохраните карточку. Текст, фото и видео сохранятся.
 
+## Как проверить документы перед публикацией
+
+В предпросмотре откройте товар, добавьте его в корзину и перейдите к оформлению. Проверьте ссылки внизу страницы и у формы заказа. Откройте каждую ссылку и сверьте текст. Если отсутствует обязательный документ, [проверьте его назначение и включение в публикацию](./site-setup.md#как-добавить-документ-и-настроить-подтверждение).
+
 ## Связь со складом и ценами
 
 * **Цены и модификации:** стоимость и варианты исполнения (цвет, размер, комплектация) подтягиваются из основной карточки товара или услуги без ручного дублирования.
@@ -38678,6 +38795,8 @@ URL: https://omnicraft-erp.com/ru/docs/resources/web-store/showcase
 URL: https://omnicraft-erp.com/ru/docs/resources/web-store/site-setup
 
 # Управление сайтом и выгрузка
+
+Если программа сообщает об отсутствующих или пустых файлах, проверьте адреса опубликованных товаров и страниц и соберите сайт заново. Если не удалось подтвердить список файлов прошлой публикации, сверьте папку на хостинге с адресом сайта. Сохраните прежний список файлов для проверки.
 
 Во вкладке **«Управление сайтом»** собраны все настройки внешнего вида, структуры каталога, приёма заявок и публикации вашей витрины в интернет.
 
@@ -38745,7 +38864,18 @@ URL: https://omnicraft-erp.com/ru/docs/resources/web-store/site-setup
   <li>Сохраните публикацию. Поле <strong>«Привязать товар из каталога»</strong> управляет отдельной карточкой в конце статьи, если этот блок включён в настройках областей.</li>
 </ol>
 
-Кнопки над полем текста добавляют заголовок, полужирное выделение, элемент списка и изображение. Для автоматической подборки нажмите **«Расставить товары (ИИ)»** и задайте количество или оставьте поле пустым, чтобы получить до трёх предложений. Настроенный поставщик ИИ получает текст статьи и сведения об опубликованных товарах. Проверьте предложение в предпросмотре, при необходимости поправьте подборку или повторите поиск, затем нажмите **«Принять расстановку»**.
+Кнопки над полем текста добавляют заголовок, полужирное выделение, элемент списка и изображение. Кнопка **«+ Блок»** вставляет готовые блоки оформления: совет мастера, предупреждение, примечание, сравнение двух вариантов, пошаговую инструкцию, параметры в цифрах, вопросы и ответы и галерею фотографий. Для автоматической подборки нажмите **«Расставить товары (ИИ)»** и задайте количество или оставьте поле пустым, чтобы получить до трёх предложений. Настроенный поставщик ИИ получает текст статьи и сведения об опубликованных товарах. Проверьте предложение в предпросмотре, при необходимости поправьте подборку или повторите поиск, затем нажмите **«Принять расстановку»**.
+
+Единый стиль оформления статей и страниц (**«Спокойный журнальный»**, **«Карточный с акцентами»** или **«Строгий минимализм»**) выбирается для всей витрины в разделе **«Бренд и контакты»** в карточке **«Тема оформления витрины»**. Таблицы, цитаты и подписи к фотографиям оформляются автоматически в единой палитре сайта.
+
+### Как добавить подборки сразу в несколько статей
+
+1. На вкладке **«Области»** нажмите **«Добавить блок»** рядом с областью **«Середина статьи»** или **«В конце материала»**. Выберите **«Новый блок · Подборка для статьи»**, отметьте публикации и подтвердите размещение. Откройте **«Изменить содержимое блока»** в строке подборки.
+2. Выберите **«Сначала по теме статьи»**, чтобы отдать приоритет товарам из категории связанной позиции или категории, совпадающей с меткой либо рубрикой. Для равного выбора из всех товаров укажите **«Из всего каталога»**.
+3. Оставьте количество пустым, чтобы показывать до двух товаров в середине и до четырёх с кнопкой **«Открыть каталог»** в конце. Можно задать от 1 до 8 товаров и изменить видимость кнопки. Явные настройки действуют во всех размещениях блока.
+4. Для второй области выберите готовый блок, если хотите сохранить общие настройки. При необходимости задайте отдельный заголовок для каждой области. Сохраните изменения и проверьте предпросмотр.
+
+По умолчанию для вставки в середину нужны четыре абзаца. Если подходящего места нет, нижняя подборка всё равно работает. Витрина исключает товары из ручных вставок, отдельной связанной карточки и предыдущих подборок. Если товары закончились, пустой блок не появится. При неизменных данных повторная сборка сохраняет выбор и текст статьи.
 
 ## Как настроить доставку и страницу заказа
 
@@ -38754,6 +38884,44 @@ URL: https://omnicraft-erp.com/ru/docs/resources/web-store/site-setup
 Если страна изменилась в другом окне после открытия настроек, приложение отклонит сохранение. Откройте настройки заново, чтобы увидеть текущее значение.
 
 У каждого способа доставки задаётся **тип доставки** (`Самовывоз`, `Пункт выдачи`, `Почта`, `Курьер` или `Другой способ`). От него зависит набор полей адреса на странице оформления заказа: для самовывоза поля адреса скрыты, для пункта выдачи запрашиваются город и адрес или номер точки выдачи, для почты обязателен индекс, а для курьера выводятся улица, дом и квартира. В любом варианте доставки остаётся дополнительное поле для нестандартного адреса или ориентиров.
+
+## Как подготовить политику и условия продажи
+
+1. В разделе страниц выберите политику конфиденциальности или оферту. Укажите реквизиты и почту для обращений. Программа не подставляет адрес поддержки автоматически.
+2. Нажмите **«Подготовить черновик»**. Текст в редакторе заменится. Заполните пропуски и проверьте, как на вашем сайте принимают заказы, хранят данные и ведут статистику.
+3. Чтобы оставить документ в черновиках, снимите отметку **«Включить документ при следующей публикации»** и нажмите **«Сохранить страницу»**. Чтобы показать готовый текст покупателям, установите отметку, сохраните страницу и заново опубликуйте сайт.
+
+Шаблоны предоставляются «как есть». Разработчик не гарантирует полноту текста. Вы решаете, что публиковать. Перед выгрузкой проверьте в предпросмотре ссылки внизу страницы и отдельные отметки в форме заказа.
+
+Для политики и оферты доступна кнопка **«Подготовить черновик с ИИ»**. Перед отправкой запроса проверьте список сведений в окне. Сервис получит вид документа, язык и категории настроек магазина. В запрос не входят текст открытой страницы, адреса покупателей и код счётчиков. Черновики ИИ также предоставляются «как есть».
+
+## Как добавить документ и настроить подтверждение
+
+Нажмите **«Создать документ»**, укажите заголовок и свободный адрес после `/pages/`. Выберите назначение. Новая страница появится в списке черновиков.
+
+| Назначение | Что увидит покупатель |
+| --- | --- |
+| Для ознакомления | Ссылку на текст без обязательной отметки |
+| Условия продажи | Отдельную отметку о принятии условий, если она включена |
+| Согласие на обработку данных | Отдельное подтверждение со ссылкой на ваш документ |
+
+Введите текст и порядок показа. Чем меньше число, тем раньше появится документ. При смене адреса дополнительного документа прежняя ссылка ведёт на новую страницу, пока документ включён. Системные страницы политики и оферты можно отключить. Для дополнительных документов доступно удаление с подтверждением.
+
+В настройках оформления заказа укажите для каждого вида подтверждения нужный режим. **«Требовать отдельный документ и отметку»** остановит сборку, если документ не включён или пуст. Политика конфиденциальности сама по себе не заменяет документ согласия. Если отметка не нужна, выберите **«Не запрашивать отметку»**. Режим **«Как на прежней витрине»** сохраняет отметку об обработке данных и предлагает принять опубликованные условия.
+
+## Как посетитель управляет аналитикой
+
+Если на витрине подключена аналитика, посетитель может выбрать **«Разрешить аналитику»** или **«Без аналитики»**. Обе кнопки оставляют возможность заказать товар. Изменить решение можно внизу страницы по ссылке **«Настройки аналитики»**. Если владелец отключил уведомление, сбор начинается сразу, пока посетитель не откажется.
+
+| Что используется | Какие сведения остаются |
+| --- | --- |
+| Встроенная статистика | Номера страниц и товаров, переходы, действия и длительность просмотра. Вместо поискового запроса передаётся номер известной темы или общий результат без текста. Имя, телефон и адрес доставки в статистику не попадают. |
+| Хранилище браузера | Браузер запоминает выбор для этой витрины в постоянном хранилище (`localStorage`). Временный номер посещения хранится во вкладке (`sessionStorage`). Корзина и тема работают независимо от аналитики. |
+| Сторонние счётчики | Поставщик может сохранять свои файлы cookie и получать сведения о посетителе. На странице оформления заказа сторонние счётчики не запускаются. |
+
+При отзыве разрешения страница перезагружается без счётчиков. Ранее сохранённые файлы cookie можно удалить в настройках браузера. Хостинг может отдельно вести журнал обращений с сетевыми адресами и запрошенными страницами.
+
+Перед публикацией укажите в политике конфиденциальности цели сбора, поставщиков, ссылки на их правила, используемые данные и возможную передачу в другие страны. Подключайте код только из доверенных источников. Для проверки внешнего вида используйте предпросмотр. Кнопка **«Открыть сайт»** исключает ваши посещения из статистики в этом браузере.
 
 ## Какой протокол выгрузки выбрать: FTPS, SFTP или FTP
 
@@ -38805,13 +38973,13 @@ URL: https://omnicraft-erp.com/ru/docs/resources/web-store/site-setup
   <li><strong>Заполните параметры в разделе «Выгрузка сайта».</strong> Выберите тип выгрузки <strong>«Свой веб-хостинг (FTP / FTPS)»</strong> и заполните поля:
     <ul class="craft-feature-list">
       <li><strong>Протокол:</strong> <code>FTPS (защищённый TLS)</code>;</li>
-      <li><strong>Сервер:</strong> IP-адрес или доменное имя FTP-сервера из письма/панели хостинга;</li>
+      <li><strong>Сервер:</strong> доменное имя сервера выгрузки из письма или панели хостинга. Указывайте имя, на которое выпущен сертификат сервера, чтобы программа могла проверить его подлинность;</li>
       <li><strong>Порт:</strong> <code>21</code>;</li>
       <li><strong>Логин и Пароль:</strong> данные созданного FTP-пользователя (пароль хранится в зашифрованном виде с помощью аппаратной защиты Windows DPAPI);</li>
       <li><strong>Удалённая папка:</strong> оставьте <code>/</code>, если FTP-пользователь привязан к папке сайта. Если вы используете общий логин на весь аккаунт хостинга, укажите полный путь, например <code>/www/ваш-домен.ru</code> или <code>/public_html</code>.</li>
     </ul>
   </li>
-  <li><strong>Включите допуск сертификата при подключении по IP.</strong> Если в поле сервера указан числовой IP-адрес, а не доменное имя хостинга, сертификат сервера обычно выписан на домен провайдера. Отметьте пункт <strong>«Разрешить самоподписанный TLS-сертификат»</strong> — шифрование канала при этом сохраняется.</li>
+  <li><strong>Проверьте имя сервера, если возникла ошибка сертификата.</strong> Узнайте у поддержки хостинга доменное имя сервера защищённой выгрузки и укажите его в поле <strong>«Сервер»</strong>.</li>
   <li><strong>Проверьте соединение и сохраните настройки.</strong> Нажмите <strong>«Проверить соединение»</strong>, дождитесь зелёных отметок по всем пунктам и нажмите <strong>«Сохранить транспорт»</strong>. После этого нажмите <strong>«Опубликовать сайт»</strong> в верхней панели.</li>
 </ol>
 
@@ -38851,7 +39019,7 @@ URL: https://omnicraft-erp.com/ru/docs/resources/web-store/site-setup
     <tr>
       <td>Ошибка проверки TLS-сертификата FTP-сервера</td>
       <td>В поле сервера указан IP-адрес вместо домена хостинга.</td>
-      <td>Укажите доменное имя FTP-сервера из панели хостинга или включите <strong>«Разрешить самоподписанный TLS-сертификат»</strong>.</td>
+      <td>Укажите доменное имя сервера выгрузки, на которое выдан сертификат. Если ошибка повторится, попросите поддержку хостинга проверить сертификат.</td>
     </tr>
     <tr>
       <td>Пробная страница не найдена (HTTP 404)</td>
@@ -43567,6 +43735,12 @@ URL: https://omnicraft-erp.com/ru/docs/terms
 3. Пользователь имеет техническую возможность полностью исключить передачу данных во внешние сети, выбрав использование локальных автономных моделей искусственного интеллекта, исполняемых исключительно на аппаратных ресурсах устройства Пользователя в офлайн-режиме без подключения к сети Интернет.
 4. Все сведения, расчёты, генерации и материалы, сформированные с применением технологий искусственного интеллекта, предоставляются на условиях «как есть» и носят исключительно информационный и вспомогательный характер. Пользователь обязан самостоятельно проверять любые производственные, экономические и финансовые данные перед их утверждением и практическим применением.
 
+**Конструктор витрин, веб-аналитика и юридические шаблоны:** Программа предоставляет инструменты для создания интернет-витрин, настройки встроенной обезличенной веб-аналитики, подключения сторонних счётчиков и подготовки черновиков юридических документов. Пользователь осознаёт и соглашается со следующим:
+1. Лицензиар прилагает разумные усилия, чтобы доступно объяснить принципы работы Программы, состав собираемых технических сведений, работу хранилищ браузера, каналов приёма заказов и правила настройки уведомлений для посетителей витрины, однако не гарантирует исчерпывающей полноты таких пояснений или отсутствия в них пробелов и неточностей при дальнейшем развитии Программы или изменении законодательства.
+2. Все встроенные заготовки, черновики (включая материалы, сформированные с применением искусственного интеллекта) и шаблоны документов (включая политику конфиденциальности и условия продажи) предоставляются на условиях «как есть» и носят исключительно справочный и вспомогательный характер.
+3. Пользователь самостоятельно, на своё усмотрение и под свою полную ответственность принимает решение об использовании данных функций в том виде, в котором они предоставлены, включая выбор площадки размещения (хостинга) и настройку её системных журналов доступа, выбор канала приёма заказов (в том числе серверного обработчика или бота мессенджера с учётом публичности реквизитов при отправке из браузера), включение или отключение сбора аналитики, показ или скрытие всплывающих уведомлений для посетителей витрины, размещение и безопасность произвольного кода сторонних счётчиков и виджетов, а также итоговое содержание публикуемых юридических документов. Лицензиар не несёт ответственности за соответствие созданной Пользователем витрины, применяемых на ней сторонних скриптов и её документов законодательству конкретной страны или юрисдикции, а также за действия хостинг-провайдеров и сторонних сервисов.
+4. При использовании конструктора витрин и встроенной веб-аналитики сведения о заказах и статистике посещаемости передаются с устройств посетителей и хранятся исключительно на серверах, хостинге и в каналах связи, выбранных и контролируемых самим Пользователем, а также локально на устройстве Пользователя. Лицензиар не имеет доступа к этим серверам, токенам, базам данных и журналам витрины Пользователя.
+
 **Предел ответственности Лицензиара:**
 Совокупная ответственность Лицензиара по любым требованиям, претензиям или искам, связанным с настоящим Соглашением или работой Программы, при любых обстоятельствах строго ограничена документально подтверждённым реальным ущербом и ни при каких условиях не может превышать сумму, фактически уплаченную Пользователем за соответствующую лицензию. В отношении бесплатной ознакомительной версии Программы Лицензиар не несёт никакой финансовой ответственности. Лицензиар ни при каких обстоятельствах не несёт ответственности за упущенную выгоду, косвенные убытки, простой деятельности или потерю данных Пользователя.
 
@@ -43580,7 +43754,7 @@ URL: https://omnicraft-erp.com/ru/docs/terms
 ### 2.1. Отсутствие сбора данных локальных проектов
 В связи с архитектурой приоритета локального хранения данных Лицензиар не имеет доступа к базам данных Пользователя. Лицензиар не собирает, не обрабатывает и не хранит персональные данные клиентов Пользователя, списки поставщиков, коммерческую тайну, информацию о доходах, остатках на счетах и иную пользовательскую информацию.
 
-Лицензиар не является оператором персональных данных (в терминологии Федерального закона № 152-ФЗ «О персональных данных») применительно к информации, вносимой Пользователем в базу данных Программы.
+Лицензиар не является оператором персональных данных (в терминологии Федерального закона № 152-ФЗ «О персональных данных») применительно к информации, вносимой Пользователем в базу данных Программы, а также к персональным данным посетителей и покупателей интернет-витрин, созданных и размещённых Пользователем с помощью Программы. В отношении таких сведений самостоятельным оператором (контролёром) персональных данных выступает Пользователь.
 
 ### 2.2. Автоматически собираемая техническая информация (Телеметрия)
 Для обеспечения работы системы лицензирования и улучшения качества Программы, Лицензиар может собирать исключительно обезличенную техническую информацию:
