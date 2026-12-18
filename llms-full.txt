@@ -1,6 +1,6 @@
 # OmniCraft ERP — Full Documentation & Ecosystem Knowledge Base
 
-Generated: 2026-12-16
+Generated: 2026-12-18
 Canonical site: https://omnicraft-erp.com/
 
 ---
@@ -18601,7 +18601,7 @@ Open the **"Showcase"** tab &rarr; select the **"Site Administration"** sub-tab.
 3. **"3. SALES & DELIVERY":**
    * Specify delivery options (courier, postal service, pickup) alongside accepted payment workflows.
    * Under **"Checkout & Inquiries"**, choose direct messenger chat, Telegram Bot, or server-side checkout. If your storefront used Yandex Forms, save a replacement channel and republish the site. Previously saved orders remain available in the Order Inbox.
-   * For server-side checkout, fill in **"Notification email for orders"**. If you leave it blank, the checkout uses the storefront's contact email. Save your settings and republish the site on a host that supports PHP.
+   * For server-side checkout, fill in **"Notification email for orders"**. If you leave it blank, the checkout uses the storefront's contact email. You can also configure optional push alerts under **"Order notifications in Telegram (optional)"** (**"Telegram Bot Token:"** and **"Master Chat ID:"**): by default, Telegram receives only an anonymized order summary without buyer contacts, while full details go to your email. Enable **"Send customer personal data to Telegram (order.php)"** only if it complies with data protection laws in your and your buyers' jurisdictions and is disclosed in your store's Privacy Policy. Save your settings and republish the site on a host that supports PHP.
 4. Click **"Save Changes"**.
 
 ---
@@ -18897,6 +18897,14 @@ When you complete an order or record a sale, finished goods inventory is deducte
 
 ---
 
+## Check the shipping cost
+
+Open the order and compare the **Cost** field with the amount agreed with the buyer. Enter shipping once for the whole order. For example, if shipping two items in one box costs 350 rubles, enter **350**.
+
+Leave the field blank while the price is unknown. Enter the agreed amount before recording the sale. For free pickup, enter **0**. When pasting a conversation, put the shipping cost on a separate line, for example `Shipping cost: 350`.
+
+After updating the app, republish the storefront so checkout includes the weight of the box and sends the calculated shipping charge in the notification.
+
 ## Checkout confirmations
 
 Acceptance of sales terms and consent to data processing appear separately. Customers select each required checkbox themselves. Ordering does not require analytics consent.
@@ -18983,6 +18991,32 @@ If files are missing or empty, check the addresses of published products and pag
 
 The **Site Management** tab brings together your storefront's visual design, catalog structure, order checkout, and hosting deployment settings.
 
+## Check changes and restore a previous version
+
+1. Save your hosting settings and select **Check changes**. Review the upload and removal counts. Removing one fifth of the pages or at least 100 files requires confirmation. Review the list again if the plan changes.
+2. Open **Publication history**. Your computer keeps up to two previous versions within 5 GB. Choose one version to save space. A first publication to an empty folder has no previous version to select.
+3. Choose a date, review the changes and select **Restore**. Changes to checkout, documents or handlers may prevent restoration. Check your settings and rebuild the site.
+
+For an additional hosting backup, choose a dedicated private folder outside the site. It must be empty the first time. By default the backup contains previous copies of changed and removed files. For a full copy select **Include all managed site files in the backup**. The limit is 2 GB per copy. Rotation also needs space for the previous copy. Keep access to the original computer and account for decryption.
+
+Check the estimated extra space before replacing files. If the host does not report available space, compare the estimate with the free space in your hosting control panel. Confirm the hosting backup separately.
+
+If history reports that cleanup is incomplete after publication, the new site is already live. Publish again with the same settings to verify the version and resume cleanup.
+
+::: warning If the connection drops
+After restoring the files, the app checks the public pages against the previous version. If the site is unavailable or serves different content, the app keeps the recovery log. Wait until the site serves the previous pages again.
+
+Open history and select **Resume recovery**. If the folder is locked or another party changed the files, keep your history and contact your hosting administrator. Visitors may see different page versions during a file-by-file update. After recovery, check the homepage, catalog and checkout.
+:::
+
+History is available for file hosting with an HTTPS site address. For local folders, archives and static hosting, use your own backups or the platform's history.
+
+During publication and recovery, the app checks up to two category pages on the live site. If the site serves an outdated page, the app attempts to roll back. If the request times out, the app keeps the recovery journal. Check your connection and finish recovery in the publication history.
+
+If the site has an order handler, the app checks it without placing an order. During publication, it also checks the redirect status and destination. If a retired page without a redirect still opens, the app attempts to roll back.
+
+When analytics is enabled, the app checks that the live receiver responds and belongs to this storefront. The check records no visits. Restoring a version also restores its redirect rules and checks where the old addresses lead.
+
 ---
 
 ## Site Management Sections
@@ -19047,9 +19081,9 @@ Go to **Site Management → Articles & Blog** and create or open a post.
   <li>Save the post. <strong>Link catalog product</strong> controls the separate card at the end of the article when that block is enabled in the site layout.</li>
 </ol>
 
-Use the toolbar to insert a heading, bold text, a list item, or an image. Select **+ Block** to insert ready-made layout blocks: master tip, warning, note, two-option comparison, step-by-step guide, key figures, questions & answers, and photo gallery. For suggestions, select **Place products with AI**, then enter a product count or leave the field blank for up to three suggestions. Your configured AI provider receives the article text and published product details. Review the placements in Preview, edit them or ask for another suggestion, then select **Accept placements**.
+Use the toolbar to insert a heading, bold text, a list item, or an image. Select **+ Block** to open a builder for ready-made layout blocks: master tip, warning, note, two-option comparison, step-by-step guide, key figures, questions & answers, and photo gallery (with multi-photo selection). Use **Structure text with AI** to organize plain text into headings and layout blocks while preserving facts and product cards. For product suggestions, select **Place products with AI**, then enter a product count or leave the field blank for up to three suggestions. Your configured AI provider receives the article text and published product details. Review the placements in Preview, edit them or ask for another suggestion, then select **Accept placements**.
 
-You can choose the overall **Article & page style** (**Editorial**, **Cards & accents**, or **Minimalist**) for the entire storefront under **Brand & Contacts** → **Showcase Theme & Styling**. Tables, quotes, and photo captions are styled automatically to match your site palette.
+You can choose the overall **Article & page style** (**Editorial**, **Cards & accents**, or **Minimalist**) for the entire storefront under **Brand & Contacts** → **Showcase Theme & Styling**. Tables, quotes, and photo captions are styled automatically to match your site palette, images in articles and galleries open in a lightbox on click, and long posts with four or more sections display a collapsible **Contents** menu button.
 
 ### Add collections to multiple posts
 
@@ -38418,7 +38452,9 @@ URL: https://omnicraft-erp.com/ru/docs/resources/web-store
 3. **Группа «3. ПРОДАЖИ И ДОСТАВКА»:**
    * Настройте доступные способы передачи заказа (курьер, почта, транспортная компания, самовывоз из мастерской) и варианты оплаты.
    * В разделе **«Чекаут и заявки»** выберите прямой диалог, бота Телеграм или серверную форму. Если витрина принимала заказы через Яндекс Формы, сохраните новый канал и заново опубликуйте сайт. Ранее сохранённые заказы доступны в столе заказов.
-   * Для серверной формы укажите **«Email для уведомлений о заказах»**. Если оставить поле пустым, обработчик возьмёт адрес из контактов витрины. Сохраните настройки и заново опубликуйте сайт на хостинге с поддержкой PHP.
+   * Для серверной формы укажите **«Email для уведомлений о заказах»**. Если оставить поле пустым, обработчик возьмёт адрес из контактов витрины.
+   * При необходимости подключите дополнительные оповещения в блоке **«Уведомления о заказах в Telegram (необязательно)»** — укажите **«Токен Telegram-бота:»** и **«Chat ID мастера:»**. По умолчанию в мессенджер приходит обезличенная сводка без контактов покупателя, а полные данные отправляются на почту.
+   * Переключатель **«Передавать персональные данные клиента в Telegram (order.php)»** включайте только в том случае, если такой обмен соответствует закону вашей страны и раскрыт в Политике конфиденциальности сайта. Сохраните настройки и заново опубликуйте сайт на хостинге с поддержкой PHP.
 4. Нажмите кнопку **«Сохранить изменения»**.
 
 ---
@@ -38714,6 +38750,14 @@ URL: https://omnicraft-erp.com/ru/docs/resources/web-store/orders
 
 ---
 
+## Как проверить стоимость доставки
+
+Откройте заказ и сверьте поле **«Стоимость (руб)»** с суммой, которую согласовали с покупателем. Укажите доставку один раз за весь заказ. Например, если отправка двух товаров в одной коробке стоит 350 ₽, введите **350**.
+
+Если цена ещё неизвестна, оставьте поле пустым. Продажу можно будет провести после уточнения суммы. Для бесплатного самовывоза введите **0**. При вставке переписки укажите стоимость отдельной строкой, например `Стоимость доставки: 350 ₽`.
+
+После обновления программы заново опубликуйте витрину, чтобы корзина учитывала вес коробки и передавала рассчитанную сумму в уведомлении.
+
 ## Подтверждения при оформлении заказа
 
 Подтверждение условий продажи и согласие на обработку данных показываются отдельно. Покупатель сам ставит каждую обязательную отметку. Разрешение на аналитику для заказа не требуется.
@@ -38800,6 +38844,32 @@ URL: https://omnicraft-erp.com/ru/docs/resources/web-store/site-setup
 
 Во вкладке **«Управление сайтом»** собраны все настройки внешнего вида, структуры каталога, приёма заявок и публикации вашей витрины в интернет.
 
+## Как проверить изменения и вернуть прежнюю версию
+
+1. Сохраните настройки хостинга и нажмите **«Проверить изменения»**. Сверьте число файлов к передаче и удалению. Если удаляется пятая часть страниц или не меньше 100 файлов, программа запросит подтверждение. При изменении плана проверьте список ещё раз.
+2. Откройте **«История публикаций»**. На компьютере хранится до двух предыдущих версий в пределах 5 ГБ. Чтобы экономить место, включите хранение одной версии. Первая публикация в пустой папке ещё не даёт прежней версии для выбора.
+3. Выберите дату, сверьте объём изменений и нажмите **«Восстановить»**. Если изменились форма заказа, документы или обработчики, программа может остановить возврат. Проверьте настройки и соберите сайт заново.
+
+Для дополнительной копии на хостинге выберите отдельную закрытую папку вне сайта. При первом подключении она должна быть пустой. По умолчанию сохраняются прежние версии изменяемых и удаляемых файлов. Для полной копии включите **«Включить в копию все файлы сайта»**. Предел одной копии — 2 ГБ. При замене нужно место и для прежней копии. Для расшифровки сохраните доступ к исходному компьютеру и учётной записи.
+
+Перед заменой проверьте оценку дополнительного места. Если хостинг не сообщает остаток, сверьте оценку со свободным местом в панели хостинга. Для копии на хостинге подтвердите передачу отдельно.
+
+Если в истории указано «Опубликовано, очистка не завершена», новая версия уже доступна. Повторите публикацию с теми же настройками. Программа проверит версию и продолжит очистку.
+
+::: warning Если связь прервалась
+После возврата файлов программа сверяет опубликованные страницы с предыдущей версией. Если сайт недоступен или показывает другое содержимое, программа сохраняет журнал. Дождитесь, пока сайт снова начнёт отдавать прежние страницы.
+
+Откройте историю и выберите **«Продолжить восстановление»**. Если каталог занят или программа обнаружила чужие изменения, сохраните историю и обратитесь к администратору хостинга. Во время пофайловой замены посетители могут видеть страницы разных версий. После возврата откройте главную страницу, каталог и форму заказа.
+:::
+
+История доступна для публикации на файловый хостинг с защищённым адресом сайта. Для выгрузки в папку, архива и площадок статических сайтов используйте историю соответствующей площадки или собственные копии.
+
+При публикации и восстановлении программа проверяет на сайте до двух страниц категорий. Если сайт показывает старую страницу, программа пытается вернуть прежнюю версию. Если ответ не пришёл вовремя, журнал сохраняется. Проверьте соединение и завершите восстановление в истории публикаций.
+
+Если на сайте есть обработчик заказов, программа проверяет его без создания заказа. При публикации она также сверяет код и адрес перенаправления. Если снятая страница без перенаправления по-прежнему открывается, программа пытается вернуть прежнюю версию.
+
+При включённой аналитике программа проверяет, что приёмник на сайте отвечает и принадлежит этой витрине. Проверка не создаёт посещений. При восстановлении версии программа возвращает её правила перенаправления и проверяет, куда ведут прежние адреса.
+
 ---
 
 ## Разделы настройки сайта
@@ -38864,9 +38934,9 @@ URL: https://omnicraft-erp.com/ru/docs/resources/web-store/site-setup
   <li>Сохраните публикацию. Поле <strong>«Привязать товар из каталога»</strong> управляет отдельной карточкой в конце статьи, если этот блок включён в настройках областей.</li>
 </ol>
 
-Кнопки над полем текста добавляют заголовок, полужирное выделение, элемент списка и изображение. Кнопка **«+ Блок»** вставляет готовые блоки оформления: совет мастера, предупреждение, примечание, сравнение двух вариантов, пошаговую инструкцию, параметры в цифрах, вопросы и ответы и галерею фотографий. Для автоматической подборки нажмите **«Расставить товары (ИИ)»** и задайте количество или оставьте поле пустым, чтобы получить до трёх предложений. Настроенный поставщик ИИ получает текст статьи и сведения об опубликованных товарах. Проверьте предложение в предпросмотре, при необходимости поправьте подборку или повторите поиск, затем нажмите **«Принять расстановку»**.
+Кнопки над полем текста добавляют заголовок, полужирное выделение, элемент списка и изображение. Кнопка **«+ Блок»** открывает конструктор готовых блоков оформления: совет мастера, предупреждение, примечание, сравнение двух вариантов, пошаговую инструкцию, параметры в цифрах, вопросы и ответы и галерею фотографий (с выбором сразу нескольких снимков). Кнопка **«Оформить текст (ИИ)»** помогает разбить сплошной текст на подзаголовки и блоки, сохраняя факты и товарные вставки. Для автоматической подборки нажмите **«Расставить товары (ИИ)»** и задайте количество или оставьте поле пустым, чтобы получить до трёх предложений. Настроенный поставщик ИИ получает текст статьи и сведения об опубликованных товарах. Проверьте предложение в предпросмотре, при необходимости поправьте подборку или повторите поиск, затем нажмите **«Принять расстановку»**.
 
-Единый стиль оформления статей и страниц (**«Спокойный журнальный»**, **«Карточный с акцентами»** или **«Строгий минимализм»**) выбирается для всей витрины в разделе **«Бренд и контакты»** в карточке **«Тема оформления витрины»**. Таблицы, цитаты и подписи к фотографиям оформляются автоматически в единой палитре сайта.
+Единый стиль оформления статей и страниц (**«Спокойный журнальный»**, **«Карточный с акцентами»** или **«Строгий минимализм»**) выбирается для всей витрины в разделе **«Бренд и контакты»** в карточке **«Тема оформления витрины»**. Таблицы, цитаты и подписи к фотографиям оформляются автоматически в единой палитре сайта, фотографии в статьях и галереях увеличиваются по нажатию, а в длинных публикациях с четырьмя и более разделами появляется выпадающая кнопка **«Содержание»**.
 
 ### Как добавить подборки сразу в несколько статей
 
